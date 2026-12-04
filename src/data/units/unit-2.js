@@ -1,0 +1,31 @@
+const section = (id, number, title, body) => ({
+  id, number, title, body, plainText: body.replace(/<[^>]*>/g, " ").replace(/\s+/g, " "),
+});
+
+export default {
+  id: "unit-2",
+  number: "Unidad 2",
+  title: "Administración",
+  description: "La administración como disciplina y práctica: funciones, capacidades y alcance global.",
+  note: "El resumen recibido comienza en 2.2; el apartado 2.1 no está incluido en el material.",
+  sections: [
+    section("u2-2-2", "2.2", "Ciencia, técnica y arte", `
+      <div class="definition"><strong>Administración:</strong> proceso de coordinar, planificar, dirigir y controlar los recursos humanos, financieros, materiales y tecnológicos de forma eficiente y eficaz para alcanzar los objetivos.</div>
+      <div class="table-wrap"><table><thead><tr><th>Como</th><th>Qué es</th></tr></thead><tbody><tr><th>Ciencia</th><td>Cuerpo de conocimientos sistematizados, principios, teorías y leyes; usa el método científico.</td></tr><tr><th>Técnica</th><td>Instrumentos, reglas y procedimientos (diagramas de flujo, presupuestos, matrices de decisión, software).</td></tr><tr><th>Arte</th><td>El «saber hacer»: talento, intuición y creatividad para liderar, negociar, motivar e improvisar.</td></tr></tbody></table></div>`),
+    section("u2-2-3", "2.3", "Universalidad", `
+      <ul><li><strong>Presencia global:</strong> se aplica en cualquier grupo social organizado: empresas, organismos públicos, ONG, escuelas, hospitales y proyectos familiares.</li><li><strong>Homogeneidad de funciones:</strong> planear, organizar, dirigir y controlar se mantienen constantes.</li></ul>`),
+    section("u2-2-4", "2.4", "El administrador: funciones, roles y habilidades", `
+      <p>Hoy el administrador es un facilitador, estratega y líder de talento, no solo una figura de control jerárquico.</p>
+      <h3>Funciones (Fayol)</h3><ul><li><strong>Planificación:</strong> definir el rumbo, anticipar escenarios y fijar metas.</li><li><strong>Organización:</strong> diseñar la estructura, distribuir recursos y asignar responsabilidades.</li><li><strong>Dirección:</strong> guiar, motivar, comunicar y liderar.</li><li><strong>Control:</strong> monitorear con KPIs, evaluar desvíos y corregir.</li></ul>
+      <h3>10 roles gerenciales (Mintzberg)</h3><div class="table-wrap"><table><thead><tr><th>Categoría</th><th>Roles</th></tr></thead><tbody><tr><th>Interpersonales</th><td><strong>Representante:</strong> deberes ceremoniales y legales. <strong>Líder:</strong> motiva, capacita y dirige. <strong>Enlace:</strong> red de contactos.</td></tr><tr><th>Informacionales</th><td><strong>Monitor:</strong> recibe información. <strong>Divulgador:</strong> comunica hacia adentro. <strong>Portavoz:</strong> comunica hacia afuera.</td></tr><tr><th>Decisorios</th><td><strong>Emprendedor:</strong> busca oportunidades. <strong>Gestor de anomalías:</strong> gestiona crisis. <strong>Asignador de recursos.</strong> <strong>Negociador.</strong></td></tr></tbody></table></div>
+      <h3>Habilidades (Katz)</h3><div class="table-wrap"><table><thead><tr><th>Habilidad</th><th>Qué es</th><th>Dónde pesa más</th></tr></thead><tbody><tr><th>Técnica</th><td>Dominio de procesos y herramientas del área.</td><td>Nivel operativo.</td></tr><tr><th>Humana</th><td>Comunicar, motivar y liderar; empatía y resolución de conflictos.</td><td>Por igual en todos los niveles.</td></tr><tr><th>Conceptual</th><td>Ver la organización como un todo, pensar estratégicamente.</td><td>Alta dirección.</td></tr></tbody></table></div>`),
+    section("u2-2-5", "2.5", "Objetivos de la administración", `
+      <div class="table-wrap"><table><thead><tr><th></th><th>Eficacia</th><th>Eficiencia</th><th>Productividad</th></tr></thead><tbody><tr><th>Pregunta</th><td>¿Hacemos las cosas correctas?</td><td>¿Las hacemos de la manera correcta?</td><td>Integra ambas.</td></tr><tr><th>Enfoque</th><td>Resultado (el «qué»), sin importar los recursos consumidos.</td><td>Medios (el «cómo»): minimizar insumos y desperdicios.</td><td>Cantidad producida por unidad de recurso en un período.</td></tr><tr><th>Aporta</th><td>Que se avance en la dirección adecuada.</td><td>Reducir costos y mejorar el rendimiento financiero.</td><td>Es el motor para sostenerse, innovar y crecer.</td></tr></tbody></table></div>`),
+    section("u2-2-6", "2.6", "Globalización", `
+      <div class="definition"><strong>Globalización:</strong> integración creciente de economías, culturas y mercados, impulsada por la liberalización del comercio y la interconexión financiera.</div>
+      <ul><li><strong>Desafío competitivo:</strong> se compite contra empresas de todo el mundo: estándares internacionales de calidad, costos y servicio.</li><li><strong>Diversidad cultural:</strong> equipos multiculturales y adaptación a normas y costumbres. Lema: «pensar globalmente y actuar localmente».</li><li><strong>Ecosistemas sin fricciones:</strong> e-commerce, nube y cadenas inteligentes permiten a las PyMEs operar a escala internacional.</li><li><strong>Agilidad en la comunicación:</strong> conectividad en tiempo real entre filiales, socios, proveedores y clientes.</li></ul>
+      <div class="table-wrap"><table><thead><tr><th>Tipo de empresa</th><th>Características</th></tr></thead><tbody><tr><th>Nacional</th><td>Estrategia en el mercado doméstico, pero afectada por competencia extranjera y por la urgencia de digitalizar.</td></tr><tr><th>Multinacional</th><td>Actividad en varios países, con inversiones en cualquiera de ellos.</td></tr><tr><th>Internacional</th><td>Transacciona en varios países sin inversiones productivas fijas fuera de su origen.</td></tr></tbody></table></div>
+      <p>Las multinacionales requieren estructuras matriciales o por divisiones geográficas, gestión del riesgo cambiario, marcos legales heterogéneos y una cultura corporativa unificada.</p>
+      <ul><li><strong>Cadenas globales de valor:</strong> cada eslabón (diseño, software, ensamblaje) se hace donde es más eficiente.</li><li><strong>Soberanía económica y divisas:</strong> exportar trae moneda extranjera y fortalece las reservas.</li><li><strong>Inserción externa:</strong> exportación (directa e indirecta), inversión directa en el exterior, licencias de tecnología, franquicias y joint ventures.</li></ul>`),
+  ],
+};

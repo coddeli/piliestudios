@@ -1,0 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap");
+
+/* =========================================
+   TOKENS · TEMA CLARO (original)
+   ========================================= */
+:root {
+  color-scheme: light;
+  font-family: "DM Sans", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  accent-color: var(--accent-primary);
+
+  /* Superficies */
+  --bg-main: #f6f5f0;
+  --bg-sidebar: #f3f2ec;
+  --bg-card: #fffefa;
+  --bg-card-hover: #f7f8f3;
+  --bg-sunken: #f0f2ed;
+  --bg-muted: #eaede8;
+  --topbar-bg: rgba(255, 254, 250, .72);
+
+  /* Texto */
+  --text-primary: #333a35;
+  --text-secondary: #737b73;
+  --text-heading: #3d4d40;
+
+  /* Acento */
+  --accent-primary: #667d6c;
+  --accent-hover: #4b6252;
+  --accent-soft: #e4eae2;
+
+  /* Bordes */
+  --border-subtle: #e4e6df;
+  --border-strong: #cfd5cc;
+
+  /* Componentes */
+  --btn-primary-bg: #4b6252;
+  --btn-primary-bg-hover: #3e5545;
+  --btn-primary-text: #ffffff;
+  --btn-subtle-text: #4b6252;
+  --btn-subtle-bg: #e9eee8;
+  --danger-text: #8b493b;
+  --danger-border: #e8d7d0;
+  --danger-bg: #fff9f6;
+  --note-text: #754d38;
+  --note-border: #ead7c9;
+  --note-bg: #fbf4ee;
+  --clay: #885a42;
+  --mark-bg: #f3e7ad;
+  --mark-text: #333a35;
+  --selection-bg: #dce7dc;
+  --selection-text: #26342a;
+  --focus-ring: #9aaf9e;
+  --toast-bg: #3c5141;
+  --toast-text: #ffffff;
+  --flashcard-back: #f4f6f0;
+  --shadow-float: 0 8px 30px rgba(51, 58, 53, .1);
+  --shadow-toast: 0 5px 20px rgba(0, 0, 0, .13);
+
+  --serif: "DM Serif Display", Georgia, serif;
+  --scale: 100%;
+}
+
+/* =========================================
+   TOKENS · TEMA OSCURO
+   Bajo brillo azul, contraste suave y cálido.
+   ========================================= */
+[data-theme="dark"] {
+  color-scheme: dark;
+  accent-color: var(--accent-primary);
+
+  --bg-main: #191816;
+  --bg-sidebar: #141312;
+  --bg-card: #21201d;
+  --bg-card-hover: #292724;
+  --bg-sunken: #262421;
+  --bg-muted: #2a2825;
+  --topbar-bg: rgba(25, 24, 22, .82);
+
+  --text-primary: #dedad2;
+  --text-secondary: #969086;
+  --text-heading: #e8e2d7;
+
+  --accent-primary: #d49a6a;
+  --accent-hover: #c28757;
+  --accent-soft: rgba(212, 154, 106, .14);
+
+  --border-subtle: rgba(222, 218, 210, .09);
+  --border-strong: rgba(222, 218, 210, .18);
+
+  --btn-primary-bg: #d49a6a;
+  --btn-primary-bg-hover: #c28757;
+  --btn-primary-text: #191816;
+  --btn-subtle-text: #d49a6a;
+  --btn-subtle-bg: rgba(212, 154, 106, .12);
+  --danger-text: #e3a08c;
+  --danger-border: rgba(214, 120, 95, .35);
+  --danger-bg: rgba(214, 120, 95, .1);
+  --note-text: #e2b493;
+  --note-border: rgba(212, 154, 106, .32);
+  --note-bg: rgba(212, 154, 106, .09);
+  --clay: #d3a683;
+  --mark-bg: rgba(212, 154, 106, .28);
+  --mark-text: #f3e6d6;
+  --selection-bg: rgba(212, 154, 106, .35);
+  --selection-text: #fbf7f0;
+  --focus-ring: #d49a6a;
+  --toast-bg: #322e28;
+  --toast-text: #f0ebe1;
+  --flashcard-back: #242320;
+  --shadow-float: 0 8px 30px rgba(0, 0, 0, .5);
+  --shadow-toast: 0 5px 20px rgba(0, 0, 0, .45);
+}
+
+* { box-sizing: border-box; }
+html { background: var(--bg-main); }
+body {
+  margin: 0; min-width: 320px; min-height: 100vh; font-size: 15px;
+  color: var(--text-primary); background: var(--bg-main);
+  transition: background-color .25s ease, color .25s ease;
+}
+button, input, select { font: inherit; }
+button, select { color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+::selection { color: var(--selection-text); background: var(--selection-bg); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.muted { color: var(--text-secondary); }
+.eyebrow { color: var(--accent-primary); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }

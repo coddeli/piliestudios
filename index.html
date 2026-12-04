@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f5f0" />
+    <meta name="description" content="Espacio personal de estudio para preparar el examen final de Administración." />
+    <script>
+      // Aplica el tema guardado antes de pintar para evitar el destello claro.
+      try {
+        const saved = JSON.parse(localStorage.getItem("administracion-study-v1") || "null");
+        if (saved && saved.theme === "dark") {
+          document.documentElement.dataset.theme = "dark";
+          document.querySelector('meta[name="theme-color"]').setAttribute("content", "#191816");
+        }
+      } catch (error) {
+        /* Sin acceso a LocalStorage: se usa el tema claro. */
+      }
+    </script>
+    <title>Administración — Estudio personal</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>
