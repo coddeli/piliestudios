@@ -68,6 +68,7 @@ document.body.append(musicDock);
 let musicDockBuilt = false;
 let musicDockUrl = null;
 let state = loadState();
+let sidebarCollapsed = false;
 if (!units.some((unit) => unit.id === state.pomodoro.context.unitId)) {
   state.pomodoro.context.unitId = units[0].id;
 }
@@ -158,8 +159,8 @@ function getProgress() {
 function renderShell() {
   document.body.classList.toggle("pomodoro-focus-mode", state.pomodoro.focusMode && activeView === "pomodoro");
   app.innerHTML = `
-    <div class="app-shell ${state.pomodoro.focusMode && activeView === "pomodoro" ? "is-focus-mode" : ""}">
-      <aside class="sidebar" aria-label="Navegación principal">
+    <div class="app-shell ${state.pomodoro.focusMode && activeView === "pomodoro" ? "is-focus-mode" : ""} ${sidebarCollapsed ? "is-sidebar-collapsed" : ""}">
+      <aside id="primary-sidebar" class="sidebar" aria-label="Navegación principal">
         <div>
           <div class="brand"><div class="brand-mark" aria-hidden="true">A</div><div><div class="brand-title">piliestudio :33</div><div class="brand-subtitle">Estudio personal</div></div></div>
           <div class="nav-label">Preparación del final</div>
@@ -169,7 +170,7 @@ function renderShell() {
         <div class="sidebar-bottom">Material organizado a partir de los resúmenes proporcionados.<br>Tu progreso queda guardado en este dispositivo.</div>
       </aside>
       <main class="main-area">
-        <header class="topbar"><p class="topbar-title">Preparación del examen final</p><div class="topbar-actions"><span class="topbar-caption">${getProgress().completed} de ${getProgress().total} apartados estudiados</span><button class="theme-toggle" type="button" data-theme-toggle aria-label="Modo oscuro" aria-pressed="${state.theme === "dark"}" title="${state.theme === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro"}">${themeIcon(state.theme)}</button></div></header>
+        <header class="topbar"><div class="topbar-leading"><button class="sidebar-toggle" type="button" data-sidebar-toggle aria-label="${sidebarCollapsed ? "Mostrar" : "Ocultar"} menú lateral" aria-controls="primary-sidebar" aria-expanded="${!sidebarCollapsed}" title="${sidebarCollapsed ? "Mostrar menú lateral" : "Ocultar menú lateral"}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button><p class="topbar-title">Preparación del examen final</p></div><div class="topbar-actions"><span class="topbar-caption">${getProgress().completed} de ${getProgress().total} apartados estudiados</span><button class="theme-toggle" type="button" data-theme-toggle aria-label="Modo oscuro" aria-pressed="${state.theme === "dark"}" title="${state.theme === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro"}">${themeIcon(state.theme)}</button></div></header>
         <div id="view-root"></div>
       </main>
     </div>`;
@@ -457,10 +458,10 @@ function renderContent() {
   const next = allSections[sectionIndex + 1]?.section;
   const done = state.completedSections.includes(section.id);
   const results = contentSearch ? searchSections(units, contentSearch) : [];
-  return `<div class="content-wrap">
-    <p class="eyebrow">Biblioteca de apuntes</p><h1 class="page-heading">Leer y comprender</h1>
-    <p class="page-intro">Contenido organizado respetando títulos y numeración de los documentos fuente. El índice muestra explícitamente los apartados ausentes.</p>
-    <div class="content-tools" style="margin-top:23px">
+  return `<div class="content-wrap content-wrap-reading">
+    <p class="eyebrow reading-eyebrow">Biblioteca de apuntes</p><h1 class="page-heading reading-heading">Leer y comprender</h1>
+    <p class="page-intro reading-intro">Contenido organizado respetando títulos y numeración de los documentos fuente. El índice muestra explícitamente los apartados ausentes.</p>
+    <div class="content-tools reading-tools">
       <label class="search-field"><span class="sr-only">Buscar en todas las unidades</span><input id="content-search" type="search" value="${escapeHTML(contentSearch)}" placeholder="Buscar conceptos, autores o temas…" autocomplete="off"></label>
       <label class="sr-only" for="unit-picker">Elegir unidad</label><select class="select" id="unit-picker">${units.map((item) => `<option value="${item.id}" ${item.id === unit.id ? "selected" : ""}>${escapeHTML(item.number)} · ${escapeHTML(item.title)}</option>`).join("")}</select>
     </div>
@@ -1012,6 +1013,9 @@ document.addEventListener("click", (event) => {
   } else if (target.dataset.view) {
     event.preventDefault();
     setView(target.dataset.view);
+  } else if (target.hasAttribute("data-sidebar-toggle")) {
+    sidebarCollapsed = !sidebarCollapsed;
+    renderPage();
   } else if (target.hasAttribute("data-theme-toggle")) {
     state.theme = state.theme === "dark" ? "light" : "dark";
     persist();

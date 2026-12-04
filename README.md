@@ -67,7 +67,7 @@ No abras `index.html` con doble clic (`file://`): los módulos ES y los imports 
 
 ## Lectura en escritorio y pantallas intermedias
 
-En escritorio, la navegación lateral y el índice de contenidos permanecen accesibles mientras recorrés la lectura; el ancho de los párrafos se limita para facilitar la lectura prolongada. En pantallas intermedias las grillas y el índice ajustan sus proporciones; en móvil se mantiene la navegación desplazable y el selector de apartados.
+En escritorio, Apuntes usa un contenedor de hasta 1520 px, un índice lateral fijo de 300 px que se mantiene visible con scroll propio y una columna de lectura amplia; los párrafos se limitan a 72ch para facilitar la lectura prolongada. El botón junto al título superior permite colapsar y restaurar el menú principal. En pantallas intermedias las grillas se ajustan; en móvil el índice se convierte en selector de apartados y la navegación puede ocultarse desde el mismo botón.
 
 ## Editar o agregar apuntes
 
