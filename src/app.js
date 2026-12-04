@@ -156,6 +156,10 @@ function getProgress() {
   return calculateProgress(units, state.completedSections);
 }
 
+function applyFontScale() {
+  document.documentElement.style.setProperty("--scale", String((state.fontScale || 100) / 100));
+}
+
 function renderShell() {
   document.body.classList.toggle("pomodoro-focus-mode", state.pomodoro.focusMode && activeView === "pomodoro");
   app.innerHTML = `
@@ -174,7 +178,7 @@ function renderShell() {
         <div id="view-root"></div>
       </main>
     </div>`;
-  document.documentElement.style.setProperty("--scale", `${state.fontScale || 100}%`);
+  applyFontScale();
 }
 
 function renderPage() {
@@ -1143,7 +1147,7 @@ app.addEventListener("change", (event) => {
   } else if (event.target.id === "font-scale") {
     state.fontScale = Number(event.target.value);
     persist();
-    document.documentElement.style.setProperty("--scale", `${state.fontScale}%`);
+    applyFontScale();
   } else if (event.target.id === "pomodoro-unit") {
     const unit = units.find((item) => item.id === event.target.value);
     if (unit) {
