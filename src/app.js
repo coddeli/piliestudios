@@ -162,7 +162,7 @@ function renderShell() {
     <div class="app-shell ${state.pomodoro.focusMode && activeView === "pomodoro" ? "is-focus-mode" : ""} ${sidebarCollapsed ? "is-sidebar-collapsed" : ""}">
       <aside id="primary-sidebar" class="sidebar" aria-label="Navegación principal">
         <div>
-          <div class="brand"><div class="brand-mark" aria-hidden="true">A</div><div><div class="brand-title">piliestudio :33</div><div class="brand-subtitle">Estudio personal</div></div></div>
+          <div class="brand"><div class="brand-mark" aria-hidden="true">A</div><div><div class="brand-title">piliestudio :33</div><div class="brand-subtitle">te amo gorda</div></div></div>
           <div class="nav-label">Preparación del final</div>
           <nav><ul class="nav-list">${navItems.map(([id, label, icon]) => `
             <li><a class="nav-link" href="#${id}" data-view="${id}" ${activeView === id ? 'aria-current="page"' : ""}><span class="nav-icon" aria-hidden="true">${icon}</span>${label}</a></li>`).join("")}</ul></nav>
