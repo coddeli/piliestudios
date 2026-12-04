@@ -86,6 +86,9 @@ mark { padding: 0 .08em; border-radius: 2px; color: var(--mark-text); background
 .music-widget.is-minimized { width: auto; padding: 7px 10px; }
 .music-widget-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 9px; }
 .music-widget.is-minimized .music-widget-head { margin: 0; }
+.music-widget-body { position: relative; }
+.music-widget.is-minimized .music-widget-body { position: absolute; top: 0; left: -10000px; width: 340px; opacity: 0; pointer-events: none; }
+.music-widget-hint { padding: 4px 0 8px; font-size: 11px; }
 .music-widget-title { font-size: 11px; font-weight: 600; }
 .icon-button { display: inline-grid; width: 30px; height: 30px; place-items: center; border: 1px solid var(--border-subtle); border-radius: 5px; background: var(--bg-card); }
 .icon-button:hover { background: var(--bg-card-hover); }

@@ -23,6 +23,12 @@ const allCards = [
   ...cards4.map((card) => ({ ...card, unitId: "unit-4" })),
 ];
 const app = document.querySelector("#app");
+const musicDock = document.createElement("aside");
+musicDock.className = "music-widget is-minimized";
+musicDock.setAttribute("aria-label", "Reproductor musical");
+document.body.append(musicDock);
+let musicDockBuilt = false;
+let musicDockUrl = null;
 let state = loadState();
 let activeView = "home";
 let selectedSection = state.lastSection || allSections[0].section.id;
@@ -96,7 +102,7 @@ function renderShell() {
     <div class="app-shell">
       <aside class="sidebar" aria-label="Navegación principal">
         <div>
-          <div class="brand"><div class="brand-mark" aria-hidden="true">A</div><div><div class="brand-title">Administración</div><div class="brand-subtitle">Estudio personal</div></div></div>
+          <div class="brand"><div class="brand-mark" aria-hidden="true">A</div><div><div class="brand-title">piliestudio :33</div><div class="brand-subtitle">Estudio personal</div></div></div>
           <div class="nav-label">Preparación del final</div>
           <nav><ul class="nav-list">${navItems.map(([id, label, icon]) => `
             <li><a class="nav-link" href="#${id}" data-view="${id}" ${activeView === id ? 'aria-current="page"' : ""}><span class="nav-icon" aria-hidden="true">${icon}</span>${label}</a></li>`).join("")}</ul></nav>
@@ -107,7 +113,6 @@ function renderShell() {
         <header class="topbar"><p class="topbar-title">Preparación del examen final</p><div class="topbar-actions"><span class="topbar-caption">${getProgress().completed} de ${getProgress().total} apartados estudiados</span><button class="theme-toggle" type="button" data-theme-toggle aria-label="Modo oscuro" aria-pressed="${state.theme === "dark"}" title="${state.theme === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro"}">${themeIcon(state.theme)}</button></div></header>
         <div id="view-root"></div>
       </main>
-      ${renderMusicWidget()}
     </div>`;
   document.documentElement.style.setProperty("--scale", `${state.fontScale || 100}%`);
 }
@@ -124,6 +129,7 @@ function renderPage() {
     const body = document.querySelector(".article-body");
     if (body && contentSearch) highlightText(body, contentSearch);
   }
+  renderMusicDock();
   updateTimerDisplay();
 }
 
@@ -269,8 +275,8 @@ function renderSettings() {
     <section class="panel" style="margin-top:24px">
       <div class="settings-section"><h2>Pomodoro</h2><p>Duración de los ciclos. Los cambios se aplican al próximo ciclo y reinician el temporizador actual.</p><form id="timer-settings" class="field-row"><label class="field">Concentración (minutos)<input class="input" type="number" name="focus" min="1" max="180" required value="${state.pomodoro.focusMinutes}"></label><label class="field">Descanso (minutos)<input class="input" type="number" name="break" min="1" max="60" required value="${state.pomodoro.breakMinutes}"></label><button class="button" type="submit">Guardar duración</button></form></div>
       <div class="settings-section"><h2>Lectura</h2><p>Ajustá el tamaño tipográfico de los apuntes.</p><label class="field">Tamaño de letra<select class="select" id="font-scale"><option value="90" ${state.fontScale === 90 ? "selected" : ""}>Pequeño</option><option value="100" ${state.fontScale === 100 ? "selected" : ""}>Normal</option><option value="110" ${state.fontScale === 110 ? "selected" : ""}>Grande</option><option value="120" ${state.fontScale === 120 ? "selected" : ""}>Muy grande</option></select></label></div>
-      <div class="settings-section"><h2>Música de estudio</h2><p>Pegá una URL de playlist, álbum o canción de Spotify. Se usa el reproductor oficial; no se solicitan credenciales ni se retransmite audio.</p>
-        <form id="spotify-form" class="field-row"><label class="field" style="flex:1;min-width:min(100%,300px)">URL de Spotify<input class="input" type="url" name="spotify" placeholder="https://open.spotify.com/playlist/…" value="${escapeHTML(state.playlistUrl)}"></label><button class="button" type="submit">Guardar enlace</button>${state.playlistUrl ? '<button class="button secondary" type="button" data-clear-music>Quitar</button>' : ""}</form><div id="spotify-error" class="article-note" hidden style="margin-top:12px"></div>${state.playlistUrl ? `<div style="margin-top:16px">${spotifyEmbed(state.playlistUrl) || '<p class="article-note">El enlace guardado no es una URL de contenido de Spotify reconocida.</p>'}</div>` : ""}
+      <div class="settings-section"><h2>Música de estudio</h2><p>Pegá una URL de playlist, álbum, canción, artista o episodio de Spotify (también funciona la URI <code>spotify:album:…</code>). Se usa el reproductor oficial; no se solicitan credenciales ni se retransmite audio. El navegador no lo inicia solo: pulsá ▶ dentro del reproductor.</p>
+        <form id="spotify-form" class="field-row"><label class="field" style="flex:1;min-width:min(100%,300px)">URL de Spotify<input class="input" type="url" name="spotify" placeholder="https://open.spotify.com/album/…" value="${escapeHTML(state.playlistUrl)}"></label><button class="button" type="submit">Guardar enlace</button>${state.playlistUrl ? '<button class="button secondary" type="button" data-clear-music>Quitar</button>' : ""}</form><div id="spotify-error" class="article-note" hidden style="margin-top:12px"></div><p class="muted" style="margin:12px 0 0;font-size:11px">El reproductor aparece abajo a la derecha y sigue sonando mientras navegás. Si no se inicia solo, pulsá ▶ dentro del recuadro: los navegadores bloquean el autoplay.</p>
       </div>
       <div class="settings-section"><h2>Progreso local</h2><p>Se guardan apartados completados, tarjetas calificadas, preferencias, sesiones Pomodoro y enlace musical en LocalStorage. No se envían a ningún servidor.</p><button class="button danger" data-reset-progress>Restablecer progreso</button></div>
     </section>
@@ -278,16 +284,69 @@ function renderSettings() {
   </div>`;
 }
 
-function spotifyEmbed(value) {
-  const match = String(value).trim().match(/^https?:\/\/(?:www\.)?open\.spotify\.com\/(playlist|album|track)\/([A-Za-z0-9]+)(?:[/?#].*)?$/i);
-  if (!match) return "";
-  return `<iframe class="spotify-frame" src="https://open.spotify.com/embed/${match[1].toLowerCase()}/${match[2]}" title="Reproductor de Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
+const SPOTIFY_TYPES = ["playlist", "album", "track", "artist", "episode", "show"];
+
+function parseSpotifyLink(value) {
+  const input = String(value || "").trim();
+  if (!input) return null;
+
+  // URI nativa copiada desde la app de escritorio: spotify:album:ID
+  const uriMatch = input.match(/^spotify:(playlist|album|track|artist|episode|show):([A-Za-z0-9]+)$/i);
+  if (uriMatch) return { type: uriMatch[1].toLowerCase(), id: uriMatch[2] };
+
+  let url;
+  try {
+    url = new URL(input);
+  } catch (error) {
+    return null;
+  }
+  if (!/^(open\.spotify\.com|play\.spotify\.com)$/i.test(url.hostname)) return null;
+
+  const parts = url.pathname.split("/").filter(Boolean);
+  // Spotify intercala el idioma en los enlaces compartidos: /intl-es/album/ID
+  while (parts.length && /^intl-[a-z]{2}(-[a-z]{2})?$/i.test(parts[0])) parts.shift();
+  // También acepta la URL del iframe ya generado: /embed/album/ID
+  if (parts[0]?.toLowerCase() === "embed") parts.shift();
+
+  const type = parts[0]?.toLowerCase();
+  const id = parts[1];
+  if (!SPOTIFY_TYPES.includes(type) || !/^[A-Za-z0-9]+$/.test(id || "")) return null;
+  return { type, id };
 }
 
-function renderMusicWidget() {
-  if (activeView === "settings") return "";
+function spotifyEmbed(value) {
+  const link = parseSpotifyLink(value);
+  if (!link) return "";
+  return `<iframe class="spotify-frame" src="https://open.spotify.com/embed/${link.type}/${link.id}" title="Reproductor de Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>`;
+}
+
+function renderMusicDock() {
+  if (!musicDockBuilt) {
+    musicDock.innerHTML = `<div class="music-widget-head"><span class="music-widget-title">♫ Música de estudio</span><button class="icon-button" data-music-toggle></button></div><div class="music-widget-body"></div>`;
+    musicDockBuilt = true;
+  }
+
+  musicDock.classList.toggle("is-minimized", musicMinimized);
+  const toggle = musicDock.querySelector("[data-music-toggle]");
+  toggle.textContent = musicMinimized ? "+" : "−";
+  toggle.setAttribute("aria-label", musicMinimized ? "Expandir reproductor musical" : "Minimizar reproductor musical");
+
+  const body = musicDock.querySelector(".music-widget-body");
+  body.inert = musicMinimized;
+  body.setAttribute("aria-hidden", String(musicMinimized));
+
+  if (state.playlistUrl === musicDockUrl) return;
+  musicDockUrl = state.playlistUrl;
+
+  if (!state.playlistUrl) {
+    body.innerHTML = `<div class="muted music-widget-hint">Agregá una URL de Spotify desde configuración.</div><button class="text-button" data-view="settings">Configurar reproductor →</button>`;
+    return;
+  }
+
   const embed = spotifyEmbed(state.playlistUrl);
-  return `<aside class="music-widget ${musicMinimized ? "is-minimized" : ""}" aria-label="Reproductor musical"><div class="music-widget-head"><span class="music-widget-title">♫ Música de estudio</span><button class="icon-button" data-music-toggle aria-label="${musicMinimized ? "Expandir reproductor musical" : "Minimizar reproductor musical"}">${musicMinimized ? "+" : "−"}</button></div>${musicMinimized ? "" : embed || `<div class="muted" style="font-size:11px;padding:4px 0 8px">Agregá una URL de Spotify desde configuración.</div><button class="text-button" data-view="settings">Configurar reproductor →</button>`}${!musicMinimized && embed ? '<button class="text-button" data-view="settings" style="margin-top:7px">Cambiar enlace</button>' : ""}</aside>`;
+  body.innerHTML = embed
+    ? `${embed}<button class="text-button" data-view="settings" style="margin-top:7px">Cambiar enlace</button>`
+    : `<div class="article-note" style="margin:0 0 8px">El enlace guardado no es una URL de contenido de Spotify reconocida. Volvé a configurarlo.</div><button class="text-button" data-view="settings">Configurar reproductor →</button>`;
 }
 
 function setView(view) {
@@ -387,7 +446,7 @@ function updateTimerDisplay() {
   document.title = snapshot.status === "running" ? `${formatTime(snapshot.remainingMs)} · Administración` : "Administración — Estudio personal";
 }
 
-app.addEventListener("click", (event) => {
+document.addEventListener("click", (event) => {
   const target = event.target.closest("button, a, #flashcard");
   if (!target) return;
   if (target.id === "flashcard") {
@@ -422,10 +481,11 @@ app.addEventListener("click", (event) => {
     if (musicMinimized && !state.playlistUrl) {
       activeView = "settings";
       musicMinimized = false;
+      renderPage();
     } else {
       musicMinimized = !musicMinimized;
+      renderMusicDock();
     }
-    renderPage();
   } else if (target.hasAttribute("data-reset-progress")) {
     if (window.confirm("¿Restablecer el progreso, las tarjetas calificadas, las preferencias y el enlace musical? Esta acción no se puede deshacer.")) {
       state = resetState();
@@ -434,12 +494,14 @@ app.addEventListener("click", (event) => {
       selectedSection = allSections[0].section.id;
       currentCardId = null;
       contentSearch = "";
+      musicMinimized = true;
       applyTheme();
       renderPage();
       toast("Progreso restablecido.");
     }
   } else if (target.hasAttribute("data-clear-music")) {
     state.playlistUrl = "";
+    musicMinimized = true;
     persist();
     renderPage();
   } else if (target.id === "timer-toggle") {
@@ -507,14 +569,18 @@ app.addEventListener("submit", (event) => {
     const url = new FormData(event.target).get("spotify").trim();
     if (!spotifyEmbed(url)) {
       const error = document.querySelector("#spotify-error");
+      const shortLink = /^https?:\/\/(?:www\.)?spotify\.link\//i.test(url);
       error.hidden = false;
-      error.textContent = "URL no reconocida. Usá un enlace open.spotify.com de playlist, álbum o canción.";
+      error.textContent = shortLink
+        ? "Los enlaces spotify.link son redirecciones cortas. Abrilos, esperá a que cargue Spotify y copiá la URL de open.spotify.com (o la URI spotify:album:…)."
+        : "URL no reconocida. Usá un enlace de open.spotify.com (playlist, álbum, canción, artista o episodio) o una URI spotify:album:….";
       return;
     }
     state.playlistUrl = url;
+    musicMinimized = false;
     persist();
     renderPage();
-    toast("Enlace de Spotify guardado.");
+    toast("Enlace de Spotify guardado. Pulsá ▶ en el reproductor.");
   }
 });
 

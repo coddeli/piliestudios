@@ -70,10 +70,16 @@ El botón con forma de luna o sol en la barra superior alterna entre el tema cla
 
 ## Reproductor de Spotify
 
-En Configuración, pegá una URL de `open.spotify.com` de playlist, álbum o canción. Se carga el embed oficial de Spotify; el usuario puede minimizarlo. La reproducción y disponibilidad dependen de Spotify y de las restricciones del navegador. No se piden credenciales ni se descarga música.
+En Configuración, pegá una URL de `open.spotify.com` de playlist, álbum, canción, artista o episodio (también se aceptan enlaces con prefijo de idioma como `/intl-es/` y URIs `spotify:album:…`). Se carga el embed oficial de Spotify en un reproductor flotante que se puede minimizar y que **sigue sonando al cambiar de vista**. La reproducción no es automática: hay que pulsar ▶ dentro del reproductor. La disponibilidad depende de Spotify y de las restricciones del navegador. No se piden credenciales ni se descarga música. Los enlaces cortos `spotify.link` no se pueden incrustar directamente: hay que abrirlos y copiar la URL final.
 
 ## Persistencia y despliegue
 
 El progreso se guarda localmente en el navegador; borrar los datos del sitio o cambiar de navegador/dispositivo elimina o no comparte ese progreso. Configuración ofrece una acción confirmada para restablecerlo.
 
-El proyecto está preparado para Vercel con `vercel.json`: importá el directorio, usá `npm run build` como comando de build y `dist` como directorio de salida. No requiere variables de entorno ni backend.
+### GitHub Pages
+
+El workflow `.github/workflows/deploy.yml` compila el proyecto y publica `dist/` en GitHub Pages en cada push a `main`. Requiere una única configuración en el repositorio: **Settings → Pages → Build and deployment → Source: GitHub Actions**. No hay que subir `dist/` al repositorio. La URL queda en `https://<usuario>.github.io/<repositorio>/`.
+
+### Vercel
+
+El proyecto también está preparado para Vercel con `vercel.json`: importá el directorio, usá `npm run build` como comando de build y `dist` como directorio de salida. No requiere variables de entorno ni backend.
