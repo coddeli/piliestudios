@@ -24,6 +24,7 @@ nav { min-width: 0; }
 .topbar-title { margin: 0; font-size: 13px; font-weight: 600; }
 .topbar-actions { display: flex; align-items: center; gap: 14px; }
 .topbar-caption { color: var(--text-secondary); font-size: 12px; }
+.subject-picker { width: min(190px, 24vw); min-width: 120px; min-height: 36px; padding: 0 9px; font-size: 12px; }
 .theme-toggle {
   display: grid; width: 36px; height: 36px; place-items: center; flex-shrink: 0;
   padding: 0; border: 1px solid var(--border-subtle); border-radius: 50%;
@@ -67,7 +68,12 @@ nav { min-width: 0; }
   .grid-2, .grid-3, .split-layout { grid-template-columns: 1fr; }
   .content-wrap { padding: 27px 17px 54px; }
   .content-wrap.content-wrap-reading { padding: 22px 17px 45px; }
-  .topbar { padding: 0 17px; }
+  .topbar { gap: 8px; padding: 0 17px; }
+  .topbar-leading { flex: 1; gap: 7px; }
+  .topbar-title { overflow: hidden; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+  .topbar-actions { flex: 0 0 auto; gap: 6px; }
+  .topbar-caption { display: none; }
+  .subject-picker { width: clamp(100px, 30vw, 145px); min-width: 100px; padding: 0 7px; font-size: 11px; }
   .page-heading { font-size: 36px; }
 }
 @media (max-width: 420px) {

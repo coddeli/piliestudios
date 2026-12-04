@@ -1,6 +1,6 @@
 # Administración — estudio personal
 
-Aplicación estática, responsive y sin backend para preparar el examen final de Administración. Los apuntes, las flashcards y las actividades de práctica se almacenan en módulos JavaScript locales; el progreso y las preferencias se guardan en LocalStorage.
+Aplicación estática, responsive y sin backend para preparar el examen final de Administración. Los apuntes, las flashcards y las actividades de práctica se almacenan como archivos JSON locales en `public/content/`; el progreso y las preferencias se guardan en LocalStorage.
 
 ## Ejecutar localmente
 
@@ -26,9 +26,20 @@ index.html
 vite.config.js
 vercel.json
 .gitignore
+public/
+  content/
+    catalog.json
+    administracion/
+      subject.json
+      units/unit-*.json
+      flashcards/unit-*.json
+      practice/unit-*.json
 src/
   app.js
+  views/
+    renderers.js
   data/
+    contentBlocks.js
     units/
       unit-1.js
       unit-2.js
@@ -45,6 +56,8 @@ src/
       unit-3.js
       unit-4.js
   services/
+    contentCatalog.js
+    contentRenderer.js
     exam.js
     flashcards.js
     pomodoroEngine.js
@@ -63,21 +76,33 @@ src/
     layout.css
 ```
 
-No abras `index.html` con doble clic (`file://`): los módulos ES y los imports de CSS requieren un servidor. Usá `npm run dev` o `npm run preview`.
+Los módulos de `src/data/units/`, `src/data/flashcards/` y `src/data/practice/` quedan como referencia y fixture de las pruebas de conversión; la aplicación ya no los importa.
+
+No abras `index.html` con doble clic (`file://`): los módulos ES, los imports de CSS y la carga con `fetch` requieren un servidor. Usá `npm run dev` o `npm run preview`.
 
 ## Lectura en escritorio y pantallas intermedias
 
 En escritorio, Apuntes usa un contenedor de hasta 1520 px, un índice lateral fijo de 300 px que se mantiene visible con scroll propio y una columna de lectura amplia; los párrafos se limitan a 72ch para facilitar la lectura prolongada. El botón junto al título superior permite colapsar y restaurar el menú principal. En pantallas intermedias las grillas se ajustan; en móvil el índice se convierte en selector de apartados y la navegación puede ocultarse desde el mismo botón.
 
+## Catálogo de materias y contenido
+
+`public/content/catalog.json` lista las materias disponibles y apunta a los metadatos de cada una. Para Administración, `public/content/administracion/subject.json` declara las unidades y las rutas relativas a su contenido, flashcards y práctica. Todos los archivos incluyen `schemaVersion: 1`; una versión distinta, un JSON inválido o un archivo ausente detienen la carga con un mensaje explícito y la opción de reintentar.
+
+El selector de materia de la barra superior se genera desde ese catálogo. Al cambiar de materia se cargan sus archivos declarados y se mantiene el progreso separado en LocalStorage; el Pomodoro y las preferencias globales siguen compartidos. El cargador (`src/services/contentCatalog.js`) solo acepta rutas locales relativas, sin `..` ni URLs absolutas, y valida que los IDs sean únicos, que las actividades apunten a apartados existentes y que los bloques usen tipos permitidos. El contenido se lee con `fetch` desde rutas relativas, por lo que funciona en GitHub Pages bajo subruta y en `npm run preview`. No se guarda contenido académico en LocalStorage.
+
+Las plantillas de las vistas están separadas en `src/views/renderers.js`; `src/app.js` conserva el estado de la interfaz, el enrutado y los controladores de eventos. Las pruebas incluyen una materia mínima de fixture para verificar que el cargador y las relaciones de contenido no dependen de Administración; no se publica como contenido de estudio.
+
 ## Editar o agregar apuntes
 
-Cada módulo de `src/data/units/` exporta una unidad con `id`, `number`, `title`, `description` y una lista `sections`. Cada sección contiene su identificador, numeración fuente, título, cuerpo HTML estático y texto indexable (`plainText`). Para agregar contenido, conservá el formato de sección usado en el archivo correspondiente y añadí su identificador y número original. El cuerpo admite párrafos, listas, definiciones destacadas y tablas HTML.
+Cada archivo `public/content/administracion/units/unit-*.json` contiene `unitId` y una lista `sections`. Cada sección tiene `id`, numeración fuente, título y una lista de `blocks`. Los tipos de bloque admitidos son `paragraph`, `definition`, `subtitle`, `list` y `table`; el texto se guarda como dato plano, nunca como HTML ni código. `plainText` se deriva de los bloques para la búsqueda, así que no hace falta escribirlo a mano.
+
+Para agregar contenido, conservá el identificador y el número original del apartado. Si agregás una unidad, declarala en `subject.json` con las rutas a sus tres archivos JSON. Para agregar otra materia, creá su carpeta bajo `public/content/`, sus metadatos y archivos por unidad con los mismos esquemas, y agregá una entrada con ID único en `catalog.json`; aparecerá automáticamente en el selector. El renderizador (`src/services/contentRenderer.js`) construye el DOM de forma segura y no interpreta etiquetas ni atributos provenientes del JSON.
 
 Las ausencias se conservan expresamente: el documento de la Unidad 2 comienza en 2.2 (no incluye 2.1) y el de la Unidad 4 pasa de 4.2 a 4.4 (no incluye 4.3). No se completaron esos apartados con fuentes externas.
 
 ## Agregar flashcards
 
-Cada archivo de `src/data/flashcards/` exporta un arreglo de tarjetas con `id` único, `sectionId` existente, `question` y `answer`. La aplicación completa la unidad a partir del archivo. Para sumar una nueva unidad, agregá su módulo de apuntes y de tarjetas e importalos en `src/app.js`.
+Cada archivo `public/content/administracion/flashcards/unit-*.json` exporta `cards`, un arreglo de tarjetas con `id` único, `sectionId` existente, `question` y `answer`. La aplicación completa la unidad a partir del archivo. Para sumar una nueva unidad, agregá su archivo de apuntes y de tarjetas y declarala en `subject.json`.
 
 Las calificaciones «Mal», «Más o menos» y «Bien» quedan guardadas con fecha y cantidad de repasos; las tarjetas problemáticas (mal o más o menos) pueden filtrarse desde Flashcards. El orden mezclado se conserva durante el repaso y la navegación entre vistas. También podés marcar favoritas y filtrarlas.
 
@@ -111,7 +136,7 @@ Cada apartado incluye un bloque de práctica con tres actividades vinculadas a s
 - **Preguntas abiertas:** permiten escribir una respuesta, compararla con una referencia y autoevaluarse con «No la sabía», «Más o menos» o «La sabía». No hay corrección automática; se guardan el borrador y la última autoevaluación.
 - **Multiple choice:** registra la opción elegida, indica si fue correcta y explica la respuesta. El intento puede repetirse.
 
-Los datos viven en `src/data/practice/unit-*.js`, organizados por `sectionId`. Si un apartado no tuviera preguntas verificadas, la interfaz lo indica explícitamente y no inventa actividades. Los tests comprueban que cada sección tenga práctica, que los identificadores pertenezcan al apartado correcto y que las opciones tengan una respuesta válida y una explicación.
+Los datos viven en `public/content/administracion/practice/unit-*.json`, organizados por `sectionId`. Si un apartado no tuviera preguntas verificadas, la interfaz lo indica explícitamente y no inventa actividades. Los tests comprueban que cada sección tenga práctica, que los identificadores pertenezcan al apartado correcto y que las opciones tengan una respuesta válida y una explicación.
 
 ## Tema claro y oscuro
 

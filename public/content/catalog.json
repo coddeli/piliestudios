@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "subjects": [
+    {
+      "id": "administracion",
+      "title": "Administración",
+      "description": "Materia de estudio para preparar el examen final.",
+      "metadata": "administracion/subject.json"
+    }
+  ]
+}

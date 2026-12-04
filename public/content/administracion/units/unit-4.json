@@ -1,0 +1,1048 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-4",
+  "sections": [
+    {
+      "id": "u4-4-1",
+      "number": "4.1",
+      "title": "Diseño organizativo: fundamentos y modelos",
+      "blocks": [
+        {
+          "type": "definition",
+          "text": "El diseño organizativo es el pilar mediante el cual la empresa adapta sus medios a los planes y objetivos fijados en el planeamiento."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Organizar:",
+          "text": "dotar de una estructura, plan o modo de funcionamiento que suministre los medios para ejecutar actividades en forma coordinada. Estructura organizacional: descripción ordenada y jerárquica de las unidades administrativas."
+        },
+        {
+          "type": "subtitle",
+          "text": "Importancia del diseño (Gareth Jones, 2008)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Por la competencia global y el avance de las TI, es una prioridad gerencial. Impacta en cuatro capacidades:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Capacidad",
+            "Qué permite"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Enfrentar contingencias"
+              },
+              {
+                "text": "Planificar ante cambios del entorno y controlar recursos críticos (reestructuraciones, acuerdos externos)."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Ventaja competitiva sostenible"
+              },
+              {
+                "text": "Estructura y cultura bien diseñadas son difíciles de imitar (a diferencia de la tecnología o la I+D)."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Administrar la diversidad"
+              },
+              {
+                "text": "Adaptarse a cambios demográficos y optimizar el talento."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Eficacia e innovación"
+              },
+              {
+                "text": "Reducir costos, acelerar procesos y estimular el espíritu emprendedor."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Conceptos de la teoría organizacional"
+        },
+        {
+          "type": "paragraph",
+          "text": "Estudia cómo funcionan las organizaciones y cómo interactúan con su ambiente."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Estructura:",
+              "text": "sistema formal de tareas y autoridad que controla cómo se coordinan acciones y recursos. Evoluciona al crecer la organización."
+            },
+            {
+              "term": "Cultura:",
+              "text": "valores y normas compartidos que controlan las interacciones internas y externas."
+            },
+            {
+              "term": "Diseño:",
+              "text": "proceso por el cual los gerentes seleccionan y administran estructura y cultura para lograr las metas."
+            },
+            {
+              "term": "Cambio:",
+              "text": "paso del estado actual a uno futuro deseado para ganar efectividad y crear valor; es rediseño continuo."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Subfunciones de organizar (Aramburu Goya y Rivera Hernáez, 2010)"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "term": "Especialización:",
+              "text": "cómo repartir el trabajo (división, contenido de puestos, capacitación)."
+            },
+            {
+              "term": "Coordinación:",
+              "text": "cómo integrarlo (departamentalización, planificación y control, dispositivos de enlace)."
+            },
+            {
+              "term": "Formalización:",
+              "text": "grado de definición de actividades y de capacidad de decisión de cada puesto."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Desagregación del trabajo (Rodríguez Valencia)"
+        },
+        {
+          "type": "paragraph",
+          "lead": "Abanico invertido:",
+          "text": "se parte de los fines generales, de la función (abanico cerrado) a las tareas (abanico abierto), y luego se distribuyen recursos."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Función:",
+              "text": "acción genérica o conjunto de actividades complementarias para lograr un objetivo."
+            },
+            {
+              "term": "Actividades y tareas:",
+              "text": "desglose de la función en acciones específicas, hasta unidades mínimas indivisibles."
+            },
+            {
+              "term": "Responsabilidad:",
+              "text": "obligación de responder por los deberes del puesto. Es personal."
+            },
+            {
+              "term": "Autoridad formal:",
+              "text": "derecho impersonal, basado en el puesto, para decidir y exigir. La informal se basa en la capacidad personal."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La autoridad se delega; la responsabilidad no se pierde, se comparte."
+        },
+        {
+          "type": "subtitle",
+          "text": "Puesto y unidad organizativa"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "",
+            "Puesto de trabajo",
+            "Unidad organizativa / órgano"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Autor"
+              },
+              {
+                "text": "Chiavenato (2020)"
+              },
+              {
+                "text": "Elio de Zuani (2016)"
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Concepto"
+              },
+              {
+                "text": "Conjunto de funciones con posición definida en el organigrama."
+              },
+              {
+                "text": "Conjunto de puestos que cierran un proceso homogéneo bajo un responsable."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Clave"
+              },
+              {
+                "text": "Surge de la división del trabajo. Primero se definen puestos y luego se agrupan."
+              },
+              {
+                "text": "Requiere funciones y tareas, mínimo dos personas (jefe y subordinado) y un puesto responsable."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No son unidades: un puesto («Oficial de Policía»), una persona («Susana García»), un proceso aislado («Lavado») ni un cargo («Gerente de Ventas» en vez de «Gerencia de Ventas»)."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Criterios para crear órganos:",
+          "text": "importancia de la función, competencias especializadas, frecuencia de la actividad y necesidad de coordinación."
+        },
+        {
+          "type": "subtitle",
+          "text": "Nuevas formas de trabajo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hoy se busca la hibridación: estabilidad de los controles tradicionales más arquitecturas dinámicas."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Puestos líquidos y por proyecto:",
+              "text": "definidos por el objetivo, sin tareas fijas."
+            },
+            {
+              "term": "Ad-hoc:",
+              "text": "para problemas únicos; se disuelven al concluir."
+            },
+            {
+              "term": "Flexibles:",
+              "text": "adaptan responsabilidades en cada fase."
+            },
+            {
+              "term": "Células autónomas:",
+              "text": "equipos pequeños y multidisciplinarios con plena autonomía."
+            },
+            {
+              "term": "Autogestionadas:",
+              "text": "definen métodos y ritmos; rinden cuentas por el resultado."
+            },
+            {
+              "term": "De alto rendimiento:",
+              "text": "especialistas para retos muy complejos."
+            },
+            {
+              "term": "Tribus:",
+              "text": "agrupan equipos (hasta unas 150 personas, ley de Dunbar) con una visión común."
+            },
+            {
+              "term": "Squads:",
+              "text": "6 a 10 personas, de principio a fin, en forma iterativa (Scrum/Kanban)."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Rasgos estructurales de los negocios digitales"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Co-evolución:",
+              "text": "la estructura evoluciona junto con la estrategia; predominan configuraciones flexibles y poco formalizadas."
+            },
+            {
+              "term": "Puestos líquidos y agilidad:",
+              "text": "células, tribus y squads reemplazan cargos fijos."
+            },
+            {
+              "term": "Redarquías:",
+              "text": "autoridad basada en el conocimiento, distribuida en red."
+            },
+            {
+              "term": "Integración externa:",
+              "text": "plataformas, socios globales y talento descentralizado (gig economy)."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Proceso de diseño y principios"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tres etapas: 1) dividir el trabajo en tareas elementales, 2) agruparlas en órganos con un responsable, 3) fijar líneas de enlace (autoridad y comunicación)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Principio",
+            "Concepto",
+            "En la era digital"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "División del trabajo"
+              },
+              {
+                "text": "Fraccionar la tarea total; eleva productividad y destreza (Adam Smith)."
+              },
+              {
+                "text": "La IA asume lo repetitivo: perfiles híbridos y polivalentes."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Cadena de mando"
+              },
+              {
+                "text": "Escala de autoridad de la alta gerencia a la base."
+              },
+              {
+                "text": "Se acorta con redes y redarquías; pesa el aporte más que el rango."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Tramo de control"
+              },
+              {
+                "text": "Máximo de subordinados que un jefe supervisa eficazmente."
+              },
+              {
+                "text": "La analítica y los tableros lo amplían y aplanan la pirámide."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Autoridad formal"
+              },
+              {
+                "text": "Derecho del puesto a dar órdenes."
+              },
+              {
+                "text": "Se delega; la responsabilidad se comparte."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Unidad de mando"
+              },
+              {
+                "text": "Un único superior por subordinado."
+              },
+              {
+                "text": "Varios líderes (Product Owner, Líder Técnico, Gerente); coherencia por objetivos."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Unidad de objetivos"
+              },
+              {
+                "text": "Todos alineados a las metas generales."
+              },
+              {
+                "text": "Gestión ágil por objetivos (OKRs)."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Tramo de control"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Graicunas:",
+              "text": "al sumar subordinados, las relaciones crecen en razón geométrica."
+            },
+            {
+              "term": "Estrecho:",
+              "text": "estructura alta o «en racimo»: más supervisión, comunicación larga y costosa."
+            },
+            {
+              "term": "Amplio:",
+              "text": "estructura plana o «en rastrillo»: comunicación corta y ligera."
+            },
+            {
+              "term": "Cadena mínima de mando:",
+              "text": "mantener la organización tan plana como sea posible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4-4-2",
+      "number": "4.2",
+      "title": "Medios de expresión formal: organigramas y manuales",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La formalización, tercera subfunción de organizar, vuelca por escrito el diseño mediante organigramas y manuales."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Gilli, citando a Mintzberg:",
+          "text": "al crecer la empresa se formaliza para reducir la variabilidad del comportamiento, coordinar con precisión, lograr consistencia en la producción y asegurar imparcialidad a clientes y empleados."
+        },
+        {
+          "type": "subtitle",
+          "text": "Organigrama"
+        },
+        {
+          "type": "definition",
+          "text": "Representación gráfica simplificada de la estructura formal de una institución o de una de sus áreas."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Gilli:",
+              "text": "representación total o parcial que muestra las líneas de autoridad formal."
+            },
+            {
+              "term": "Franklin Fincowsky:",
+              "text": "instrumento para transmitir unidades, niveles, comunicación, autoridad y asesoría."
+            },
+            {
+              "term": "Jones:",
+              "text": "refleja la diferenciación vertical (jerarquía) y horizontal (unidades especializadas)."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Finalidades (Melinkoff)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Información:",
+              "text": "ubica a cada miembro, facilita la inducción, muestra divisiones y líneas de mando y asesoramiento."
+            },
+            {
+              "term": "Análisis:",
+              "text": "visión global para diagnosticar, comparar y detectar fallas (duplicaciones, omisiones, tramos inadecuados)."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Clasificación (Rodríguez Valencia)"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Criterio",
+            "Tipo",
+            "Qué muestra"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Contenido"
+              },
+              {
+                "text": "Estructurales"
+              },
+              {
+                "text": "Solo unidades y dependencias."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": ""
+              },
+              {
+                "text": "Funcionales"
+              },
+              {
+                "text": "Además, las funciones principales de cada unidad."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": ""
+              },
+              {
+                "text": "De puestos o plazas"
+              },
+              {
+                "text": "Puestos y plazas existentes y requeridas."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Ámbito"
+              },
+              {
+                "text": "Generales (Carta Maestra)"
+              },
+              {
+                "text": "Toda la organización."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": ""
+              },
+              {
+                "text": "Específicos"
+              },
+              {
+                "text": "Un departamento, división o sección."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Presentación"
+              },
+              {
+                "text": "Verticales / horizontales"
+              },
+              {
+                "text": "De arriba hacia abajo / de izquierda a derecha."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": ""
+              },
+              {
+                "text": "Mixtos"
+              },
+              {
+                "text": "Combinan ambos."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": ""
+              },
+              {
+                "text": "De bloque"
+              },
+              {
+                "text": "Verticales compactos para más unidades."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": ""
+              },
+              {
+                "text": "Circulares / semicirculares"
+              },
+              {
+                "text": "Máxima jerarquía en el centro."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Cómo se grafica un organigrama (De Zuani, Melinkoff y Rodríguez Valencia)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Encabezado:",
+              "text": "nombre de la organización y tipo exacto de organigrama."
+            },
+            {
+              "term": "Pie:",
+              "text": "fecha, unidad que lo diseñó, quién lo autorizó y referencias."
+            },
+            {
+              "term": "Figuras (entegramas):",
+              "text": "rectángulos; igual forma y tamaño para un mismo nivel. Pueden contener unidad, responsables, dotación o métricas."
+            },
+            {
+              "term": "Líneas:",
+              "text": "mismo grosor, del centro de la figura superior al centro de la inferior."
+            },
+            {
+              "term": "Quiebre de 90°:",
+              "text": "en el punto medio entre niveles."
+            },
+            {
+              "term": "Barra de niveles:",
+              "text": "a la izquierda; permite escribir «Ventas» en vez de «Departamento de Ventas»."
+            },
+            {
+              "term": "Equilibrio:",
+              "text": "máxima simetría sin alterar las dependencias reales."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Las líneas llenas representan autoridad lineal (mando y comunicación directa)."
+        },
+        {
+          "type": "subtitle",
+          "text": "Errores comunes"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "Confundir puestos o personas con unidades: «Susana García», «Barman», «Personal de limpieza»."
+            },
+            {
+              "text": "Falta de categoría: «Personal» o «Servicios» es ambiguo: indicar nivel + función o recurso."
+            },
+            {
+              "text": "Unidad y puesto no coinciden: la unidad es «Gerencia de Cocina»; el puesto, «Gerente de Cocina». Si se incluyen puestos, aclararlo en el título."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Manuales administrativos"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Manual",
+            "Para qué sirve",
+            "Contenido"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Organización"
+              },
+              {
+                "text": "Complementa al organigrama y define la estructura formal."
+              },
+              {
+                "text": "Identificación, índice, introducción (objetivo, alcance, autoridad, uso), directorio, antecedentes, base legal (sector público), organigrama, estructura funcional."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Procedimientos"
+              },
+              {
+                "text": "Secuencia cronológica para uniformar el trabajo rutinario."
+              },
+              {
+                "text": "Índice, introducción, organigrama del área, cursogramas, descripción paso a paso, formas e instructivos."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Políticas"
+              },
+              {
+                "text": "Decisiones permanentes de la alta gerencia para actuar con autonomía."
+              },
+              {
+                "text": "Índice, introducción, organigrama, declaración de políticas."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Función específica"
+              },
+              {
+                "text": "Regular áreas muy especializadas."
+              },
+              {
+                "text": "Secciones, capítulos y asuntos."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cada política tiene cuatro elementos: propósito, definición, contenido (lineamientos numerados) y responsables de cumplirla."
+        },
+        {
+          "type": "subtitle",
+          "text": "Digitalización"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Organigramas navegables:",
+              "text": "en la intranet: dotación en tiempo real, perfiles, KPIs y contacto."
+            },
+            {
+              "term": "Manuales en la nube:",
+              "text": "actualizados, con flujogramas interactivos, videos y buscador; una sola versión vigente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4-4-4",
+      "number": "4.4",
+      "title": "Dirección en entornos híbridos y digitales",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tras dividir el trabajo, la organización necesita mecanismos que unan los esfuerzos individuales hacia los objetivos colectivos."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Jones:",
+          "text": "integrar es coordinar tareas, funciones y divisiones para que trabajen en armonía. Chiavenato: a mayor diferenciación, mayor necesidad de coordinación."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Mecanismos de integración (Chiavenato):",
+          "text": "jerarquía, departamentalización, staff, reglas y procedimientos, distribución física, objetivos y planes, comisiones o fuerzas de tareas."
+        },
+        {
+          "type": "subtitle",
+          "text": "Departamentalización"
+        },
+        {
+          "type": "paragraph",
+          "text": "Agrupar actividades y puestos homogéneos en unidades según un criterio formal. Un departamento es un área donde un administrador tiene autoridad sobre actividades específicas."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Estructura",
+            "Cómo agrupa",
+            "Ventajas",
+            "Desventajas"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Funcional"
+              },
+              {
+                "text": "Por funciones (Comercialización, Producción, Finanzas, RR.HH.)."
+              },
+              {
+                "text": "Especialización, destreza y eficiencia."
+              },
+              {
+                "text": "«Silos», sobrecarga en la Dirección General, poca visión global, elusión de responsabilidades."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Divisional"
+              },
+              {
+                "text": "Por output en unidades semiautónomas: producto, zona geográfica o cliente."
+              },
+              {
+                "text": "Adaptabilidad; forma directivos con visión global."
+              },
+              {
+                "text": "Duplica costos e infraestructura."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Matricial"
+              },
+              {
+                "text": "Doble coordinación: funcional + divisional."
+              },
+              {
+                "text": "Flexibilidad e innovación ante demandas complejas."
+              },
+              {
+                "text": "Doble mando, confusión, reuniones, luchas de poder."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Otros criterios:",
+          "text": "por procesos (flujo de producción), por tiempo (turnos) y por simples números (cuadrillas, en desuso). En la era digital se pasa de silos funcionales a flujos de valor de principio a fin, con células y squads."
+        },
+        {
+          "type": "subtitle",
+          "text": "Centralización y descentralización"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Centralización:",
+              "text": "las decisiones se retienen en los niveles superiores."
+            },
+            {
+              "term": "Descentralización:",
+              "text": "la autoridad se delega a niveles inferiores."
+            },
+            {
+              "term": "Enfoque digital:",
+              "text": "descentralización informada: las células deciden con los mismos datos que la dirección."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Relaciones entre unidades (Drucker / De Zuani)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Debe haber la menor cantidad de relaciones posible."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Relación",
+            "Característica"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "De línea"
+              },
+              {
+                "text": "Autoridad directa entre superior y subordinado. Contribuye en forma directa a los objetivos."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "De staff"
+              },
+              {
+                "text": "Especialistas que asesoran sin mando directo. Contribución indirecta."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Funcional"
+              },
+              {
+                "text": "Autoridad especializada sobre una función de otra área (ej. Sistemas fija normas para toda la empresa)."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Organización del Comercio Exterior"
+        },
+        {
+          "type": "paragraph",
+          "text": "La función antecede a la estructura: primero un puesto (ej. Analista de Comex) en Comercialización, para validar el mercado. Las PyMEs subcontratan despachantes y freight forwarders para bajar costos fijos; con más volumen, el área gana autonomía y jerarquía."
+        },
+        {
+          "type": "subtitle",
+          "text": "Cuatro fases de evolución"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Fase",
+            "Situación",
+            "Cómo se organiza"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "1. Puesto inicial"
+              },
+              {
+                "text": "Exportaciones esporádicas o prueba piloto."
+              },
+              {
+                "text": "Analista de Comex en Marketing/Ventas, o asesor externo ligado a Gerencia General."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "2. Expansión"
+              },
+              {
+                "text": "Embarques más frecuentes."
+              },
+              {
+                "text": "Sigue en Comercialización o Gerencia General, con varios puestos: logística, asistente, ejecutivo, coordinador."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "3. Departamento"
+              },
+              {
+                "text": "Flujo constante e importante de ingresos."
+              },
+              {
+                "text": "Departamento de Comex separado de Ventas Nacionales, bajo la Gerencia Comercial."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "4. Gerencia"
+              },
+              {
+                "text": "Pilar sustancial del negocio."
+              },
+              {
+                "text": "Gerencia de Comercio Internacional con Marketing, Logística y Administración/Compliance."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Actividades del departamento (Minervini):",
+          "text": "área comercial: plan internacional, clientes extranjeros, proceso de exportación y contactos. Área administrativo-operacional: cotizaciones, pagos, estadísticas, bases de mercados, trámites y documentos (facturas, certificado de origen, packing list)."
+        }
+      ]
+    },
+    {
+      "id": "u4-4-5",
+      "number": "4.5",
+      "title": "Del «recurso humano» a la persona",
+      "blocks": [
+        {
+          "type": "definition",
+          "text": "Las personas no son recursos intercambiables, sino el fin último de la organización (teoría organizacional moderna y humanismo cristiano)."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "La administración clásica las equiparaba a recursos financieros, materiales o tecnológicos."
+            },
+            {
+              "text": "Los medios para lograr objetivos jamás deben violar la dignidad; el respeto es igual en todos los niveles."
+            },
+            {
+              "term": "Unicidad:",
+              "text": "cada persona aporta desde sus capacidades, necesidades e ideales propios."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Desafíos: algoritmos, Big Data y monitoreo"
+        },
+        {
+          "type": "paragraph",
+          "lead": "Paradoja:",
+          "text": "la tecnología permite trabajo híbrido y remoto, pero también supervisión invasiva."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Monitoreo y «Bossware»:",
+              "text": "rastreo de teclado, capturas de pantalla, GPS y métricas automáticas."
+            },
+            {
+              "term": "Reducción numérica:",
+              "text": "tratar a las personas como métricas o tasas de error, dañando intimidad, autoestima y salud mental."
+            },
+            {
+              "term": "Sesgo algorítmico:",
+              "text": "una IA entrenada con datos prejuiciosos multiplica la injusticia con apariencia de neutralidad."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Ética y liderazgo humanista"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "term": "Administrador como «curador de criterio ético»:",
+              "text": "su valor no está en procesar datos sino en aportar juicio ético y contexto. Ejemplo: si el algoritmo detecta una baja del 15% en el rendimiento, el líder analiza causas humanas (salud, clima, situaciones personales)."
+            },
+            {
+              "term": "Transparencia algorítmica y gobernanza:",
+              "text": "cada trabajador debe conocer los criterios con que es evaluado, sin sesgos ocultos y con derecho a ser escuchado."
+            },
+            {
+              "term": "Derecho a la desconexión digital:",
+              "text": "límites a la supervisión y a la exigencia de respuesta fuera de la jornada, para cuidar la vida familiar y prevenir el burnout."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Tecnología al servicio de la persona:",
+          "text": "la IA debe liberar de tareas rutinarias y potenciar creatividad, autonomía y pensamiento crítico."
+        }
+      ]
+    }
+  ]
+}

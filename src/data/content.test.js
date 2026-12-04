@@ -32,3 +32,25 @@ test("cada flashcard refiere a un apartado existente y tiene pregunta y respuest
     assert.ok(card.answer.length > 20);
   }
 });
+
+test("conserva los identificadores estables de unidades y apartados", () => {
+  assert.deepEqual(units.map((unit) => unit.id), ["unit-1", "unit-2", "unit-3", "unit-4"]);
+  assert.deepEqual(units.map((unit) => unit.sections.map((section) => section.id)), [
+    ["u1-1-1", "u1-1-2", "u1-1-3", "u1-1-4", "u1-1-5", "u1-1-6", "u1-1-7", "u1-1-8"],
+    ["u2-2-2", "u2-2-3", "u2-2-4", "u2-2-5", "u2-2-6"],
+    ["u3-3-1", "u3-3-2", "u3-3-3", "u3-3-4", "u3-3-5"],
+    ["u4-4-1", "u4-4-2", "u4-4-4", "u4-4-5"],
+  ]);
+  const sectionIds = units.flatMap((unit) => unit.sections.map((section) => section.id));
+  assert.equal(new Set(sectionIds).size, sectionIds.length);
+});
+
+test("conserva los identificadores estables de las flashcards", () => {
+  assert.deepEqual(cards.map((card) => card.id), [
+    "u1-f1", "u1-f2", "u1-f3", "u1-f4", "u1-f5", "u1-f6", "u1-f7", "u1-f8",
+    "u1-f9", "u1-f10", "u1-f11", "u1-f12", "u1-f13", "u1-f14", "u1-f15", "u1-f16",
+    "u2-f1", "u2-f2", "u2-f3", "u2-f4", "u2-f5", "u2-f6", "u2-f7", "u2-f8", "u2-f9", "u2-f10",
+    "u3-f1", "u3-f2", "u3-f3", "u3-f4", "u3-f5", "u3-f6", "u3-f7", "u3-f8", "u3-f9", "u3-f10", "u3-f11", "u3-f12",
+    "u4-f1", "u4-f2", "u4-f3", "u4-f4", "u4-f5", "u4-f6", "u4-f7", "u4-f8", "u4-f9", "u4-f10", "u4-f11", "u4-f12", "u4-f13", "u4-f14",
+  ]);
+});

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "administracion",
+  "title": "Administración",
+  "description": "Materia de estudio para preparar el examen final.",
+  "units": [
+    {
+      "id": "unit-1",
+      "number": "Unidad 1",
+      "title": "Organizaciones y ambiente",
+      "description": "La organización como sistema abierto: sus elementos, fines, entorno, cultura y responsabilidad.",
+      "content": "units/unit-1.json",
+      "flashcards": "flashcards/unit-1.json",
+      "practice": "practice/unit-1.json"
+    },
+    {
+      "id": "unit-2",
+      "number": "Unidad 2",
+      "title": "Administración",
+      "description": "La administración como disciplina y práctica: funciones, capacidades y alcance global.",
+      "note": "El resumen recibido comienza en 2.2; el apartado 2.1 no está incluido en el material.",
+      "content": "units/unit-2.json",
+      "flashcards": "flashcards/unit-2.json",
+      "practice": "practice/unit-2.json"
+    },
+    {
+      "id": "unit-3",
+      "number": "Unidad 3",
+      "title": "Planeación y control",
+      "description": "Decisiones, estrategia, planeamiento y herramientas para orientar y controlar la gestión.",
+      "content": "units/unit-3.json",
+      "flashcards": "flashcards/unit-3.json",
+      "practice": "practice/unit-3.json"
+    },
+    {
+      "id": "unit-4",
+      "number": "Unidad 4",
+      "title": "Diseño organizativo y dirección del talento humano en la era digital",
+      "description": "Estructuras, formalización, coordinación y liderazgo de personas en entornos digitales.",
+      "note": "El resumen recibido pasa de 4.2 a 4.4; el apartado 4.3 no está incluido en el material.",
+      "content": "units/unit-4.json",
+      "flashcards": "flashcards/unit-4.json",
+      "practice": "practice/unit-4.json"
+    }
+  ]
+}

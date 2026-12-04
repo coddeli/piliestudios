@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-3",
+  "sections": [
+    {
+      "id": "u3-3-1",
+      "number": "3.1",
+      "title": "Toma de decisiones",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Decisión:",
+          "text": "elegir una línea de acción entre varias alternativas, considerando recursos limitados."
+        },
+        {
+          "type": "subtitle",
+          "text": "Ocho etapas (Mochón y Robbins y Coulter)"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "Identificar el problema: brecha entre la condición real y la deseada."
+            },
+            {
+              "text": "Analizar los criterios de decisión."
+            },
+            {
+              "text": "Ponderar los criterios: darles un peso relativo."
+            },
+            {
+              "text": "Generar alternativas."
+            },
+            {
+              "text": "Analizar las alternativas según los criterios ponderados."
+            },
+            {
+              "text": "Elegir una alternativa: la de mayor calificación ponderada."
+            },
+            {
+              "text": "Implementarla: comunicar y asegurar recursos."
+            },
+            {
+              "text": "Evaluar su efectividad y ajustar."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Clasificación"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Criterio",
+            "Tipo",
+            "Características"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Naturaleza del problema"
+              },
+              {
+                "text": "Programadas"
+              },
+              {
+                "text": "Problemas estructurados y repetitivos; hay reglas y procedimientos."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": ""
+              },
+              {
+                "text": "No programadas"
+              },
+              {
+                "text": "Problemas nuevos o complejos; exigen juicio, intuición y creatividad."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Nivel"
+              },
+              {
+                "text": "Estratégicas"
+              },
+              {
+                "text": "Alta dirección (nivel político); largo plazo; relación con el entorno."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": ""
+              },
+              {
+                "text": "Administrativas o tácticas"
+              },
+              {
+                "text": "Mandos medios; asignación de recursos y diseño organizacional."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": ""
+              },
+              {
+                "text": "Operacionales"
+              },
+              {
+                "text": "Nivel técnico; rutinarias y de corto plazo."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Drucker",
+          "text": "ubica una decisión en la pirámide por: sentido de futuro (más lejos, más estratégica), grado de influencia (cuántas áreas afecta), factores cualitativos (valores y ética arriba; cuantitativos abajo) y recurrencia (las operativas son frecuentes; las estratégicas, excepcionales)."
+        }
+      ]
+    },
+    {
+      "id": "u3-3-2",
+      "number": "3.2",
+      "title": "Planeamiento",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Planeamiento:",
+          "text": "seleccionar proyectos y objetivos, determinando de antemano acciones, medios y tiempos para alcanzar un futuro deseado y reducir la incertidumbre."
+        },
+        {
+          "type": "subtitle",
+          "text": "Proceso"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "Análisis situacional (FODA)."
+            },
+            {
+              "text": "Premisas y pronósticos sobre el entorno."
+            },
+            {
+              "text": "Objetivos y metas."
+            },
+            {
+              "text": "Formular y evaluar alternativas."
+            },
+            {
+              "text": "Seleccionar la mejor y asignar recursos."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Tipos de planes"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Criterio",
+            "Tipos"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Jerarquía (Koontz / De Zuani)"
+              },
+              {
+                "text": "Misión (razón de ser), visión, objetivos y metas, estrategias (plan integrador), políticas (guías con margen de discrecionalidad), procedimientos (método y secuencia obligatorios), reglas (sin discrecionalidad), programas y presupuestos (expresión cuantitativa)."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Horizonte temporal"
+              },
+              {
+                "text": "Largo plazo (más de 3 a 5 años, estratégicos), mediano (1 a 3 años, tácticos) y corto (operativos, día a día o año corriente)."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Frecuencia de uso"
+              },
+              {
+                "text": "De uso único (programas, proyectos, presupuestos) y de uso permanente (políticas, procedimientos, reglas)."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Planeamiento estratégico",
+          "text": "= formulación (fase analítica). Administración estratégica = proceso integral: formulación + implementación + evaluación y control continuo."
+        },
+        {
+          "type": "subtitle",
+          "text": "Cinco fases (Thompson y Strickland / Hill y Jones)"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "Desarrollar visión, misión y valores."
+            },
+            {
+              "text": "Establecer objetivos (financieros y estratégicos)."
+            },
+            {
+              "text": "Formular la estrategia."
+            },
+            {
+              "text": "Aplicar y ejecutar la estrategia."
+            },
+            {
+              "text": "Supervisar, evaluar y corregir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3-3-3",
+      "number": "3.3",
+      "title": "Estrategia: características y tipos",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Estrategia:",
+          "text": "patrón o plan integrador de metas, políticas y acciones que define cómo la organización competirá, crecerá y responderá a los cambios."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Impulsa el cambio: facilita la adaptación."
+            },
+            {
+              "text": "Alineación estratégica con objetivos, misión y visión."
+            },
+            {
+              "text": "Ajuste con el entorno."
+            },
+            {
+              "text": "Ventaja competitiva: posicionamiento difícil de copiar."
+            },
+            {
+              "text": "Orientada a la acción: dinámica y permanente."
+            },
+            {
+              "text": "Patrón unificador: marco coherente para decidir."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Factores que la hacen evolucionar (Thompson y Strickland):",
+          "text": "cambios en el mercado, movimientos de competidores, nuevas tecnologías, cambios en preferencias de clientes, modificaciones políticas y regulatorias, nuevas oportunidades y crisis."
+        },
+        {
+          "type": "subtitle",
+          "text": "Tres niveles"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Nivel",
+            "Quién",
+            "Pregunta clave"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Corporativa"
+              },
+              {
+                "text": "Alta dirección (CEO, directorio)."
+              },
+              {
+                "text": "¿En qué negocios debemos estar? Define la cartera y los recursos entre las UEN."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "De negocio / competitiva"
+              },
+              {
+                "text": "Gerentes de cada UEN."
+              },
+              {
+                "text": "¿Cómo competimos en este mercado frente a nuestros rivales?"
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Funcional"
+              },
+              {
+                "text": "Jefes de departamento (Marketing, Finanzas, RRHH, Operaciones, TI)."
+              },
+              {
+                "text": "¿Cómo apoyamos la estrategia de negocio desde nuestra área?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Rumbo corporativo"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Concentración:",
+              "text": "un solo negocio e industria."
+            },
+            {
+              "term": "Integración vertical:",
+              "text": "hacia atrás (producir insumos) o hacia adelante (distribución)."
+            },
+            {
+              "term": "Diversificación:",
+              "text": "relacionada (comparte elementos de la cadena de valor) o de conglomerado (sin conexión; minimiza riesgos)."
+            },
+            {
+              "term": "Ingreso:",
+              "text": "adquisiciones, nuevas operaciones internas y joint ventures."
+            },
+            {
+              "term": "Egreso:",
+              "text": "desistimiento (venta al mayor cotizador) y cosecha o liquidación."
+            },
+            {
+              "term": "Reestructuración:",
+              "text": "achicar o reconfigurar el portafolio."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Estrategias competitivas genéricas (Porter)"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Estrategia",
+            "Objetivo",
+            "Requisitos",
+            "Riesgos / ventaja"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Liderazgo en costos"
+              },
+              {
+                "text": "Costos más bajos de la industria; captar cuota masiva."
+              },
+              {
+                "text": "Eficiencia, economías de escala, control de costos, acceso preferencial a insumos."
+              },
+              {
+                "text": "Riesgo: obsolescencia tecnológica o perder el foco en el cliente."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Diferenciación"
+              },
+              {
+                "text": "Producto percibido como único y de valor superior."
+              },
+              {
+                "text": "Inversión en I+D, diseño, marketing y calidad."
+              },
+              {
+                "text": "Ventaja: precios premium, lealtad de marca, protección ante guerras de precio."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Enfoque"
+              },
+              {
+                "text": "Un segmento o nicho estrecho."
+              },
+              {
+                "text": "Variantes: enfoque en costos o en diferenciación."
+              },
+              {
+                "text": "Se ignora el mercado masivo."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Acceso a mercados externos (Avaro, 2001)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Primarias:",
+              "text": "exportación (directa, indirecta, mixta, cooperativa o e-commerce), inversión directa (base comercial o industrial) y transferencia de tecnología (licencia)."
+            },
+            {
+              "term": "Secundarias:",
+              "text": "subcontratación internacional, countertrade, franquicias y joint ventures."
+            },
+            {
+              "term": "Transformación digital y e-business:",
+              "text": "rediseñar modelos de negocio con Big Data, IA y nube; omnicanalidad y decisiones data-driven, con impacto en cascada hasta lo funcional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3-3-4",
+      "number": "3.4",
+      "title": "El control gerencial",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Control (Robbins y Coulter, 2014):",
+          "text": "monitorear las actividades para asegurar que se hagan como se planeó y corregir las desviaciones importantes."
+        },
+        {
+          "type": "paragraph",
+          "text": "La evaluación de la marcha del negocio compara lo ejecutado con los planes, que son el patrón de medida. El sistema de información integra recursos y entrega información oportuna para decidir y reaccionar a tiempo."
+        },
+        {
+          "type": "subtitle",
+          "text": "Proceso básico: tres etapas, ciclo continuo"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "text": "Medir el desempeño real (observación, informes, estadísticas)."
+            },
+            {
+              "text": "Comparar con el estándar, con rangos de variación aceptables."
+            },
+            {
+              "text": "Adoptar medidas correctivas o redefinir metas si cambiaron las condiciones."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Tipo de control",
+            "Cuándo",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Preventivo (previo / feedforward)"
+              },
+              {
+                "text": "Antes de que ocurran los problemas; se enfoca en insumos y preparación."
+              },
+              {
+                "text": "Reglamentos, manuales, mantenimiento preventivo, selección rigurosa de personal."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Concurrente (simultáneo)"
+              },
+              {
+                "text": "Durante la actividad."
+              },
+              {
+                "text": "Supervisión directa de una venta; tableros digitales en tiempo real."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Retroalimentación (posterior / feedback)"
+              },
+              {
+                "text": "Al concluir la actividad; corrige después del hecho."
+              },
+              {
+                "text": "Informa sobre la efectividad de los planes y motiva a los empleados."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3-3-5",
+      "number": "3.5",
+      "title": "Herramientas de control",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Tradicionales:",
+              "text": "controles presupuestarios, razones financieras, punto de equilibrio y estados contables."
+            },
+            {
+              "term": "Cuadro de Mando Integral (CMI / BSC):",
+              "text": "perspectivas financiera, del cliente, de procesos internos, y de aprendizaje y crecimiento."
+            },
+            {
+              "term": "Benchmarking:",
+              "text": "comparar procesos y prácticas con los líderes de la industria."
+            },
+            {
+              "term": "Auditorías y diagramas:",
+              "text": "auditorías administrativas, diagrama de Ishikawa (causa-efecto) y de Gantt (tiempos)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Con IoT, Big Data y dashboards el control pasa a ser continuo y en tiempo real. El control predictivo simula escenarios y pronostica antes de que el riesgo impacte. En el trabajo híbrido se pasa de controlar el comportamiento («horas silla») a controlar el valor generado."
+        },
+        {
+          "type": "subtitle",
+          "text": "Indicadores (David Parmenter, 2020)"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Indicador",
+            "Qué mide",
+            "Ejemplo / límite"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "KRI — Key Result Indicators"
+              },
+              {
+                "text": "Resultado acumulado de muchas actividades en períodos largos; informa del pasado."
+              },
+              {
+                "text": "Máximo 10 en la empresa; ROI. El administrador es lector."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "RI — Result Indicators"
+              },
+              {
+                "text": "Resumen del resultado de un área sin aislar una causa."
+              },
+              {
+                "text": "Quejas semanales. Rol: lector / traductor."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "PI — Performance Indicators"
+              },
+              {
+                "text": "Desempeño de un proceso o equipo técnico."
+              },
+              {
+                "text": "Unos 4 por departamento; tiempo de respuesta de soporte."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "KPI — Key Performance Indicators"
+              },
+              {
+                "text": "Alta frecuencia (diaria u horaria), no financieros y críticos; su variación afecta a varios KRI."
+              },
+              {
+                "text": "Máximo 20 en la empresa."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "OKR (Andy Grove / John Doerr)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Marco ágil y colaborativo: O = objetivo, KR = resultados clave."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Trimestral:",
+              "text": "ciclos de 90 días para entornos VICA."
+            },
+            {
+              "term": "Alineamiento bidireccional:",
+              "text": "la alta dirección fija los corporativos; los equipos proponen al menos el 50% de los suyos."
+            },
+            {
+              "term": "Transparencia:",
+              "text": "visibles para toda la organización."
+            },
+            {
+              "term": "Ambiciosos:",
+              "text": "cumplir el 70% u 80% se considera un éxito."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "KPI y OKR:",
+          "text": "el KPI monitorea la salud del proceso y detecta anomalías; el OKR se activa como proyecto trimestral cuando un proceso falla de forma crónica o requiere innovación. Al cumplirse, se redefine el estándar del KPI."
+        }
+      ]
+    }
+  ]
+}

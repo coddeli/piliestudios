@@ -8,8 +8,10 @@
     <script>
       // Aplica el tema guardado antes de pintar para evitar el destello claro.
       try {
-        const saved = JSON.parse(localStorage.getItem("administracion-study-v1") || "null");
-        if (saved && saved.theme === "dark") {
+        const current = JSON.parse(localStorage.getItem("piliestudio-study-v2") || "null");
+        const legacy = !current ? JSON.parse(localStorage.getItem("administracion-study-v1") || "null") : null;
+        const theme = current && current.global ? current.global.theme : legacy && legacy.theme;
+        if (theme === "dark") {
           document.documentElement.dataset.theme = "dark";
           document.querySelector('meta[name="theme-color"]').setAttribute("content", "#191816");
         }

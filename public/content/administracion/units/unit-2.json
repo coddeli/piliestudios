@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-2",
+  "sections": [
+    {
+      "id": "u2-2-2",
+      "number": "2.2",
+      "title": "Ciencia, técnica y arte",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Administración:",
+          "text": "proceso de coordinar, planificar, dirigir y controlar los recursos humanos, financieros, materiales y tecnológicos de forma eficiente y eficaz para alcanzar los objetivos."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Como",
+            "Qué es"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Ciencia"
+              },
+              {
+                "text": "Cuerpo de conocimientos sistematizados, principios, teorías y leyes; usa el método científico."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Técnica"
+              },
+              {
+                "text": "Instrumentos, reglas y procedimientos (diagramas de flujo, presupuestos, matrices de decisión, software)."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Arte"
+              },
+              {
+                "text": "El «saber hacer»: talento, intuición y creatividad para liderar, negociar, motivar e improvisar."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2-2-3",
+      "number": "2.3",
+      "title": "Universalidad",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Presencia global:",
+              "text": "se aplica en cualquier grupo social organizado: empresas, organismos públicos, ONG, escuelas, hospitales y proyectos familiares."
+            },
+            {
+              "term": "Homogeneidad de funciones:",
+              "text": "planear, organizar, dirigir y controlar se mantienen constantes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2-2-4",
+      "number": "2.4",
+      "title": "El administrador: funciones, roles y habilidades",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hoy el administrador es un facilitador, estratega y líder de talento, no solo una figura de control jerárquico."
+        },
+        {
+          "type": "subtitle",
+          "text": "Funciones (Fayol)"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Planificación:",
+              "text": "definir el rumbo, anticipar escenarios y fijar metas."
+            },
+            {
+              "term": "Organización:",
+              "text": "diseñar la estructura, distribuir recursos y asignar responsabilidades."
+            },
+            {
+              "term": "Dirección:",
+              "text": "guiar, motivar, comunicar y liderar."
+            },
+            {
+              "term": "Control:",
+              "text": "monitorear con KPIs, evaluar desvíos y corregir."
+            }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "10 roles gerenciales (Mintzberg)"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Categoría",
+            "Roles"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Interpersonales"
+              },
+              {
+                "text": "Representante: deberes ceremoniales y legales. Líder: motiva, capacita y dirige. Enlace: red de contactos."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Informacionales"
+              },
+              {
+                "text": "Monitor: recibe información. Divulgador: comunica hacia adentro. Portavoz: comunica hacia afuera."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Decisorios"
+              },
+              {
+                "text": "Emprendedor: busca oportunidades. Gestor de anomalías: gestiona crisis. Asignador de recursos. Negociador."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Habilidades (Katz)"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Habilidad",
+            "Qué es",
+            "Dónde pesa más"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Técnica"
+              },
+              {
+                "text": "Dominio de procesos y herramientas del área."
+              },
+              {
+                "text": "Nivel operativo."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Humana"
+              },
+              {
+                "text": "Comunicar, motivar y liderar; empatía y resolución de conflictos."
+              },
+              {
+                "text": "Por igual en todos los niveles."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Conceptual"
+              },
+              {
+                "text": "Ver la organización como un todo, pensar estratégicamente."
+              },
+              {
+                "text": "Alta dirección."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2-2-5",
+      "number": "2.5",
+      "title": "Objetivos de la administración",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "",
+            "Eficacia",
+            "Eficiencia",
+            "Productividad"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Pregunta"
+              },
+              {
+                "text": "¿Hacemos las cosas correctas?"
+              },
+              {
+                "text": "¿Las hacemos de la manera correcta?"
+              },
+              {
+                "text": "Integra ambas."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Enfoque"
+              },
+              {
+                "text": "Resultado (el «qué»), sin importar los recursos consumidos."
+              },
+              {
+                "text": "Medios (el «cómo»): minimizar insumos y desperdicios."
+              },
+              {
+                "text": "Cantidad producida por unidad de recurso en un período."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Aporta"
+              },
+              {
+                "text": "Que se avance en la dirección adecuada."
+              },
+              {
+                "text": "Reducir costos y mejorar el rendimiento financiero."
+              },
+              {
+                "text": "Es el motor para sostenerse, innovar y crecer."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2-2-6",
+      "number": "2.6",
+      "title": "Globalización",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Globalización:",
+          "text": "integración creciente de economías, culturas y mercados, impulsada por la liberalización del comercio y la interconexión financiera."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Desafío competitivo:",
+              "text": "se compite contra empresas de todo el mundo: estándares internacionales de calidad, costos y servicio."
+            },
+            {
+              "term": "Diversidad cultural:",
+              "text": "equipos multiculturales y adaptación a normas y costumbres. Lema: «pensar globalmente y actuar localmente»."
+            },
+            {
+              "term": "Ecosistemas sin fricciones:",
+              "text": "e-commerce, nube y cadenas inteligentes permiten a las PyMEs operar a escala internacional."
+            },
+            {
+              "term": "Agilidad en la comunicación:",
+              "text": "conectividad en tiempo real entre filiales, socios, proveedores y clientes."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Tipo de empresa",
+            "Características"
+          ],
+          "rows": [
+            [
+              {
+                "header": true,
+                "text": "Nacional"
+              },
+              {
+                "text": "Estrategia en el mercado doméstico, pero afectada por competencia extranjera y por la urgencia de digitalizar."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Multinacional"
+              },
+              {
+                "text": "Actividad en varios países, con inversiones en cualquiera de ellos."
+              }
+            ],
+            [
+              {
+                "header": true,
+                "text": "Internacional"
+              },
+              {
+                "text": "Transacciona en varios países sin inversiones productivas fijas fuera de su origen."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Las multinacionales requieren estructuras matriciales o por divisiones geográficas, gestión del riesgo cambiario, marcos legales heterogéneos y una cultura corporativa unificada."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "term": "Cadenas globales de valor:",
+              "text": "cada eslabón (diseño, software, ensamblaje) se hace donde es más eficiente."
+            },
+            {
+              "term": "Soberanía económica y divisas:",
+              "text": "exportar trae moneda extranjera y fortalece las reservas."
+            },
+            {
+              "term": "Inserción externa:",
+              "text": "exportación (directa e indirecta), inversión directa en el exterior, licencias de tecnología, franquicias y joint ventures."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

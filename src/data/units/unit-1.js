@@ -1,3 +1,5 @@
+import { blockSection } from "../contentBlocks.js";
+
 const section = (id, number, title, body) => ({
   id, number, title, body, plainText: body.replace(/<[^>]*>/g, " ").replace(/\s+/g, " "),
 });
@@ -46,12 +48,49 @@ export default {
       <h3>Misión, visión y valores (MVV) frente a propósito</h3>
       <ol><li><strong>Sustitución:</strong> el propósito reemplaza a la MVV, porque ninguna responde «por qué existimos» más allá del dinero.</li><li><strong>Integración:</strong> el propósito es la cúspide: propósito (por qué existimos), misión (qué hacemos y para quién), visión (hacia dónde vamos), valores (cómo nos comportamos).</li><li><strong>Crítica (purpose-washing):</strong> el propósito sin cambiar incentivos y operaciones es hipocresía corporativa; una misión concreta es más honesta.</li></ol>
       <p><strong>Estrategia = puente entre misión y visión.</strong> Objetivos cumplidos → planes cumplidos → estrategias cumplidas → visión.</p>`),
-    section("u1-1-3", "1.3", "Visión sistémica", `
-      <div class="definition"><strong>Sistema:</strong> conjunto organizado, un todo armónico cuyas partes se ordenan lógicamente hacia un objetivo.</div>
-      <div class="table-wrap"><table><thead><tr><th>Visión</th><th>Componentes</th></tr></thead><tbody><tr><th>Estática</th><td>Objetivos, elementos y estructura (cómo están ordenados). Hoy la estructura incorpora tecnología de datos.</td></tr><tr><th>Dinámica</th><td>Ambiente, entradas, plan de acción, salidas y retroalimentación. Hoy se acelera con automatización inteligente de procesos (IPA).</td></tr></tbody></table></div>
-      <h3>Características de los sistemas</h3>
-      <ul><li><strong>Estabilidad (homeostasis):</strong> permanecer en funcionamiento eficaz, en equilibrio.</li><li><strong>Adaptabilidad:</strong> evolucionar con el entorno conservando eficiencia.</li><li><strong>Eficiencia:</strong> alcanzar el objetivo con economía de medios.</li><li><strong>Sinergia:</strong> el sistema rinde más que la suma de sus partes.</li><li><strong>Morfogénesis:</strong> característica exclusiva de las organizaciones: modificar sus formas estructurales básicas.</li></ul>
-      <p><strong>Visión jerárquica:</strong> todo sistema se compone de subsistemas y forma parte de un metasistema; lo que ocurre en un nivel afecta a los otros.</p>`),
+    blockSection({
+      id: "u1-1-3",
+      number: "1.3",
+      title: "Visión sistémica",
+      blocks: [
+        {
+          type: "definition",
+          term: "Sistema:",
+          text: "conjunto organizado, un todo armónico cuyas partes se ordenan lógicamente hacia un objetivo.",
+        },
+        {
+          type: "table",
+          columns: ["Visión", "Componentes"],
+          rows: [
+            [
+              { text: "Estática", header: true },
+              { text: "Objetivos, elementos y estructura (cómo están ordenados). Hoy la estructura incorpora tecnología de datos." },
+            ],
+            [
+              { text: "Dinámica", header: true },
+              { text: "Ambiente, entradas, plan de acción, salidas y retroalimentación. Hoy se acelera con automatización inteligente de procesos (IPA)." },
+            ],
+          ],
+        },
+        { type: "subtitle", text: "Características de los sistemas" },
+        {
+          type: "list",
+          ordered: false,
+          items: [
+            { term: "Estabilidad (homeostasis):", text: "permanecer en funcionamiento eficaz, en equilibrio." },
+            { term: "Adaptabilidad:", text: "evolucionar con el entorno conservando eficiencia." },
+            { term: "Eficiencia:", text: "alcanzar el objetivo con economía de medios." },
+            { term: "Sinergia:", text: "el sistema rinde más que la suma de sus partes." },
+            { term: "Morfogénesis:", text: "característica exclusiva de las organizaciones: modificar sus formas estructurales básicas." },
+          ],
+        },
+        {
+          type: "paragraph",
+          lead: "Visión jerárquica:",
+          text: "todo sistema se compone de subsistemas y forma parte de un metasistema; lo que ocurre en un nivel afecta a los otros.",
+        },
+      ],
+    }),
     section("u1-1-4", "1.4", "Definición de la empresa", `
       <div class="definition"><strong>Empresa (De Zuani):</strong> organización que satisface necesidades con productos y servicios, combinando recursos y sometiéndolos a procesos de transformación. Cobra un precio para reponer recursos y obtener beneficios.</div>
       <h3>Objetivos intermedios</h3>

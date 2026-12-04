@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-2",
+  "cards": [
+    {
+      "id": "u2-f1",
+      "sectionId": "u2-2-2",
+      "question": "¿Cómo define el resumen la administración?",
+      "answer": "Como el proceso de coordinar, planificar, dirigir y controlar recursos humanos, financieros, materiales y tecnológicos de forma eficiente y eficaz para alcanzar objetivos."
+    },
+    {
+      "id": "u2-f2",
+      "sectionId": "u2-2-2",
+      "question": "¿En qué sentido la administración es ciencia, técnica y arte?",
+      "answer": "Ciencia: cuerpo sistematizado de conocimientos, principios, teorías y leyes que usa el método científico. Técnica: instrumentos, reglas y procedimientos. Arte: saber hacer, talento, intuición y creatividad para liderar, negociar, motivar e improvisar."
+    },
+    {
+      "id": "u2-f3",
+      "sectionId": "u2-2-3",
+      "question": "¿Qué significa la universalidad de la administración?",
+      "answer": "Que se aplica a cualquier grupo social organizado —empresas, organismos públicos, ONG, escuelas, hospitales o proyectos familiares— y que las funciones de planear, organizar, dirigir y controlar se mantienen."
+    },
+    {
+      "id": "u2-f4",
+      "sectionId": "u2-2-4",
+      "question": "¿Cuáles son las cuatro funciones administrativas asociadas a Fayol?",
+      "answer": "Planificación (rumbo, escenarios y metas), organización (estructura, recursos y responsabilidades), dirección (guiar, motivar, comunicar y liderar) y control (monitorear, evaluar desvíos y corregir)."
+    },
+    {
+      "id": "u2-f5",
+      "sectionId": "u2-2-4",
+      "question": "¿Cómo agrupa Mintzberg los diez roles gerenciales?",
+      "answer": "Interpersonales: representante, líder y enlace. Informacionales: monitor, divulgador y portavoz. Decisorios: emprendedor, gestor de anomalías, asignador de recursos y negociador."
+    },
+    {
+      "id": "u2-f6",
+      "sectionId": "u2-2-4",
+      "question": "¿Qué habilidades distingue Katz y en qué nivel pesa más cada una?",
+      "answer": "Técnica: procesos y herramientas, pesa más en el nivel operativo. Humana: comunicación, motivación, liderazgo, empatía y conflictos; pesa por igual en todos. Conceptual: visión integral y pensamiento estratégico; pesa más en la alta dirección."
+    },
+    {
+      "id": "u2-f7",
+      "sectionId": "u2-2-5",
+      "question": "¿Cómo se distinguen eficacia, eficiencia y productividad?",
+      "answer": "Eficacia: hacer las cosas correctas y alcanzar resultados. Eficiencia: hacerlas de la manera correcta minimizando insumos y desperdicios. Productividad integra ambas y expresa cantidad producida por unidad de recurso en un período."
+    },
+    {
+      "id": "u2-f8",
+      "sectionId": "u2-2-6",
+      "question": "¿Qué diferencias hay entre empresa nacional, multinacional e internacional según el apunte?",
+      "answer": "La nacional opera estratégicamente en el mercado doméstico, aunque la afecta la competencia extranjera. La multinacional actúa en varios países e invierte en cualquiera de ellos. La internacional transacciona en varios países sin inversiones productivas fijas fuera de su país de origen."
+    },
+    {
+      "id": "u2-f9",
+      "sectionId": "u2-2-6",
+      "question": "¿Qué desafíos y oportunidades de gestión trae la globalización?",
+      "answer": "Competencia global y estándares internacionales; equipos multiculturales y adaptación local; uso de e-commerce, nube y cadenas inteligentes para que PyMEs operen internacionalmente; y comunicación en tiempo real entre filiales, socios, proveedores y clientes."
+    },
+    {
+      "id": "u2-f10",
+      "sectionId": "u2-2-6",
+      "question": "¿Qué formas de inserción externa enumera el material?",
+      "answer": "Exportación directa e indirecta, inversión directa en el exterior, licencias de tecnología, franquicias y joint ventures."
+    }
+  ]
+}

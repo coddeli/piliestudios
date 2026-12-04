@@ -19,3 +19,12 @@ test("mantiene como pendientes las unidades sin secciones completadas", () => {
   assert.equal(result.percentage, 0);
   assert.equal(result.units[0].status, "Pendiente");
 });
+
+test("ignora identificadores desconocidos y duplicados al calcular el progreso", () => {
+  const units = [{ id: "one", sections: [{ id: "a" }, { id: "b" }, { id: "c" }] }];
+  const result = calculateProgress(units, ["a", "a", "desconocida"]);
+  assert.equal(result.completed, 1);
+  assert.equal(result.total, 3);
+  assert.equal(result.percentage, 33);
+  assert.equal(result.units[0].status, "En progreso");
+});
