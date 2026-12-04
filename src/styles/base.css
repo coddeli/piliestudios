@@ -42,6 +42,9 @@
   --danger-text: #8b493b;
   --danger-border: #e8d7d0;
   --danger-bg: #fff9f6;
+  --success-text: #3f6247;
+  --success-border: #cddfc8;
+  --success-bg: #eef4ec;
   --note-text: #754d38;
   --note-border: #ead7c9;
   --note-bg: #fbf4ee;
@@ -96,6 +99,9 @@
   --danger-text: #e3a08c;
   --danger-border: rgba(214, 120, 95, .35);
   --danger-bg: rgba(214, 120, 95, .1);
+  --success-text: #a8ceb0;
+  --success-border: rgba(126, 178, 134, .35);
+  --success-bg: rgba(126, 178, 134, .12);
   --note-text: #e2b493;
   --note-border: rgba(212, 154, 106, .32);
   --note-bg: rgba(212, 154, 106, .09);
@@ -119,11 +125,11 @@ body {
   color: var(--text-primary); background: var(--bg-main);
   transition: background-color .25s ease, color .25s ease;
 }
-button, input, select { font: inherit; }
-button, select { color: inherit; }
+button, input, select, textarea { font: inherit; }
+button, select, textarea { color: inherit; }
 button { cursor: pointer; }
 a { color: inherit; }
-button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
   outline: 3px solid var(--focus-ring);
   outline-offset: 3px;
 }

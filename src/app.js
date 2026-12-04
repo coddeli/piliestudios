@@ -9,13 +9,42 @@ import cards1 from "./data/flashcards/unit-1.js";
 import cards2 from "./data/flashcards/unit-2.js";
 import cards3 from "./data/flashcards/unit-3.js";
 import cards4 from "./data/flashcards/unit-4.js";
+import practice1 from "./data/practice/unit-1.js";
+import practice2 from "./data/practice/unit-2.js";
+import practice3 from "./data/practice/unit-3.js";
+import practice4 from "./data/practice/unit-4.js";
 import { loadState, resetState, saveState } from "./services/storage.js";
 import { calculateProgress } from "./services/progress.js";
+import { getPracticeStats, OPEN_RATINGS, recordChoiceAttempt, recordOpenAttempt, saveOpenDraft } from "./services/practice.js";
+import {
+  buildExamBank,
+  countExamAnswers,
+  createExam,
+  EXAM_QUESTION_TYPES,
+  finishExam,
+  getEligibleExamQuestions,
+  getExamQuestionIdsToReview,
+  recordExamOpenRating,
+  saveExamAnswer,
+  setExamQuestionIndex,
+} from "./services/exam.js";
+import { calculateStudyStatistics } from "./services/statistics.js";
+import { CARD_RATINGS, ratingLabel } from "./services/ratings.js";
+import {
+  createFlashcardSession,
+  isDueForReview,
+  recordCardReview as updateCardReview,
+  reviewDueLabel,
+  toggleFavoriteCard,
+} from "./services/flashcards.js";
 import { highlightText, searchSections } from "./services/search.js";
 import { createTimer, formatTime } from "./services/timer.js";
 
 const units = [unit1, unit2, unit3, unit4];
+const practiceBySection = { ...practice1, ...practice2, ...practice3, ...practice4 };
 const allSections = units.flatMap((unit) => unit.sections.map((section) => ({ unit, section })));
+const examBank = buildExamBank(practiceBySection, units);
+const examQuestionById = new Map(examBank.map((question) => [question.id, question]));
 const allCards = [
   ...cards1.map((card) => ({ ...card, unitId: "unit-1" })),
   ...cards2.map((card) => ({ ...card, unitId: "unit-2" })),
@@ -31,12 +60,20 @@ let musicDockBuilt = false;
 let musicDockUrl = null;
 let state = loadState();
 let activeView = "home";
+let selectedExamResultId = null;
 let selectedSection = state.lastSection || allSections[0].section.id;
 let contentSearch = "";
 let flashUnit = "all";
 let flashFilter = "all";
 let currentCardId = null;
 let flashFlipped = false;
+let flashRoundComplete = false;
+let flashSession = null;
+let practiceCardId = null;
+let practiceCardFlipped = false;
+let practiceRoundComplete = false;
+const revealedOpen = new Set();
+const choiceRetrying = new Set();
 let musicMinimized = true;
 let toastTimeout;
 const timer = createTimer(state.pomodoro);
@@ -45,6 +82,7 @@ const navItems = [
   ["home", "Inicio", "⌂"],
   ["content", "Apuntes", "▤"],
   ["flashcards", "Flashcards", "◇"],
+  ["exam", "Simulacro", "✎"],
   ["pomodoro", "Pomodoro", "◷"],
   ["settings", "Configuración", "⚙"],
 ];
@@ -123,6 +161,7 @@ function renderPage() {
   if (activeView === "home") root.innerHTML = renderDashboard();
   if (activeView === "content") root.innerHTML = renderContent();
   if (activeView === "flashcards") root.innerHTML = renderFlashcards();
+  if (activeView === "exam") root.innerHTML = renderExam();
   if (activeView === "pomodoro") root.innerHTML = renderPomodoro();
   if (activeView === "settings") root.innerHTML = renderSettings();
   if (activeView === "content") {
@@ -137,6 +176,15 @@ function renderDashboard() {
   const progress = getProgress();
   const current = findSection(state.lastSection || selectedSection);
   const cardCount = Object.keys(state.cardHistory).length;
+  const statistics = calculateStudyStatistics({
+    units,
+    cards: allCards,
+    cardHistory: state.cardHistory,
+    practice: state.practice,
+    practiceBySection,
+    examHistory: state.examHistory,
+    pomodoro: state.pomodoro,
+  });
   const unitsStudied = progress.units.filter((unit) => unit.status === "Estudiada").length;
   const inProgress = progress.units.filter((unit) => unit.status === "En progreso").length;
   const pending = progress.units.filter((unit) => unit.status === "Pendiente").length;
@@ -148,6 +196,17 @@ function renderDashboard() {
       <div class="panel stat-panel"><span class="stat-label">Progreso de lectura</span><strong class="stat-number">${progress.percentage}%</strong><div class="progress-track" role="progressbar" aria-label="Progreso general de lectura" aria-valuenow="${progress.percentage}" aria-valuemin="0" aria-valuemax="100"><div class="progress-value" style="width:${progress.percentage}%"></div></div><span class="stat-label">${progress.completed} de ${progress.total} apartados marcados como estudiados</span></div>
       <div class="panel stat-panel"><span class="stat-label">Unidades estudiadas</span><strong class="stat-number">${unitsStudied}<span style="font:400 16px 'DM Sans',sans-serif;color:var(--text-secondary)"> / ${units.length}</span></strong><span class="stat-label">${inProgress} en progreso · ${pending} pendientes</span></div>
       <div class="panel stat-panel"><span class="stat-label">Tarjetas repasadas</span><strong class="stat-number">${cardCount}</strong><span class="stat-label">Tarjetas con al menos una respuesta registrada</span></div>
+    </section>
+    <section style="margin-top:26px" aria-labelledby="study-statistics-title">
+      <div class="panel-heading" style="margin-bottom:12px"><div><p class="eyebrow">Actividad registrada</p><h2 id="study-statistics-title" class="panel-title">Tu estudio, en datos</h2></div><button class="text-button" data-view="exam">Iniciar simulacro →</button></div>
+      <div class="grid grid-3">
+        <div class="panel stat-panel"><span class="stat-label">Flashcards dominadas</span><strong class="stat-number">${statistics.cards.mastered}</strong><span class="stat-label">${statistics.cards.difficult} para reforzar · ${statistics.cards.reviewed} de ${statistics.cards.total} repasadas</span></div>
+        <div class="panel stat-panel"><span class="stat-label">Simulacros completados</span><strong class="stat-number">${statistics.exams.completed}</strong><span class="stat-label">${statistics.exams.percentage === null ? "Sin resultados objetivos todavía" : `${statistics.exams.correct}/${statistics.exams.total} correctas en multiple choice · ${statistics.exams.percentage}% acumulado`}</span></div>
+        <div class="panel stat-panel"><span class="stat-label">Concentración completada</span><strong class="stat-number">${statistics.focus.focusedMinutes}<span style="font:400 16px 'DM Sans',sans-serif;color:var(--text-secondary)"> min</span></strong><span class="stat-label">${statistics.focus.completedSessions} ciclos Pomodoro completados</span></div>
+      </div>
+      <section class="panel" style="margin-top:14px"><div class="panel-heading"><div><p class="eyebrow">Rendimiento</p><h3 class="panel-title">Resultados por unidad</h3></div></div>
+        ${statistics.units.some((unit) => unit.exams.total || unit.exams.openRated || unit.practice.choicesAnswered || unit.practice.openRated) ? `<div class="unit-results">${statistics.units.map((unit) => `<div class="unit-result"><div><strong>${escapeHTML(unit.unitNumber)}</strong><span>${escapeHTML(unit.unitTitle)}</span></div><p>${unit.exams.total ? `${unit.exams.correct}/${unit.exams.total} correctas en simulacros (${unit.exams.percentage}%)` : "Sin respuestas de simulacros"}<br>${unit.exams.openTotal ? `${unit.exams.openRated}/${unit.exams.openTotal} desarrollos de simulacros autoevaluados` : "Sin desarrollos de simulacros autoevaluados"}<br>${unit.practice.choicesAnswered ? `${unit.practice.choicesCorrect}/${unit.practice.choicesAnswered} multiple choice de práctica correctas` : "Sin multiple choice de práctica respondidas"} · ${unit.practice.openRated}/${unit.practice.openTotal} preguntas abiertas de práctica autoevaluadas</p></div>`).join("")}</div>` : `<p class="muted" style="margin:12px 0 0;font-size:12px">Los resultados por unidad aparecerán cuando registres respuestas de práctica o completes un simulacro.</p>`}
+      </section>
     </section>
     <section style="margin-top:34px">
       <div class="panel-heading" style="margin-bottom:14px"><div><p class="eyebrow">Tu recorrido</p><h2 class="panel-title">Las cuatro unidades</h2></div><button class="text-button" data-view="flashcards">Ir a flashcards →</button></div>
@@ -163,6 +222,123 @@ function renderDashboard() {
   </div>`;
 }
 
+function renderExamConfiguration() {
+  const unitIds = units.map((unit) => unit.id);
+  const types = [...EXAM_QUESTION_TYPES];
+  const availableCount = getEligibleExamQuestions(examBank, unitIds, types).length;
+  const questionCount = Math.min(10, availableCount);
+  return `<div class="content-wrap">
+    <p class="eyebrow">Evaluación personal</p><h1 class="page-heading">Simulacro de examen</h1>
+    <p class="page-intro">Elegí unidades, cantidad y tipos de pregunta. Las respuestas y explicaciones se muestran al finalizar; las preguntas abiertas se comparan y autoevalúan, sin corrección automática.</p>
+    <form id="exam-config" class="panel exam-config" style="margin-top:24px">
+      <fieldset class="exam-fieldset"><legend>Unidades</legend><div class="exam-check-grid">${units.map((unit) => `<label class="exam-check"><input type="checkbox" name="unitIds" value="${unit.id}" checked><span><strong>${escapeHTML(unit.number)}</strong>${escapeHTML(unit.title)}</span></label>`).join("")}</div></fieldset>
+      <fieldset class="exam-fieldset"><legend>Tipos de pregunta</legend><div class="exam-check-grid exam-type-grid">
+        <label class="exam-check"><input type="checkbox" name="types" value="multipleChoice" checked><span><strong>Multiple choice</strong>Corrección objetiva con explicación.</span></label>
+        <label class="exam-check"><input type="checkbox" name="types" value="open" checked><span><strong>Desarrollo</strong>Compará tu respuesta con la referencia.</span></label>
+      </div></fieldset>
+      <label class="field exam-count-field">Cantidad de preguntas<input class="input" type="number" name="questionCount" min="1" max="${availableCount}" value="${questionCount}" required></label>
+      <div class="exam-config-footer"><span class="muted" data-exam-availability>${availableCount} preguntas verificadas disponibles con esta selección.</span><button class="button" type="submit" ${availableCount ? "" : "disabled"}>Comenzar simulacro</button></div>
+    </form>
+    ${renderExamHistory()}
+  </div>`;
+}
+
+function renderExamHistory() {
+  const history = state.examHistory.slice().sort((left, right) => Date.parse(right.completedAt) - Date.parse(left.completedAt));
+  if (!history.length) return `<section class="panel" style="margin-top:20px"><h2 class="panel-title">Intentos anteriores</h2><p class="muted" style="margin:8px 0 0;font-size:12px">Todavía no completaste simulacros. Tu primer resultado aparecerá acá.</p></section>`;
+  return `<section class="panel" style="margin-top:20px"><h2 class="panel-title">Intentos anteriores</h2><div class="exam-history">${history.slice(0, 8).map((exam) => `<article class="exam-history-item"><div><strong>${exam.score.total ? `${exam.score.correct}/${exam.score.total} multiple choice · ${exam.score.percentage}%` : "Sin preguntas multiple choice"}</strong><span>${new Date(exam.completedAt).toLocaleString("es-AR")} · ${exam.questionIds.length} preguntas</span></div><button class="button secondary" type="button" data-exam-result="${escapeHTML(exam.id)}">Ver resultado</button></article>`).join("")}</div></section>`;
+}
+
+function renderActiveExam(exam) {
+  const questions = exam.questionIds.map((id) => examQuestionById.get(id)).filter(Boolean);
+  const question = examQuestionById.get(exam.questionIds[exam.currentIndex]);
+  if (questions.length !== exam.questionIds.length || !question) {
+    return `<div class="content-wrap"><p class="eyebrow">Simulacro en curso</p><h1 class="page-heading">No se puede cargar este intento</h1><p class="page-intro">Algunas preguntas guardadas ya no están disponibles en los apuntes actuales. El intento sigue guardado; podés descartarlo para iniciar uno nuevo.</p><button class="button danger" type="button" data-exam-abandon>Descartar intento</button></div>`;
+  }
+  const answer = exam.answers?.[question.id];
+  const index = exam.currentIndex;
+  const answered = countExamAnswers(exam, examBank);
+  const prompt = question.type === "multipleChoice"
+    ? `<div class="exam-options" role="group" aria-label="Opciones de respuesta">${question.options.map((option, optionIndex) => `<button class="exam-option ${answer?.selectedIndex === optionIndex ? "is-selected" : ""}" type="button" data-exam-choice="${question.id}" data-option="${optionIndex}" aria-pressed="${answer?.selectedIndex === optionIndex}">${escapeHTML(option)}</button>`).join("")}</div>`
+    : `<label class="field exam-answer-field"><span>Tu respuesta</span><textarea class="practice-textarea" data-exam-open-answer="${question.id}" rows="6" placeholder="Escribí tu respuesta con tus palabras…">${escapeHTML(answer?.text || "")}</textarea></label>`;
+  return `<div class="content-wrap">
+    <p class="eyebrow">Simulacro en curso · ${answered} de ${exam.questionIds.length} respondidas</p><h1 class="page-heading">Pregunta ${index + 1} de ${exam.questionIds.length}</h1>
+    <div class="progress-track exam-progress" role="progressbar" aria-label="Avance del simulacro" aria-valuenow="${index + 1}" aria-valuemin="1" aria-valuemax="${exam.questionIds.length}"><div class="progress-value" style="width:${((index + 1) / exam.questionIds.length) * 100}%"></div></div>
+    <article class="panel exam-question-panel"><div class="exam-question-meta"><span>${escapeHTML(question.unitNumber)} · ${escapeHTML(question.sectionNumber)} · ${escapeHTML(question.sectionTitle)}</span><span>${question.type === "multipleChoice" ? "Multiple choice" : "Desarrollo"}</span></div><h2>${escapeHTML(question.prompt)}</h2>${prompt}</article>
+    <div class="exam-navigation"><button class="button secondary" type="button" data-exam-step="-1" ${index === 0 ? "disabled" : ""}>← Anterior</button><span class="muted">${index + 1} / ${exam.questionIds.length}</span>${index < exam.questionIds.length - 1 ? `<button class="button secondary" type="button" data-exam-step="1">Siguiente →</button>` : `<button class="button" type="button" data-exam-finish>Finalizar simulacro</button>`}<button class="text-button" type="button" data-exam-abandon>Abandonar simulacro</button></div>
+  </div>`;
+}
+
+function renderExamResult(exam) {
+  const questions = exam.questionIds.map((id) => examQuestionById.get(id)).filter(Boolean);
+  const recommendations = getExamQuestionIdsToReview(exam, examBank)
+    .map((id) => examQuestionById.get(id))
+    .filter(Boolean);
+  return `<div class="content-wrap">
+    <p class="eyebrow">Resultado guardado · ${new Date(exam.completedAt).toLocaleString("es-AR")}</p><h1 class="page-heading">Simulacro finalizado</h1>
+    <section class="grid grid-3 exam-result-summary" aria-label="Resumen del simulacro">
+      <div class="panel stat-panel"><span class="stat-label">Multiple choice</span><strong class="stat-number">${exam.score.total ? `${exam.score.correct}/${exam.score.total}` : "—"}</strong><span class="stat-label">${exam.score.percentage === null ? "No hubo preguntas objetivas" : `${exam.score.percentage}% · las no respondidas cuentan como incorrectas`}</span></div>
+      <div class="panel stat-panel"><span class="stat-label">Desarrollo</span><strong class="stat-number">${exam.open.answered}/${exam.open.total}</strong><span class="stat-label">Respuestas escritas; autoevaluación personal, sin corrección automática</span></div>
+      <div class="panel stat-panel"><span class="stat-label">Duración</span><strong class="stat-number">${Math.floor(exam.elapsedMs / 60_000)}<span style="font:400 16px 'DM Sans',sans-serif;color:var(--text-secondary)"> min</span></strong><span class="stat-label">Tiempo transcurrido en este intento</span></div>
+    </section>
+    <section class="panel" style="margin-top:18px"><h2 class="panel-title">Resultado por unidad</h2><div class="unit-results">${units.filter((unit) => exam.byUnit[unit.id]).map((unit) => { const result = exam.byUnit[unit.id]; return `<div class="unit-result"><div><strong>${escapeHTML(unit.number)}</strong><span>${escapeHTML(unit.title)}</span></div><p>${result.total ? `${result.correct}/${result.total} multiple choice correctas (${Math.round(result.correct / result.total * 100)}%)` : "Sin preguntas multiple choice"}<br>${result.openAnswered}/${result.openTotal} respuestas de desarrollo escritas</p></div>`; }).join("")}</div></section>
+    ${recommendations.length ? `<section class="panel" style="margin-top:18px"><h2 class="panel-title">Contenidos para repasar</h2><p class="panel-subtitle">Incluye respuestas objetivas incorrectas o sin contestar y desarrollos que todavía no se autoevaluaron como conocidos.</p><div class="exam-review-list">${recommendations.map((question) => `<div class="exam-review-item"><span>${escapeHTML(question.unitNumber)} · ${escapeHTML(question.sectionNumber)} · ${escapeHTML(question.sectionTitle)}</span><button class="text-button" type="button" data-open-section="${question.sectionId}">Ir a los apuntes →</button></div>`).join("")}</section>` : `<p class="article-note" style="margin-top:18px">${exam.open.total ? "No quedaron respuestas objetivas incorrectas y todos los desarrollos fueron autoevaluados como conocidos." : "No quedaron respuestas objetivas incorrectas ni desarrollos pendientes de autoevaluación."}</p>`}
+    <section class="exam-answer-list" aria-label="Respuestas y explicaciones"><h2 class="panel-title">Respuestas y explicaciones</h2>${questions.map((question) => {
+      const answer = exam.answers?.[question.id];
+      if (question.type === "multipleChoice") {
+        const selected = Number.isInteger(answer?.selectedIndex) ? question.options[answer.selectedIndex] : null;
+        const correct = answer?.selectedIndex === question.correctIndex;
+        return `<article class="panel exam-answer-card"><div class="exam-question-meta"><span>${escapeHTML(question.unitNumber)} · ${escapeHTML(question.sectionNumber)}</span><span>${correct ? "Correcta" : "Para repasar"}</span></div><h3>${escapeHTML(question.prompt)}</h3><p><strong>Tu respuesta:</strong> ${selected ? escapeHTML(selected) : "Sin responder"}</p><p><strong>Respuesta correcta:</strong> ${escapeHTML(question.options[question.correctIndex])}</p><div class="practice-feedback ${correct ? "is-correct" : "is-wrong"}"><strong>Explicación</strong><p>${escapeHTML(question.explanation)}</p></div></article>`;
+      }
+      const rating = answer?.selfRating;
+      return `<article class="panel exam-answer-card"><div class="exam-question-meta"><span>${escapeHTML(question.unitNumber)} · ${escapeHTML(question.sectionNumber)}</span><span>Desarrollo · ${rating ? OPEN_RATINGS[rating] : "Sin autoevaluar"}</span></div><h3>${escapeHTML(question.prompt)}</h3><div class="exam-written-answer"><strong>Tu respuesta</strong><p>${answer?.text?.trim() ? escapeHTML(answer.text) : "Sin respuesta escrita."}</p></div><div class="practice-reference"><span class="practice-tag">Respuesta de referencia</span><p>${escapeHTML(question.reference)}</p><div class="practice-self-check"><span>Después de comparar, ¿cómo evaluarías tu respuesta?</span><div class="practice-rating">${Object.entries(OPEN_RATINGS).map(([value, label]) => `<button class="button ${rating === value ? "" : "secondary"}" type="button" data-exam-open-rating="${question.id}" data-rating="${value}" aria-pressed="${rating === value}">${label}</button>`).join("")}</div></div></div></article>`;
+    }).join("")}</section>
+    <div class="button-row" style="margin-top:18px"><button class="button secondary" type="button" data-exam-back>Volver a simulacros</button><button class="button" type="button" data-new-exam>Nuevo simulacro</button></div>
+  </div>`;
+}
+
+function renderExam() {
+  if (state.activeExam) return renderActiveExam(state.activeExam);
+  if (selectedExamResultId) {
+    const result = state.examHistory.find((exam) => exam.id === selectedExamResultId);
+    if (result) return renderExamResult(result);
+    selectedExamResultId = null;
+  }
+  return renderExamConfiguration();
+}
+
+function updateExamQuestionLimit(form) {
+  const formData = new FormData(form);
+  const available = getEligibleExamQuestions(examBank, formData.getAll("unitIds"), formData.getAll("types")).length;
+  const countInput = form.querySelector('[name="questionCount"]');
+  const submitButton = form.querySelector('[type="submit"]');
+  const availability = form.querySelector("[data-exam-availability]");
+  countInput.max = String(available);
+  if (available && Number(countInput.value) > available) countInput.value = String(available);
+  if (!available) countInput.value = "1";
+  submitButton.disabled = available === 0;
+  availability.textContent = `${available} preguntas verificadas disponibles con esta selección.`;
+}
+
+function completeActiveExam() {
+  if (!state.activeExam) return;
+  const answered = countExamAnswers(state.activeExam, examBank);
+  const unanswered = state.activeExam.questionIds.length - answered;
+  if (unanswered && !window.confirm(`Quedan ${unanswered} preguntas sin responder. Se contarán como incorrectas o pendientes de autoevaluar. ¿Finalizar igualmente?`)) return;
+  const result = finishExam(state.activeExam, examBank);
+  state.examHistory = [result, ...state.examHistory];
+  state.activeExam = null;
+  selectedExamResultId = result.id;
+  persist();
+  renderPage();
+}
+
+function renderFavoriteToggle(cardId) {
+  const favorite = state.favoriteCards.includes(cardId);
+  const label = favorite ? "Quitar de favoritas" : "Agregar a favoritas";
+  return `<button class="favorite-toggle" type="button" data-toggle-favorite="${escapeHTML(cardId)}" aria-label="${label}" aria-pressed="${favorite}" title="${label}">${favorite ? "★" : "☆"}</button>`;
+}
+
 function renderSectionIndex() {
   return `<aside class="section-nav" aria-label="Índice de contenidos"><h2>Índice</h2>
     <label class="mobile-index-select">Ir a un apartado<select class="select" id="section-picker">${units.map((unit) => `<optgroup label="${escapeHTML(unit.number)} · ${escapeHTML(unit.title)}${unit.note ? " · numeración incompleta en la fuente" : ""}">${unit.sections.map((section) => `<option value="${section.id}" ${selectedSection === section.id ? "selected" : ""}>${section.number} ${escapeHTML(section.title)}</option>`).join("")}</optgroup>`).join("")}</select></label>
@@ -171,6 +347,86 @@ function renderSectionIndex() {
       ${unit.note ? `<div class="section-nav-note">${escapeHTML(unit.note)}</div>` : ""}
       ${unit.sections.map((section) => `<a href="#${section.id}" data-open-section="${section.id}" ${selectedSection === section.id ? 'aria-current="true"' : ""}>${section.number} ${escapeHTML(section.title)} ${state.completedSections.includes(section.id) ? "✓" : ""}</a>`).join("")}
     `).join("")}</div></aside>`;
+}
+
+function renderSectionPractice(section) {
+  const practice = practiceBySection[section.id] || { open: [], multipleChoice: [] };
+  const cards = allCards.filter((card) => card.sectionId === section.id);
+  const stats = getPracticeStats(state.practice, practice);
+  const reviewedCards = cards.filter((card) => state.cardHistory[card.id]).length;
+  const done = stats.done + reviewedCards;
+  const total = stats.total + cards.length;
+
+  if (!cards.some((card) => card.id === practiceCardId)) practiceCardId = cards[0]?.id || null;
+  const cardIndex = cards.findIndex((card) => card.id === practiceCardId);
+  const card = cards[cardIndex];
+  const history = card ? state.cardHistory[card.id] : null;
+  const roundDone = practiceRoundComplete && cards.length > 0 && cards.every((item) => state.cardHistory[item.id]);
+  const ratingSummary = Object.entries(CARD_RATINGS)
+    .map(([value, label]) => {
+      const count = cards.filter((item) => state.cardHistory[item.id]?.rating === value).length;
+      return count ? `${count} ${label.toLowerCase()}` : "";
+    })
+    .filter(Boolean)
+    .join(" · ");
+
+  return `<section class="section-practice" aria-labelledby="practice-${section.id}">
+    <div class="practice-header">
+      <div><p class="eyebrow">Práctica del apartado</p><h3 id="practice-${section.id}" class="practice-title">Poné a prueba lo leído</h3><p class="practice-subtitle">Actividades vinculadas a ${section.number} · ${done} de ${total} con resultado registrado en este dispositivo.</p></div>
+      <span class="status-pill">${done}/${total}</span>
+    </div>
+    <div class="practice-block">
+      <div class="practice-block-head"><div><h4>Flashcards</h4><p>Se reutilizan las tarjetas del mazo general, sin duplicarlas.</p></div><span class="practice-count">${reviewedCards}/${cards.length} repasadas</span></div>
+      ${roundDone ? `<div class="practice-card practice-complete">
+        <div class="practice-card-meta"><span class="practice-tag">Repaso completado</span><span>${reviewedCards}/${cards.length} con resultado</span></div>
+        <p class="practice-question">Terminaste las ${cards.length} flashcard${cards.length === 1 ? "" : "s"} de este apartado.</p>
+        <p class="muted" style="margin:0;font-size:12px">${ratingSummary ? `Tus resultados: ${ratingSummary}. ` : ""}Quedaron guardados para la próxima vez.</p>
+        <div class="practice-card-actions"><button class="button secondary" type="button" data-practice-restart>Repasar de nuevo</button></div>
+      </div>` : card ? `<div class="practice-card">
+        <div class="practice-card-meta"><span class="practice-tag">Tarjeta ${cardIndex + 1} de ${cards.length}</span><span>${history ? `${history.reviews} repaso${history.reviews === 1 ? "" : "s"} · ${ratingLabel(history.rating)} · ${reviewDueLabel(history)}` : "Sin repasar"}</span>${renderFavoriteToggle(card.id)}</div>
+        <p class="practice-question">${escapeHTML(card.question)}</p>
+        ${practiceCardFlipped ? `<div class="practice-answer"><span class="practice-tag">Respuesta</span><p>${escapeHTML(card.answer)}</p></div>
+          <div class="practice-rating">${Object.entries(CARD_RATINGS).map(([value, label]) => `<button class="button ${value === "bad" ? "danger" : value === "partial" ? "secondary" : "subtle"}" type="button" data-practice-rate="${card.id}" data-rating="${value}">${label}</button>`).join("")}</div>`
+          : `<div class="practice-card-actions"><button class="button secondary" type="button" data-practice-flip>Mostrar respuesta</button></div>`}
+        <div class="practice-nav"><button class="button secondary" type="button" data-practice-step="-1" ${cardIndex <= 0 ? "disabled" : ""}>← Anterior</button><span class="muted">${cardIndex + 1} / ${cards.length}</span><button class="button secondary" type="button" data-practice-step="1" ${cardIndex >= cards.length - 1 ? "disabled" : ""}>Siguiente →</button></div>
+      </div>` : `<div class="practice-empty">No hay flashcards verificadas para este apartado.</div>`}
+    </div>
+    <div class="practice-block">
+      <div class="practice-block-head"><div><h4>Preguntas abiertas</h4><p>Escribí tu respuesta, comparala con la referencia y autoevaluá. No hay corrección automática.</p></div><span class="practice-count">${stats.open.done}/${stats.open.total} autoevaluadas</span></div>
+      ${practice.open.length ? practice.open.map((question, index) => {
+        const attempt = state.practice.open[question.id];
+        const savedDraft = attempt?.draft || "";
+        const rated = attempt?.rating ? attempt : null;
+        const revealed = revealedOpen.has(question.id) || Boolean(rated);
+        return `<article class="practice-card">
+          <div class="practice-card-meta"><span class="practice-tag">Abierta ${index + 1}</span><span>${rated ? `${OPEN_RATINGS[rated.rating]} · ${rated.reviews} autoevaluación${rated.reviews === 1 ? "" : "es"}` : "Sin autoevaluar"}</span></div>
+          <p class="practice-question">${escapeHTML(question.question)}</p>
+          <label class="practice-draft"><span class="sr-only">Tu respuesta</span><textarea class="practice-textarea" data-open-draft="${question.id}" rows="3" placeholder="Escribí tu respuesta con tus palabras…">${escapeHTML(savedDraft)}</textarea></label>
+          <div class="practice-card-actions"><button class="button secondary" type="button" data-reveal-open="${question.id}" aria-expanded="${revealed}" aria-controls="reference-${question.id}">${revealed ? "Ocultar referencia" : "Ver referencia"}</button></div>
+          ${revealed ? `<div class="practice-reference" id="reference-${question.id}"><span class="practice-tag">Respuesta de referencia</span><p>${escapeHTML(question.reference)}</p><div class="practice-self-check"><span>¿Qué tan cerca estuvo tu respuesta?</span><div class="practice-rating">${Object.entries(OPEN_RATINGS).map(([value, label]) => `<button class="button ${rated?.rating === value ? "" : "secondary"}" type="button" data-open-rate="${question.id}" data-rating="${value}" aria-pressed="${rated?.rating === value}">${label}</button>`).join("")}</div></div></div>` : ""}
+        </article>`;
+      }).join("") : `<div class="practice-empty">No hay preguntas abiertas verificadas para este apartado en los resúmenes. No se inventan preguntas.</div>`}
+    </div>
+    <div class="practice-block">
+      <div class="practice-block-head"><div><h4>Multiple choice</h4><p>Elegí una opción y leé la explicación de la respuesta.</p></div><span class="practice-count">${stats.multipleChoice.done}/${stats.multipleChoice.total} respondidas</span></div>
+      ${practice.multipleChoice.length ? practice.multipleChoice.map((question, index) => {
+        const retrying = choiceRetrying.has(question.id);
+        const attempt = retrying ? null : state.practice.multipleChoice[question.id];
+        return `<article class="practice-card">
+          <div class="practice-card-meta"><span class="practice-tag">Multiple choice ${index + 1}</span><span>${attempt ? (attempt.correct ? "Correcta" : "Incorrecta") : (retrying ? "Reintentando" : "Sin responder")}</span></div>
+          <p class="practice-question">${escapeHTML(question.question)}</p>
+          <div class="practice-options" role="group" aria-label="Opciones de respuesta">${question.options.map((option, optionIndex) => {
+            const isSelected = attempt?.selectedIndex === optionIndex;
+            const isCorrect = optionIndex === question.correctIndex;
+            const stateClass = attempt ? (isCorrect ? " is-correct" : (isSelected ? " is-wrong" : "")) : "";
+            const marks = [attempt && isCorrect ? "Respuesta correcta" : "", attempt && isSelected ? "Tu elección" : ""].filter(Boolean);
+            return `<button class="practice-option${stateClass}" type="button" data-choice="${question.id}" data-option="${optionIndex}" ${attempt ? "disabled" : ""}><span>${escapeHTML(option)}</span>${marks.length ? `<span class="practice-option-mark">${marks.join(" · ")}</span>` : ""}</button>`;
+          }).join("")}</div>
+          ${attempt ? `<div class="practice-feedback ${attempt.correct ? "is-correct" : "is-wrong"}" role="status"><strong>${attempt.correct ? "Correcto." : "Incorrecto."}</strong><p>${escapeHTML(question.explanation)}</p><button class="text-button" type="button" data-retry-choice="${question.id}">Intentar de nuevo</button></div>` : ""}
+        </article>`;
+      }).join("") : `<div class="practice-empty">No hay preguntas multiple choice verificadas para este apartado en los resúmenes. No se inventan preguntas.</div>`}
+    </div>
+  </section>`;
 }
 
 function renderContent() {
@@ -194,6 +450,7 @@ function renderContent() {
         <div class="article-kicker">${escapeHTML(unit.number)} · Apartado ${section.number}</div>
         <h2 class="article-title">${escapeHTML(section.title)}</h2>
         <div class="article-body">${section.body}</div>
+        ${renderSectionPractice(section)}
         <footer class="article-footer"><span class="muted" style="font-size:11px">${done ? "Apartado marcado como estudiado" : "Marcá el apartado cuando termines de estudiarlo."}</span><div class="button-row">
           ${previous ? `<button class="button secondary" data-open-section="${previous.id}">← Anterior</button>` : ""}
           <button class="button ${done ? "secondary" : ""}" data-toggle-section="${section.id}" aria-pressed="${done}">${done ? "✓ Estudiado" : "Marcar estudiado"}</button>
@@ -204,23 +461,22 @@ function renderContent() {
   </div>`;
 }
 
-function getDeck() {
+function getEligibleDeck() {
+  const favorites = new Set(state.favoriteCards);
   return allCards.filter((card) => {
     const history = state.cardHistory[card.id];
     if (flashUnit !== "all" && card.unitId !== flashUnit) return false;
     if (flashFilter === "pending" && history) return false;
-    if (flashFilter === "difficult" && !["again", "hard"].includes(history?.rating)) return false;
+    if (flashFilter === "difficult" && !["bad", "partial"].includes(history?.rating)) return false;
+    if (flashFilter === "favorites" && !favorites.has(card.id)) return false;
+    if (flashFilter === "due" && !isDueForReview(history)) return false;
     return true;
   });
 }
 
-function shuffle(items) {
-  const shuffled = items.slice();
-  for (let index = shuffled.length - 1; index > 0; index -= 1) {
-    const other = Math.floor(Math.random() * (index + 1));
-    [shuffled[index], shuffled[other]] = [shuffled[other], shuffled[index]];
-  }
-  return shuffled;
+function getDeck() {
+  if (!flashSession) flashSession = createFlashcardSession(getEligibleDeck());
+  return flashSession.getCards();
 }
 
 function renderFlashcards() {
@@ -229,31 +485,28 @@ function renderFlashcards() {
   const index = deck.findIndex((card) => card.id === currentCardId);
   const card = deck[index];
   const history = card ? state.cardHistory[card.id] : null;
+  const roundDone = flashRoundComplete && deck.length > 0;
   return `<div class="content-wrap">
     <p class="eyebrow">Repaso activo</p><h1 class="page-heading">Flashcards</h1><p class="page-intro">Intentá responder antes de revelar. Calificá el recuerdo para identificar qué conviene volver a estudiar.</p>
     <div class="content-tools" style="margin-top:23px">
       <label class="field">Unidad<select class="select" id="flash-unit"><option value="all" ${flashUnit === "all" ? "selected" : ""}>Todas las unidades</option>${units.map((unit) => `<option value="${unit.id}" ${flashUnit === unit.id ? "selected" : ""}>${escapeHTML(unit.number)}</option>`).join("")}</select></label>
-      <label class="field">Repaso<select class="select" id="flash-filter"><option value="all" ${flashFilter === "all" ? "selected" : ""}>Repaso general</option><option value="pending" ${flashFilter === "pending" ? "selected" : ""}>Pendientes (sin responder)</option><option value="difficult" ${flashFilter === "difficult" ? "selected" : ""}>Problemáticas</option></select></label>
+      <label class="field">Repaso<select class="select" id="flash-filter"><option value="all" ${flashFilter === "all" ? "selected" : ""}>Repaso general</option><option value="pending" ${flashFilter === "pending" ? "selected" : ""}>Pendientes (sin responder)</option><option value="difficult" ${flashFilter === "difficult" ? "selected" : ""}>Problemáticas</option><option value="favorites" ${flashFilter === "favorites" ? "selected" : ""}>Favoritas</option><option value="due" ${flashFilter === "due" ? "selected" : ""}>Para repasar</option></select></label>
       <button class="button secondary" data-shuffle>Mezclar tarjetas</button>
     </div>
-    ${card ? `<div class="panel-heading" style="margin:0 0 10px"><span class="muted" style="font-size:12px">${index + 1} / ${deck.length} tarjetas en este filtro</span><span class="muted" style="font-size:11px">${history ? `${history.reviews} repasos · ${ratingLabel(history.rating)}` : "Aún no respondida"}</span></div>
+    ${roundDone ? `<div class="empty-state"><strong>Terminaste este repaso.</strong> Recorriste las ${deck.length} tarjetas de este filtro y tus autoevaluaciones quedaron guardadas.<div class="button-row" style="justify-content:center;margin-top:14px"><button class="button secondary" type="button" data-restart-flash>Volver a empezar</button></div></div>` : card ? `<div class="panel-heading flashcard-session-meta" style="margin:0 0 10px"><span class="muted" style="font-size:12px">${index + 1} / ${deck.length} tarjetas en este filtro</span><div class="flashcard-meta-actions"><span class="muted" style="font-size:11px">${history ? `${history.reviews} repasos · ${ratingLabel(history.rating)} · ${reviewDueLabel(history)}` : "Aún no respondida"}</span>${renderFavoriteToggle(card.id)}</div></div>
       <div class="progress-track" style="margin-bottom:14px"><div class="progress-value" style="width:${((index + 1) / deck.length) * 100}%"></div></div>
       <div class="flashcard-shell"><div class="flashcard ${flashFlipped ? "is-flipped" : ""}" id="flashcard" tabindex="0" role="button" aria-label="${flashFlipped ? "Tarjeta revelada. Activá para volver al frente." : "Tarjeta. Activá para revelar la respuesta."}" aria-pressed="${flashFlipped}">
         <div class="flashcard-face"><span class="flashcard-label">Pregunta · ${escapeHTML(units.find((unit) => unit.id === card.unitId).number)} · ${escapeHTML(findSection(card.sectionId).section.number)}</span><div class="flashcard-question">${escapeHTML(card.question)}</div><div class="flashcard-footer"><span>${escapeHTML(findSection(card.sectionId).section.title)}</span><span>Activá la tarjeta para revelar</span></div></div>
         <div class="flashcard-face flashcard-back"><span class="flashcard-label">Respuesta</span><div class="flashcard-answer">${escapeHTML(card.answer)}</div><div class="flashcard-footer"><span>${escapeHTML(findSection(card.sectionId).section.title)}</span><span>Calificá cómo te fue</span></div></div>
       </div></div>
       <div class="rating-row" ${flashFlipped ? "" : 'hidden'}>
-        <button class="button danger" data-rate="again">Nuevamente</button><button class="button secondary" data-rate="hard">Difícil</button><button class="button subtle" data-rate="good">Bien</button><button class="button" data-rate="easy">Fácil</button>
+        <button class="button danger" data-rate="bad">Mal</button><button class="button secondary" data-rate="partial">Más o menos</button><button class="button subtle" data-rate="good">Bien</button>
       </div>
       <div class="button-row" style="justify-content:center;margin-top:16px"><button class="button secondary" data-card-step="-1" ${index <= 0 ? "disabled" : ""}>← Anterior</button><button class="button secondary" data-flip>${flashFlipped ? "Ver pregunta" : "Mostrar respuesta"}</button><button class="button secondary" data-card-step="1" ${index >= deck.length - 1 ? "disabled" : ""}>Siguiente →</button></div>
       <p class="muted" style="margin-top:15px;text-align:center;font-size:11px">Teclas: espacio para voltear · ← / → para navegar</p>
-    ` : `<div class="empty-state">${flashFilter === "pending" ? "¡No quedan tarjetas pendientes en este filtro!" : flashFilter === "difficult" ? "Todavía no hay tarjetas calificadas como nuevamente o difícil." : "No hay tarjetas para este filtro."} Podés cambiar la unidad o el tipo de repaso.</div>`}
+    ` : `<div class="empty-state">${flashFilter === "pending" ? "¡No quedan tarjetas pendientes en este filtro!" : flashFilter === "difficult" ? "Todavía no hay tarjetas calificadas como mal o más o menos." : "No hay tarjetas para este filtro."} Podés cambiar la unidad o el tipo de repaso.</div>`}
     <section class="panel" style="margin-top:24px"><p class="eyebrow">Recuerdo por unidad</p><div class="grid grid-2">${units.map((unit) => { const count = allCards.filter((item) => item.unitId === unit.id && state.cardHistory[item.id]).length; const total = allCards.filter((item) => item.unitId === unit.id).length; return `<div><div class="unit-card-top"><span class="unit-number">${escapeHTML(unit.number)}</span><span class="muted" style="font-size:11px">${count} / ${total} repasadas</span></div><div class="progress-track" style="margin-top:8px"><div class="progress-value" style="width:${count / total * 100}%"></div></div></div>`; }).join("")}</div></section>
   </div>`;
-}
-
-function ratingLabel(rating) {
-  return ({ again: "nuevamente", hard: "difícil", good: "bien", easy: "fácil" })[rating] || "";
 }
 
 function renderPomodoro() {
@@ -351,6 +604,8 @@ function renderMusicDock() {
 
 function setView(view) {
   activeView = view;
+  flashFlipped = false;
+  flashRoundComplete = false;
   renderPage();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
@@ -358,36 +613,114 @@ function setView(view) {
 function openSection(id) {
   selectedSection = id;
   state.lastSection = id;
+  practiceCardId = null;
+  practiceCardFlipped = false;
+  practiceRoundComplete = false;
+  revealedOpen.clear();
+  choiceRetrying.clear();
   persist();
   activeView = "content";
   renderPage();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+function recordCardReview(cardId, rating) {
+  state.cardHistory = updateCardReview(state.cardHistory, cardId, rating);
+  persist();
+}
+
+function toggleCardFavorite(cardId) {
+  if (!allCards.some((card) => card.id === cardId)) return;
+  state.favoriteCards = toggleFavoriteCard(state.favoriteCards, cardId);
+  persist();
+  renderPage();
+}
+
+function ratePracticeCard(cardId, rating) {
+  const card = allCards.find((item) => item.id === cardId);
+  if (!card) return;
+  const cards = allCards.filter((item) => item.sectionId === card.sectionId);
+  recordCardReview(cardId, rating);
+  const remaining = cards.filter((item) => !state.cardHistory[item.id]);
+  if (remaining.length) {
+    practiceCardId = remaining[0].id;
+    practiceRoundComplete = false;
+  } else {
+    practiceRoundComplete = true;
+  }
+  practiceCardFlipped = false;
+  renderPage();
+}
+
+function restartPracticeRound() {
+  const cards = allCards.filter((item) => item.sectionId === selectedSection);
+  practiceCardId = cards[0]?.id || null;
+  practiceCardFlipped = false;
+  practiceRoundComplete = false;
+  renderPage();
+}
+
+function findPracticeChoice(questionId) {
+  for (const practice of Object.values(practiceBySection)) {
+    const question = practice.multipleChoice.find((item) => item.id === questionId);
+    if (question) return question;
+  }
+  return null;
+}
+
+function findPracticeOpen(questionId) {
+  for (const practice of Object.values(practiceBySection)) {
+    const question = practice.open.find((item) => item.id === questionId);
+    if (question) return question;
+  }
+  return null;
+}
+
+function answerPracticeChoice(questionId, optionIndex) {
+  const question = findPracticeChoice(questionId);
+  if (!question) return;
+  choiceRetrying.delete(questionId);
+  state.practice = recordChoiceAttempt(state.practice, questionId, optionIndex, question.correctIndex);
+  persist();
+  renderPage();
+}
+
+function ratePracticeOpen(questionId, rating) {
+  if (!findPracticeOpen(questionId)) return;
+  state.practice = recordOpenAttempt(state.practice, questionId, rating);
+  persist();
+  renderPage();
+}
+
 function changeCard(step) {
-  const deck = getDeck();
-  const index = deck.findIndex((card) => card.id === currentCardId);
-  const nextCard = deck[index + step];
+  getDeck();
+  const nextCard = flashSession.getRelative(currentCardId, step);
   if (!nextCard) return;
   currentCardId = nextCard.id;
   flashFlipped = false;
+  flashRoundComplete = false;
   renderPage();
 }
 
 function rateCard(rating) {
   if (!currentCardId) return;
-  const previous = state.cardHistory[currentCardId];
-  state.cardHistory[currentCardId] = {
-    rating,
-    reviews: (previous?.reviews || 0) + 1,
-    lastReviewedAt: new Date().toISOString(),
-  };
-  persist();
-  const deck = getDeck();
-  const index = deck.findIndex((card) => card.id === currentCardId);
-  const next = deck[index + 1] || deck[index - 1];
-  currentCardId = next?.id || null;
+  recordCardReview(currentCardId, rating);
+  const next = flashSession.getRelative(currentCardId, 1);
+  if (next) {
+    currentCardId = next.id;
+    flashRoundComplete = false;
+  } else {
+    flashRoundComplete = true;
+  }
   flashFlipped = false;
+  renderPage();
+}
+
+function restartFlashRound() {
+  const deck = getDeck();
+  currentCardId = flashSession.getFirst()?.id || deck[0]?.id || null;
+  flashFlipped = false;
+  flashRoundComplete = false;
   renderPage();
 }
 
@@ -424,6 +757,10 @@ function timerTick() {
     const before = snapshot.phase;
     const completed = timer.complete(Date.now());
     state.pomodoro.completedSessions = completed.sessions;
+    if (before === "focus") {
+      state.pomodoro.focusedMinutes = (Number.isInteger(state.pomodoro.focusedMinutes) ? state.pomodoro.focusedMinutes : 0)
+        + state.pomodoro.focusMinutes;
+    }
     persist();
     playNotification();
     toast(before === "focus" ? "Terminó la concentración. Es hora de descansar." : "Terminó el descanso. A concentrarse.");
@@ -453,6 +790,66 @@ document.addEventListener("click", (event) => {
     flashFlipped = !flashFlipped;
     renderPage();
     document.querySelector("#flashcard")?.focus();
+  } else if (target.dataset.practiceRate) {
+    ratePracticeCard(target.dataset.practiceRate, target.dataset.rating);
+  } else if (target.hasAttribute("data-practice-flip")) {
+    practiceCardFlipped = !practiceCardFlipped;
+    renderPage();
+  } else if (target.dataset.practiceStep) {
+    const cards = allCards.filter((card) => card.sectionId === selectedSection);
+    const index = cards.findIndex((card) => card.id === practiceCardId);
+    const next = cards[index + Number(target.dataset.practiceStep)];
+    if (next) {
+      practiceCardId = next.id;
+      practiceCardFlipped = false;
+      practiceRoundComplete = false;
+      renderPage();
+    }
+  } else if (target.hasAttribute("data-practice-restart")) {
+    restartPracticeRound();
+  } else if (target.dataset.revealOpen) {
+    if (revealedOpen.has(target.dataset.revealOpen)) revealedOpen.delete(target.dataset.revealOpen);
+    else revealedOpen.add(target.dataset.revealOpen);
+    renderPage();
+  } else if (target.dataset.openRate) {
+    revealedOpen.add(target.dataset.openRate);
+    ratePracticeOpen(target.dataset.openRate, target.dataset.rating);
+  } else if (target.dataset.choice) {
+    answerPracticeChoice(target.dataset.choice, Number(target.dataset.option));
+  } else if (target.dataset.retryChoice) {
+    choiceRetrying.add(target.dataset.retryChoice);
+    renderPage();
+  } else if (target.dataset.examChoice && state.activeExam) {
+    state.activeExam = saveExamAnswer(state.activeExam, examBank, target.dataset.examChoice, Number(target.dataset.option));
+    persist();
+    renderPage();
+  } else if (target.dataset.examStep && state.activeExam) {
+    state.activeExam = setExamQuestionIndex(state.activeExam, state.activeExam.currentIndex + Number(target.dataset.examStep));
+    persist();
+    renderPage();
+  } else if (target.hasAttribute("data-exam-finish")) {
+    completeActiveExam();
+  } else if (target.dataset.examOpenRating) {
+    state.examHistory = recordExamOpenRating(
+      state.examHistory,
+      selectedExamResultId,
+      target.dataset.examOpenRating,
+      target.dataset.rating,
+    );
+    persist();
+    renderPage();
+  } else if (target.dataset.examResult) {
+    selectedExamResultId = target.dataset.examResult;
+    renderPage();
+  } else if (target.hasAttribute("data-exam-back") || target.hasAttribute("data-new-exam")) {
+    selectedExamResultId = null;
+    renderPage();
+  } else if (target.hasAttribute("data-exam-abandon")) {
+    if (window.confirm("¿Descartar este simulacro? Se eliminarán las respuestas del intento en curso.")) {
+      state.activeExam = null;
+      persist();
+      renderPage();
+    }
   } else if (target.dataset.view) {
     event.preventDefault();
     setView(target.dataset.view);
@@ -472,10 +869,16 @@ document.addEventListener("click", (event) => {
     changeCard(Number(target.dataset.cardStep));
   } else if (target.dataset.rate) {
     rateCard(target.dataset.rate);
+  } else if (target.dataset.toggleFavorite) {
+    toggleCardFavorite(target.dataset.toggleFavorite);
+  } else if (target.hasAttribute("data-restart-flash")) {
+    restartFlashRound();
   } else if (target.hasAttribute("data-shuffle")) {
-    const deck = shuffle(getDeck());
+    flashSession = createFlashcardSession(getEligibleDeck());
+    const deck = flashSession.shuffle();
     currentCardId = deck[0]?.id || null;
     flashFlipped = false;
+    flashRoundComplete = false;
     renderPage();
   } else if (target.hasAttribute("data-music-toggle")) {
     if (musicMinimized && !state.playlistUrl) {
@@ -493,6 +896,14 @@ document.addEventListener("click", (event) => {
       timer.resetProgress();
       selectedSection = allSections[0].section.id;
       currentCardId = null;
+      flashSession = null;
+      flashFlipped = false;
+      flashRoundComplete = false;
+      practiceCardId = null;
+      practiceCardFlipped = false;
+      practiceRoundComplete = false;
+      revealedOpen.clear();
+      choiceRetrying.clear();
       contentSearch = "";
       musicMinimized = true;
       applyTheme();
@@ -516,18 +927,24 @@ document.addEventListener("click", (event) => {
 });
 
 app.addEventListener("change", (event) => {
-  if (event.target.id === "unit-picker") {
+  if (event.target.closest("#exam-config")) {
+    updateExamQuestionLimit(event.target.closest("#exam-config"));
+  } else if (event.target.id === "unit-picker") {
     const unit = units.find((item) => item.id === event.target.value);
     if (unit) openSection(unit.sections[0].id);
   } else if (event.target.id === "flash-unit") {
     flashUnit = event.target.value;
     currentCardId = null;
+    flashSession = null;
     flashFlipped = false;
+    flashRoundComplete = false;
     renderPage();
   } else if (event.target.id === "flash-filter") {
     flashFilter = event.target.value;
     currentCardId = null;
+    flashSession = null;
     flashFlipped = false;
+    flashRoundComplete = false;
     renderPage();
   } else if (event.target.id === "section-picker") {
     openSection(event.target.value);
@@ -539,6 +956,21 @@ app.addEventListener("change", (event) => {
 });
 
 app.addEventListener("input", (event) => {
+  if (event.target.dataset.openDraft) {
+    state.practice = saveOpenDraft(state.practice, event.target.dataset.openDraft, event.target.value);
+    persist();
+    return;
+  }
+  if (event.target.dataset.examOpenAnswer && state.activeExam) {
+    state.activeExam = saveExamAnswer(
+      state.activeExam,
+      examBank,
+      event.target.dataset.examOpenAnswer,
+      event.target.value,
+    );
+    persist();
+    return;
+  }
   if (event.target.id !== "content-search") return;
   const cursor = event.target.selectionStart;
   contentSearch = event.target.value;
@@ -549,6 +981,22 @@ app.addEventListener("input", (event) => {
 });
 
 app.addEventListener("submit", (event) => {
+  if (event.target.id === "exam-config") {
+    event.preventDefault();
+    const formData = new FormData(event.target);
+    const unitIds = formData.getAll("unitIds").map(String);
+    const types = formData.getAll("types").map(String);
+    const questionCount = Number(formData.get("questionCount"));
+    const available = getEligibleExamQuestions(examBank, unitIds, types).length;
+    if (!available || !Number.isInteger(questionCount) || questionCount < 1 || questionCount > available) {
+      toast(`Elegí unidades y tipos de pregunta válidos; hay ${available} preguntas disponibles.`);
+      return;
+    }
+    state.activeExam = createExam(examBank, { unitIds, types, questionCount });
+    selectedExamResultId = null;
+    persist();
+    renderPage();
+  }
   if (event.target.id === "timer-settings") {
     event.preventDefault();
     const formData = new FormData(event.target);

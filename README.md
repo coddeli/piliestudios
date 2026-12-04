@@ -1,6 +1,6 @@
 # Administración — estudio personal
 
-Aplicación estática, responsive y sin backend para preparar el examen final de Administración. Los apuntes y las flashcards se almacenan en módulos JavaScript locales; el progreso y las preferencias se guardan en LocalStorage.
+Aplicación estática, responsive y sin backend para preparar el examen final de Administración. Los apuntes, las flashcards y las actividades de práctica se almacenan en módulos JavaScript locales; el progreso y las preferencias se guardan en LocalStorage.
 
 ## Ejecutar localmente
 
@@ -39,9 +39,19 @@ src/
       unit-2.js
       unit-3.js
       unit-4.js
+    practice/
+      unit-1.js
+      unit-2.js
+      unit-3.js
+      unit-4.js
   services/
+    exam.js
+    flashcards.js
+    practice.js
     progress.js
+    ratings.js
     search.js
+    statistics.js
     storage.js
     timer.js
   styles/
@@ -51,6 +61,10 @@ src/
 ```
 
 No abras `index.html` con doble clic (`file://`): los módulos ES y los imports de CSS requieren un servidor. Usá `npm run dev` o `npm run preview`.
+
+## Lectura en escritorio y pantallas intermedias
+
+En escritorio, la navegación lateral y el índice de contenidos permanecen accesibles mientras recorrés la lectura; el ancho de los párrafos se limita para facilitar la lectura prolongada. En pantallas intermedias las grillas y el índice ajustan sus proporciones; en móvil se mantiene la navegación desplazable y el selector de apartados.
 
 ## Editar o agregar apuntes
 
@@ -62,7 +76,31 @@ Las ausencias se conservan expresamente: el documento de la Unidad 2 comienza en
 
 Cada archivo de `src/data/flashcards/` exporta un arreglo de tarjetas con `id` único, `sectionId` existente, `question` y `answer`. La aplicación completa la unidad a partir del archivo. Para sumar una nueva unidad, agregá su módulo de apuntes y de tarjetas e importalos en `src/app.js`.
 
-Las calificaciones «nuevamente», «difícil», «bien» y «fácil» quedan guardadas con fecha y cantidad de repasos; las tarjetas problemáticas pueden filtrarse desde Flashcards.
+Las calificaciones «Mal», «Más o menos» y «Bien» quedan guardadas con fecha y cantidad de repasos; las tarjetas problemáticas (mal o más o menos) pueden filtrarse desde Flashcards. El orden mezclado se conserva durante el repaso y la navegación entre vistas. También podés marcar favoritas y filtrarlas.
+
+La repetición espaciada usa intervalos sencillos: «Mal» vuelve a estar disponible enseguida, «Más o menos» al día siguiente y «Bien» en tres días. El filtro «Para repasar» muestra tarjetas vencidas o historial antiguo sin fecha programada. Las calificaciones anteriores se migran al esquema actual sin borrar el resto del historial.
+
+Al calificar la última tarjeta de un repaso se muestra un resumen con el resultado guardado y la opción de empezar de nuevo, en lugar de volver a la primera tarjeta.
+
+## Simulacros de examen
+
+En **Simulacro** podés elegir unidades, tipos de pregunta y cantidad. Las preguntas se seleccionan al azar, sin repetir dentro del mismo intento, a partir de las preguntas abiertas y multiple choice ya verificadas en `src/data/practice/`; no se generan preguntas nuevas. Las respuestas y la posición se guardan mientras el intento está en curso, por lo que podés cambiar de vista o recargar y retomarlo.
+
+Las respuestas correctas y sus explicaciones aparecen recién al finalizar. Las multiple choice se califican automáticamente; las respuestas abiertas se comparan con la referencia y se autoevalúan manualmente, sin puntaje automático. Las preguntas objetivas sin responder cuentan como incorrectas; los desarrollos pendientes de autoevaluación quedan sugeridos para repasar. El historial y los resultados por unidad se conservan localmente.
+
+## Estadísticas de estudio
+
+El dashboard amplía el progreso de lectura con flashcards calificadas «Bien», tarjetas para reforzar, simulacros, resultados de multiple choice y respuestas abiertas autoevaluadas por unidad, y minutos de concentración en ciclos Pomodoro completados. Las métricas se derivan de la actividad guardada; antes de que haya datos, se indica que todavía no hay resultados en lugar de inventar porcentajes.
+
+## Práctica al final de cada apartado
+
+Cada apartado incluye un bloque de práctica con tres actividades vinculadas a su `sectionId`:
+
+- **Flashcards:** reutiliza las tarjetas existentes del mazo general, sin duplicarlas en los datos de práctica. La calificación se guarda en el mismo historial que la vista Flashcards y, al terminar la última tarjeta del apartado, se muestra un resumen con lo respondido.
+- **Preguntas abiertas:** permiten escribir una respuesta, compararla con una referencia y autoevaluarse con «No la sabía», «Más o menos» o «La sabía». No hay corrección automática; se guardan el borrador y la última autoevaluación.
+- **Multiple choice:** registra la opción elegida, indica si fue correcta y explica la respuesta. El intento puede repetirse.
+
+Los datos viven en `src/data/practice/unit-*.js`, organizados por `sectionId`. Si un apartado no tuviera preguntas verificadas, la interfaz lo indica explícitamente y no inventa actividades. Los tests comprueban que cada sección tenga práctica, que los identificadores pertenezcan al apartado correcto y que las opciones tengan una respuesta válida y una explicación.
 
 ## Tema claro y oscuro
 
@@ -74,11 +112,13 @@ En Configuración, pegá una URL de `open.spotify.com` de playlist, álbum, canc
 
 ## Persistencia y despliegue
 
-El progreso se guarda localmente en el navegador; borrar los datos del sitio o cambiar de navegador/dispositivo elimina o no comparte ese progreso. Configuración ofrece una acción confirmada para restablecerlo.
+El progreso se guarda localmente en el navegador; borrar los datos del sitio o cambiar de navegador/dispositivo elimina o no comparte ese progreso. Se conservan los apartados completados, el historial de flashcards, los borradores y autoevaluaciones de preguntas abiertas, los intentos de multiple choice, los simulacros en curso y completados, las preferencias, las sesiones Pomodoro y el enlace musical. Configuración ofrece una acción confirmada para restablecerlo.
+
+Los minutos de concentración se suman al completar ciclos de enfoque a partir de esta versión. Se conservan las sesiones Pomodoro completadas previamente, pero no se infieren sus minutos porque el historial anterior no guardaba la duración real de cada ciclo.
 
 ### GitHub Pages
 
-El workflow `.github/workflows/deploy.yml` compila el proyecto y publica `dist/` en GitHub Pages en cada push a `main`. Requiere una única configuración en el repositorio: **Settings → Pages → Build and deployment → Source: GitHub Actions**. No hay que subir `dist/` al repositorio. La URL queda en `https://<usuario>.github.io/<repositorio>/`.
+El workflow `.github/workflows/deploy.yml` ejecuta `npm test`, compila el proyecto y publica `dist/` en GitHub Pages en cada push a `main`. Requiere una única configuración en el repositorio: **Settings → Pages → Build and deployment → Source: GitHub Actions**. No hay que subir `dist/` al repositorio. La URL queda en `https://<usuario>.github.io/<repositorio>/`.
 
 ### Vercel
 
