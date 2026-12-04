@@ -47,6 +47,9 @@ src/
   services/
     exam.js
     flashcards.js
+    pomodoroEngine.js
+    pomodoroProfiles.js
+    pomodoroStats.js
     practice.js
     progress.js
     ratings.js
@@ -91,6 +94,14 @@ Las respuestas correctas y sus explicaciones aparecen recién al finalizar. Las 
 ## Estadísticas de estudio
 
 El dashboard amplía el progreso de lectura con flashcards calificadas «Bien», tarjetas para reforzar, simulacros, resultados de multiple choice y respuestas abiertas autoevaluadas por unidad, y minutos de concentración en ciclos Pomodoro completados. Las métricas se derivan de la actividad guardada; antes de que haya datos, se indica que todavía no hay resultados en lugar de inventar porcentajes.
+
+## Pomodoro
+
+Pomodoro ofrece perfiles clásicos (25/5/15) y extendidos (50/10/30), además de perfiles propios y ciclos personalizados con descansos cortos y largos, sesiones por bloque, límite opcional y automatización independiente de enfoques y descansos. El motor calcula el tiempo con timestamps; al volver a la aplicación recupera el ciclo guardado y registra una fase que haya vencido mientras estaba cerrada sin iniciar automáticamente la siguiente. Cambiar la configuración reinicia el bloque actual, no borra el historial ni el progreso académico.
+
+Cada sesión puede asociarse a una unidad, apartado, actividad y tarea. El historial local incluye sesiones completas e interrumpidas; la vista Pomodoro muestra el objetivo diario, los últimos siete días, la racha y los minutos por unidad. Se puede activar el modo concentración, el aviso sonoro y las notificaciones del navegador (con permiso explícito). Los atajos, disponibles en la vista Pomodoro fuera de campos editables, son espacio para iniciar o pausar, R para reiniciar el bloque y S para finalizar el enfoque o saltar el descanso. El reproductor de Spotify queda oculto visualmente durante el modo concentración.
+
+Las sesiones históricas de versiones anteriores se conservan en sus contadores originales; no se inventan fechas ni duraciones para incorporarlas a las estadísticas nuevas. La configuración Pomodoro previa, incluidas las duraciones personalizadas, se migra automáticamente.
 
 ## Práctica al final de cada apartado
 

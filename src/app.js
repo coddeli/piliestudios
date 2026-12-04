@@ -38,7 +38,16 @@ import {
   toggleFavoriteCard,
 } from "./services/flashcards.js";
 import { highlightText, searchSections } from "./services/search.js";
-import { createTimer, formatTime } from "./services/timer.js";
+import { formatTime } from "./services/timer.js";
+import { createPomodoroEngine, PHASE, STATUS, phaseLabel } from "./services/pomodoroEngine.js";
+import {
+  allProfiles,
+  configFromProfile,
+  createSavedProfile,
+  removeSavedProfile,
+  resolveProfile,
+} from "./services/pomodoroProfiles.js";
+import { calculatePomodoroStats, recordPomodoroSession } from "./services/pomodoroStats.js";
 
 const units = [unit1, unit2, unit3, unit4];
 const practiceBySection = { ...practice1, ...practice2, ...practice3, ...practice4 };
@@ -59,6 +68,13 @@ document.body.append(musicDock);
 let musicDockBuilt = false;
 let musicDockUrl = null;
 let state = loadState();
+if (!units.some((unit) => unit.id === state.pomodoro.context.unitId)) {
+  state.pomodoro.context.unitId = units[0].id;
+}
+const contextUnit = units.find((unit) => unit.id === state.pomodoro.context.unitId) || units[0];
+if (!contextUnit.sections.some((section) => section.id === state.pomodoro.context.sectionId)) {
+  state.pomodoro.context.sectionId = contextUnit.sections[0].id;
+}
 let activeView = "home";
 let selectedExamResultId = null;
 let selectedSection = state.lastSection || allSections[0].section.id;
@@ -76,7 +92,11 @@ const revealedOpen = new Set();
 const choiceRetrying = new Set();
 let musicMinimized = true;
 let toastTimeout;
-const timer = createTimer(state.pomodoro);
+const pomodoro = createPomodoroEngine({
+  config: state.pomodoro.config,
+  snapshot: state.pomodoro.activeSnapshot,
+});
+let lastPomodoroPersistAt = Date.now();
 
 const navItems = [
   ["home", "Inicio", "⌂"],
@@ -136,8 +156,9 @@ function getProgress() {
 }
 
 function renderShell() {
+  document.body.classList.toggle("pomodoro-focus-mode", state.pomodoro.focusMode && activeView === "pomodoro");
   app.innerHTML = `
-    <div class="app-shell">
+    <div class="app-shell ${state.pomodoro.focusMode && activeView === "pomodoro" ? "is-focus-mode" : ""}">
       <aside class="sidebar" aria-label="Navegación principal">
         <div>
           <div class="brand"><div class="brand-mark" aria-hidden="true">A</div><div><div class="brand-title">piliestudio :33</div><div class="brand-subtitle">Estudio personal</div></div></div>
@@ -510,15 +531,62 @@ function renderFlashcards() {
 }
 
 function renderPomodoro() {
-  const snapshot = timer.snapshot();
+  const snapshot = pomodoro.snapshot();
+  const stats = calculatePomodoroStats(state.pomodoro.history, {
+    dailyGoalMinutes: state.pomodoro.dailyGoalMinutes,
+    unitNames: Object.fromEntries(units.map((unit) => [unit.id, `${unit.number} · ${unit.title}`])),
+  });
+  const context = state.pomodoro.context;
+  const activeFocusSession = snapshot.phase === PHASE.FOCUS && Boolean(snapshot.sessionId);
+  const selectedContext = activeFocusSession ? state.pomodoro.activeContext || context : context;
+  const selectedUnit = units.find((unit) => unit.id === selectedContext.unitId) || units[0];
+  const sessions = state.pomodoro.history.slice(-8).reverse();
+  const phaseProgress = Math.round(snapshot.progress * 100);
+  const weekScale = Math.max(1, state.pomodoro.dailyGoalMinutes, ...stats.lastSevenDays.daily.map((day) => day.minutes));
   return `<div class="content-wrap">
-    <p class="eyebrow">Ritmo de estudio</p><h1 class="page-heading">Pomodoro</h1><p class="page-intro">Concentrate en una tarea y descansá entre ciclos. El tiempo se calcula con marcas de tiempo, incluso si cambiás de pestaña.</p>
-    <section class="panel timer-panel" style="margin-top:24px"><div>
-      <div id="timer-phase" class="timer-phase">${snapshot.phase === "focus" ? "Concentración" : "Descanso"}</div><div id="timer-display" class="timer-digits" aria-live="off">${formatTime(snapshot.remainingMs)}</div>
-      <p id="timer-status" class="muted" style="margin:0 0 22px">${snapshot.sessions} sesiones completadas</p>
-      <div class="button-row" style="justify-content:center"><button id="timer-toggle" class="button">${snapshot.status === "running" ? "Pausar" : snapshot.status === "paused" ? "Reanudar" : "Iniciar"}</button><button id="timer-reset" class="button secondary">Reiniciar ciclo</button></div>
-    </div></section>
-    <section class="panel" style="margin-top:17px"><div class="panel-heading"><div><p class="eyebrow">Configuración actual</p><h2 class="panel-title">${state.pomodoro.focusMinutes} min de concentración · ${state.pomodoro.breakMinutes} min de descanso</h2></div><button class="text-button" data-view="settings">Cambiar duración →</button></div></section>
+    <p class="eyebrow">Ritmo de estudio</p><h1 class="page-heading">Pomodoro</h1><p class="page-intro">Concentrate en una tarea y descansá entre ciclos. El tiempo se calcula con marcas de tiempo y se recupera al volver a abrir la página.</p>
+    <section class="panel timer-panel" style="margin-top:24px">
+      <div class="timer-content">
+        <div class="timer-phase">${phaseLabel(snapshot.phase)} · ciclo ${snapshot.cycleFocusCompleted + (snapshot.phase === PHASE.FOCUS ? 1 : 0)} de ${snapshot.sessionsBeforeLongBreak}</div>
+        <div class="timer-ring" style="--timer-progress:${phaseProgress}%" role="timer" aria-label="${phaseLabel(snapshot.phase)}: ${formatTime(snapshot.remainingMs)}"><span id="timer-display" class="timer-digits" aria-live="off">${formatTime(snapshot.remainingMs)}</span></div>
+        <p id="timer-status" class="muted timer-status">${snapshot.status === STATUS.RUNNING ? "Sesión en curso" : snapshot.runComplete ? "Bloque completado" : `${snapshot.runFocusCount} sesiones de enfoque completadas en este bloque`}</p>
+        <div class="button-row timer-actions">
+          <button id="timer-toggle" class="button">${snapshot.status === STATUS.RUNNING ? "Pausar" : snapshot.status === STATUS.PAUSED ? "Reanudar" : "Iniciar"}</button>
+          ${snapshot.phase === PHASE.FOCUS && snapshot.status !== STATUS.IDLE ? '<button id="timer-finish" class="button secondary">Terminar enfoque</button>' : ""}
+          ${snapshot.phase !== PHASE.FOCUS ? '<button id="timer-skip" class="button secondary">Saltar descanso</button>' : ""}
+          <button id="timer-reset" class="button secondary">Reiniciar bloque</button>
+          <button id="focus-mode-toggle" class="button subtle" aria-pressed="${state.pomodoro.focusMode}">${state.pomodoro.focusMode ? "Salir de concentración" : "Modo concentración"}</button>
+        </div>
+        <p class="muted timer-shortcuts">Atajos: espacio iniciar/pausar · R reiniciar · S saltar fase</p>
+      </div>
+    </section>
+    <section class="grid grid-3 pomodoro-metrics" aria-label="Estadísticas Pomodoro">
+      <div class="panel stat-panel"><span class="stat-label">Objetivo de hoy</span><strong class="stat-number">${stats.today.minutes}<span class="stat-label"> / ${stats.today.goalMinutes} min</span></strong><div class="progress-track" role="progressbar" aria-label="Objetivo diario de concentración" aria-valuenow="${stats.today.goalProgress}" aria-valuemin="0" aria-valuemax="100"><div class="progress-value" style="width:${stats.today.goalProgress}%"></div></div></div>
+      <div class="panel stat-panel"><span class="stat-label">Últimos 7 días</span><strong class="stat-number">${stats.lastSevenDays.minutes}<span class="stat-label"> min</span></strong><span class="stat-label">${stats.lastSevenDays.sessions} sesiones registradas</span></div>
+      <div class="panel stat-panel"><span class="stat-label">Racha de estudio</span><strong class="stat-number">${stats.streakDays}<span class="stat-label"> días</span></strong><span class="stat-label">${stats.total.sessions} enfoques completados · ${stats.total.interrupted} interrumpidos</span></div>
+    </section>
+    <section class="panel pomodoro-week" style="margin-top:16px"><div class="panel-heading"><div><p class="eyebrow">Últimos 7 días</p><h2 class="panel-title">Ritmo de concentración</h2></div></div>
+      <div class="week-bars" role="img" aria-label="${stats.lastSevenDays.minutes} minutos de enfoque en los últimos siete días">${stats.lastSevenDays.daily.map((day) => `<div class="week-bar-column" aria-label="${escapeHTML(day.label)}: ${day.minutes} min"><div class="week-bar-rail"><div class="week-bar-fill" style="height:${Math.max(day.minutes ? 5 : 0, Math.round(day.minutes / weekScale * 100))}%"></div></div><span>${escapeHTML(day.label)}</span></div>`).join("")}</div>
+    </section>
+    <section class="panel pomodoro-context" style="margin-top:18px">
+      <div class="panel-heading"><div><p class="eyebrow">${activeFocusSession ? "Contexto de esta sesión" : "Contexto de la próxima sesión"}</p><h2 class="panel-title">${escapeHTML(selectedContext.activity || "Lectura")}${selectedContext.task ? ` · ${escapeHTML(selectedContext.task)}` : ""}</h2></div><button class="text-button" data-view="settings">Configurar ciclos →</button></div>
+      <div class="field-row">
+        <label class="field">Unidad<select class="select" id="pomodoro-unit" ${activeFocusSession ? "disabled" : ""}>${units.map((unit) => `<option value="${unit.id}" ${selectedUnit.id === unit.id ? "selected" : ""}>${escapeHTML(unit.number)} · ${escapeHTML(unit.title)}</option>`).join("")}</select></label>
+        <label class="field">Apartado<select class="select" id="pomodoro-section" ${activeFocusSession ? "disabled" : ""}>${selectedUnit.sections.map((section) => `<option value="${section.id}" ${selectedContext.sectionId === section.id ? "selected" : ""}>${escapeHTML(section.number)} · ${escapeHTML(section.title)}</option>`).join("")}</select></label>
+        <label class="field">Actividad<select class="select" id="pomodoro-activity" ${activeFocusSession ? "disabled" : ""}>${["Lectura", "Flashcards", "Práctica", "Simulacro", "Otra"].map((item) => `<option ${selectedContext.activity === item ? "selected" : ""}>${item}</option>`).join("")}</select></label>
+        <label class="field timer-task-field">Tarea<input class="input" id="pomodoro-task" maxlength="120" value="${escapeHTML(selectedContext.task || "")}" placeholder="Ej. repasar teorías clásicas" ${activeFocusSession ? "disabled" : ""}></label>
+      </div>
+    </section>
+    <section class="panel" style="margin-top:18px"><div class="panel-heading"><div><p class="eyebrow">Por unidad</p><h2 class="panel-title">Tiempo de concentración</h2></div></div>
+      ${stats.byUnit.length ? `<div class="unit-results">${stats.byUnit.map((item) => `<div class="unit-result"><div><strong>${escapeHTML(item.unitName)}</strong></div><p>${item.minutes} min</p></div>`).join("")}</div>` : '<p class="muted" style="margin:12px 0 0;font-size:12px">Las sesiones asociadas a una unidad aparecerán acá.</p>'}
+    </section>
+    <section class="panel" style="margin-top:18px"><div class="panel-heading"><div><p class="eyebrow">Historial local</p><h2 class="panel-title">Sesiones recientes</h2></div></div>
+      ${sessions.length ? `<div class="exam-history">${sessions.map((session) => {
+    const unitName = units.find((unit) => unit.id === session.unitId)?.number || "Sin unidad";
+    const section = findSection(session.sectionId).section;
+    return `<article class="exam-history-item"><div><strong>${session.completed ? "Completada" : "Interrumpida"} · ${Math.round(session.focusMs / 60_000)} min</strong><span>${new Date(session.endedAt).toLocaleString("es-AR")} · ${escapeHTML(session.activity || "Enfoque")} · ${escapeHTML(unitName)}${session.sectionId ? ` · ${escapeHTML(section.number)}` : ""}${session.task ? ` · ${escapeHTML(session.task)}` : ""}</span></div><span class="muted">${escapeHTML(session.profileName)}</span></article>`;
+  }).join("")}</div>` : '<p class="muted" style="margin:12px 0 0;font-size:12px">Todavía no hay sesiones guardadas.</p>'}
+    </section>
   </div>`;
 }
 
@@ -526,7 +594,23 @@ function renderSettings() {
   return `<div class="content-wrap">
     <p class="eyebrow">Tu espacio</p><h1 class="page-heading">Configuración</h1><p class="page-intro">Preferencias y datos guardados exclusivamente en este navegador.</p>
     <section class="panel" style="margin-top:24px">
-      <div class="settings-section"><h2>Pomodoro</h2><p>Duración de los ciclos. Los cambios se aplican al próximo ciclo y reinician el temporizador actual.</p><form id="timer-settings" class="field-row"><label class="field">Concentración (minutos)<input class="input" type="number" name="focus" min="1" max="180" required value="${state.pomodoro.focusMinutes}"></label><label class="field">Descanso (minutos)<input class="input" type="number" name="break" min="1" max="60" required value="${state.pomodoro.breakMinutes}"></label><button class="button" type="submit">Guardar duración</button></form></div>
+      <div class="settings-section"><h2>Pomodoro</h2><p>Elegí un perfil o configurá duraciones, descansos largos, automatización, avisos y tu objetivo diario. Aplicar una configuración reinicia solo el bloque actual.</p>
+        <form id="pomodoro-config" class="pomodoro-config">
+          <label class="field">Perfil<select class="select" id="pomodoro-profile-select" name="profileId">${allProfiles(state.pomodoro.savedProfiles).map((profile) => `<option value="${escapeHTML(profile.id)}" ${state.pomodoro.config.profileId === profile.id ? "selected" : ""}>${escapeHTML(profile.name)}${profile.builtIn ? " · integrado" : " · propio"}</option>`).join("")}<option value="custom" ${state.pomodoro.config.profileId === "custom" ? "selected" : ""}>Personalizado</option></select></label>
+          <label class="field">Concentración (min)<input class="input" type="number" name="focusMinutes" min="1" max="180" required value="${state.pomodoro.config.focusMinutes}"></label>
+          <label class="field">Descanso corto (min)<input class="input" type="number" name="shortBreakMinutes" min="1" max="60" required value="${state.pomodoro.config.shortBreakMinutes}"></label>
+          <label class="field">Descanso largo (min)<input class="input" type="number" name="longBreakMinutes" min="1" max="180" required value="${state.pomodoro.config.longBreakMinutes}"></label>
+          <label class="field">Sesiones por bloque<input class="input" type="number" name="sessionsBeforeLongBreak" min="1" max="12" required value="${state.pomodoro.config.sessionsBeforeLongBreak}"></label>
+          <label class="field">Límite de ciclos (opcional)<input class="input" type="number" name="maxCycles" min="1" max="100" value="${state.pomodoro.config.maxCycles || ""}" placeholder="Sin límite"></label>
+          <label class="field">Objetivo diario (min)<input class="input" type="number" name="dailyGoalMinutes" min="0" max="1440" required value="${state.pomodoro.dailyGoalMinutes}"></label>
+          <label class="check-line"><input type="checkbox" name="autoStartBreak" ${state.pomodoro.config.autoStartBreak ? "checked" : ""}> Iniciar descansos automáticamente</label>
+          <label class="check-line"><input type="checkbox" name="autoStartFocus" ${state.pomodoro.config.autoStartFocus ? "checked" : ""}> Iniciar enfoques automáticamente</label>
+          <label class="check-line"><input type="checkbox" name="soundEnabled" ${state.pomodoro.soundEnabled ? "checked" : ""}> Aviso sonoro</label>
+          <label class="check-line"><input type="checkbox" name="notificationsEnabled" ${state.pomodoro.notificationsEnabled ? "checked" : ""}> Notificaciones del navegador</label>
+          <div class="button-row"><button class="button" type="submit">Aplicar configuración</button></div>
+        </form>
+        <form id="pomodoro-profile-save" class="field-row" style="margin-top:16px"><label class="field">Guardar configuración como perfil<input class="input" type="text" name="profileName" maxlength="60" required placeholder="Ej. Repaso breve"></label><button class="button secondary" type="submit">Guardar perfil</button>${state.pomodoro.config.profileId !== "classic" && state.pomodoro.config.profileId !== "extended" && state.pomodoro.config.profileId !== "custom" ? `<button class="button danger" type="button" data-delete-pomodoro-profile="${escapeHTML(state.pomodoro.config.profileId)}">Eliminar perfil actual</button>` : ""}</form>
+      </div>
       <div class="settings-section"><h2>Lectura</h2><p>Ajustá el tamaño tipográfico de los apuntes.</p><label class="field">Tamaño de letra<select class="select" id="font-scale"><option value="90" ${state.fontScale === 90 ? "selected" : ""}>Pequeño</option><option value="100" ${state.fontScale === 100 ? "selected" : ""}>Normal</option><option value="110" ${state.fontScale === 110 ? "selected" : ""}>Grande</option><option value="120" ${state.fontScale === 120 ? "selected" : ""}>Muy grande</option></select></label></div>
       <div class="settings-section"><h2>Música de estudio</h2><p>Pegá una URL de playlist, álbum, canción, artista o episodio de Spotify (también funciona la URI <code>spotify:album:…</code>). Se usa el reproductor oficial; no se solicitan credenciales ni se retransmite audio. El navegador no lo inicia solo: pulsá ▶ dentro del reproductor.</p>
         <form id="spotify-form" class="field-row"><label class="field" style="flex:1;min-width:min(100%,300px)">URL de Spotify<input class="input" type="url" name="spotify" placeholder="https://open.spotify.com/album/…" value="${escapeHTML(state.playlistUrl)}"></label><button class="button" type="submit">Guardar enlace</button>${state.playlistUrl ? '<button class="button secondary" type="button" data-clear-music>Quitar</button>' : ""}</form><div id="spotify-error" class="article-note" hidden style="margin-top:12px"></div><p class="muted" style="margin:12px 0 0;font-size:11px">El reproductor aparece abajo a la derecha y sigue sonando mientras navegás. Si no se inicia solo, pulsá ▶ dentro del recuadro: los navegadores bloquean el autoplay.</p>
@@ -752,35 +836,110 @@ function playNotification() {
 }
 
 function timerTick() {
-  const snapshot = timer.snapshot();
-  if (snapshot.status === "running" && snapshot.remainingMs <= 0) {
-    const before = snapshot.phase;
-    const completed = timer.complete(Date.now());
-    state.pomodoro.completedSessions = completed.sessions;
-    if (before === "focus") {
-      state.pomodoro.focusedMinutes = (Number.isInteger(state.pomodoro.focusedMinutes) ? state.pomodoro.focusedMinutes : 0)
-        + state.pomodoro.focusMinutes;
-    }
-    persist();
-    playNotification();
-    toast(before === "focus" ? "Terminó la concentración. Es hora de descansar." : "Terminó el descanso. A concentrarse.");
+  const result = pomodoro.tick();
+  if (result.events.length) {
+    handlePomodoroEvents(result.events);
     if (activeView === "pomodoro") renderPage();
+  } else if (result.snapshot.status === STATUS.RUNNING && Date.now() - lastPomodoroPersistAt >= 5_000) {
+    persistPomodoro();
   }
   updateTimerDisplay();
+}
+
+function notifyPomodoro(message) {
+  if (state.pomodoro.soundEnabled) playNotification();
+  if (state.pomodoro.notificationsEnabled && "Notification" in window && Notification.permission === "granted") {
+    new Notification("Pomodoro · Administración", { body: message });
+  }
+  toast(message);
+}
+
+function handlePomodoroEvents(events) {
+  let shouldNotify = false;
+  for (const event of events) {
+    if (event.type === "focusEnd") {
+      const context = state.pomodoro.activeContext || state.pomodoro.context;
+      state.pomodoro.history = recordPomodoroSession(state.pomodoro.history, event, {
+        ...context,
+        profileName: event.config?.profileName || state.pomodoro.config.profileName,
+      });
+      if (event.completed) {
+        state.pomodoro.completedSessions += 1;
+        state.pomodoro.focusedMinutes += Math.floor(event.focusMs / 60_000);
+      }
+      state.pomodoro.activeContext = null;
+      shouldNotify = true;
+    } else if (event.type === "breakEnd" || event.type === "breakSkipped") {
+      shouldNotify = true;
+    }
+  }
+  persistPomodoro();
+  if (shouldNotify) {
+    const lastEvent = events.at(-1);
+    notifyPomodoro(lastEvent?.type === "focusEnd"
+      ? lastEvent.completed ? "Terminó la concentración. Es hora de descansar." : "La sesión de concentración quedó guardada."
+      : "Terminó el descanso. A concentrarse.");
+  }
+}
+
+function persistPomodoro() {
+  state.pomodoro.activeSnapshot = pomodoro.serialize();
+  state.pomodoro.focusMinutes = state.pomodoro.config.focusMinutes;
+  state.pomodoro.breakMinutes = state.pomodoro.config.shortBreakMinutes;
+  lastPomodoroPersistAt = Date.now();
+  persist();
+}
+
+function startPomodoro() {
+  const before = pomodoro.snapshot();
+  if (before.runComplete) pomodoro.resetRun();
+  if (before.phase === PHASE.FOCUS && !before.sessionId) {
+    const unit = units.find((item) => item.id === state.pomodoro.context.unitId) || units[0];
+    state.pomodoro.activeContext = {
+      ...state.pomodoro.context,
+      unitId: unit.id,
+      sectionId: unit.sections.some((section) => section.id === state.pomodoro.context.sectionId)
+        ? state.pomodoro.context.sectionId
+        : unit.sections[0].id,
+    };
+  }
+  pomodoro.start();
+  persistPomodoro();
+  updateTimerDisplay();
+}
+
+function resetPomodoroRun() {
+  const snapshot = pomodoro.snapshot();
+  if (snapshot.phase === PHASE.FOCUS && snapshot.sessionId && snapshot.sessionFocusMs > 0) {
+    const result = pomodoro.finishFocusEarly(Date.now(), "reset");
+    if (result.event) handlePomodoroEvents([result.event]);
+  }
+  pomodoro.resetRun();
+  state.pomodoro.activeContext = null;
+  persistPomodoro();
+  if (activeView === "pomodoro") renderPage();
+  else updateTimerDisplay();
 }
 
 function updateTimerDisplay() {
   const display = document.querySelector("#timer-display");
   if (!display) return;
-  const snapshot = timer.snapshot();
+  const snapshot = pomodoro.snapshot();
   display.textContent = formatTime(snapshot.remainingMs);
-  const phase = document.querySelector("#timer-phase");
-  if (phase) phase.textContent = snapshot.phase === "focus" ? "Concentración" : "Descanso";
+  const phase = document.querySelector(".timer-phase");
+  if (phase) phase.textContent = `${phaseLabel(snapshot.phase)} · ciclo ${snapshot.cycleFocusCompleted + (snapshot.phase === PHASE.FOCUS ? 1 : 0)} de ${snapshot.sessionsBeforeLongBreak}`;
+  const ring = document.querySelector(".timer-ring");
+  if (ring) {
+    ring.style.setProperty("--timer-progress", `${Math.round(snapshot.progress * 100)}%`);
+    ring.setAttribute("aria-label", `${phaseLabel(snapshot.phase)}: ${formatTime(snapshot.remainingMs)}`);
+  }
   const status = document.querySelector("#timer-status");
-  if (status) status.textContent = `${snapshot.sessions} sesiones completadas`;
+  if (status) status.textContent = snapshot.status === STATUS.RUNNING
+    ? "Sesión en curso"
+    : snapshot.runComplete ? "Bloque completado · iniciá un nuevo bloque" : `${snapshot.runFocusCount} sesiones de enfoque completadas en este bloque`;
   const toggle = document.querySelector("#timer-toggle");
-  if (toggle) toggle.textContent = snapshot.status === "running" ? "Pausar" : snapshot.status === "paused" ? "Reanudar" : "Iniciar";
-  document.title = snapshot.status === "running" ? `${formatTime(snapshot.remainingMs)} · Administración` : "Administración — Estudio personal";
+  if (toggle) toggle.textContent = snapshot.status === STATUS.RUNNING ? "Pausar" : snapshot.status === STATUS.PAUSED ? "Reanudar" : "Iniciar";
+  document.title = snapshot.status === STATUS.RUNNING ? `${formatTime(snapshot.remainingMs)} · Administración` : "Administración — Estudio personal";
 }
 
 document.addEventListener("click", (event) => {
@@ -892,8 +1051,8 @@ document.addEventListener("click", (event) => {
   } else if (target.hasAttribute("data-reset-progress")) {
     if (window.confirm("¿Restablecer el progreso, las tarjetas calificadas, las preferencias y el enlace musical? Esta acción no se puede deshacer.")) {
       state = resetState();
-      timer.setDurations(state.pomodoro.focusMinutes, state.pomodoro.breakMinutes);
-      timer.resetProgress();
+      pomodoro.setConfig(state.pomodoro.config);
+      state.pomodoro.activeSnapshot = pomodoro.serialize();
       selectedSection = allSections[0].section.id;
       currentCardId = null;
       flashSession = null;
@@ -915,14 +1074,43 @@ document.addEventListener("click", (event) => {
     musicMinimized = true;
     persist();
     renderPage();
+  } else if (target.id === "focus-mode-toggle") {
+    state.pomodoro.focusMode = !state.pomodoro.focusMode;
+    persist();
+    renderPage();
+  } else if (target.hasAttribute("data-delete-pomodoro-profile")) {
+    const profileId = target.dataset.deletePomodoroProfile;
+    state.pomodoro.savedProfiles = removeSavedProfile(state.pomodoro.savedProfiles, profileId);
+    state.pomodoro.config = {
+      ...state.pomodoro.config,
+      profileId: "custom",
+      profileName: "Personalizado",
+    };
+    pomodoro.setConfig(state.pomodoro.config);
+    persistPomodoro();
+    renderPage();
   } else if (target.id === "timer-toggle") {
-    const snapshot = timer.snapshot();
-    if (snapshot.status === "running") timer.pause();
-    else timer.start();
-    updateTimerDisplay();
+    if (pomodoro.status === STATUS.RUNNING) {
+      pomodoro.pause();
+      persistPomodoro();
+      updateTimerDisplay();
+    } else {
+      startPomodoro();
+    }
+  } else if (target.id === "timer-finish") {
+    const result = pomodoro.finishFocusEarly(Date.now(), "finished-early");
+    if (result.event) handlePomodoroEvents([result.event]);
+    if (activeView === "pomodoro") renderPage();
+  } else if (target.id === "timer-skip") {
+    const result = pomodoro.skip();
+    if (result.event?.type === "focusEnd") handlePomodoroEvents([result.event]);
+    else {
+      if (result.event) notifyPomodoro("Descanso omitido. Podés volver a concentrarte.");
+      persistPomodoro();
+    }
+    if (activeView === "pomodoro") renderPage();
   } else if (target.id === "timer-reset") {
-    timer.reset();
-    updateTimerDisplay();
+    resetPomodoroRun();
   }
 });
 
@@ -952,6 +1140,36 @@ app.addEventListener("change", (event) => {
     state.fontScale = Number(event.target.value);
     persist();
     document.documentElement.style.setProperty("--scale", `${state.fontScale}%`);
+  } else if (event.target.id === "pomodoro-unit") {
+    const unit = units.find((item) => item.id === event.target.value);
+    if (unit) {
+      state.pomodoro.context.unitId = unit.id;
+      state.pomodoro.context.sectionId = unit.sections[0].id;
+      persist();
+      renderPage();
+    }
+  } else if (event.target.id === "pomodoro-section") {
+    state.pomodoro.context.sectionId = event.target.value;
+    persist();
+  } else if (event.target.id === "pomodoro-activity") {
+    state.pomodoro.context.activity = event.target.value;
+    persist();
+  } else if (event.target.id === "pomodoro-task") {
+    state.pomodoro.context.task = event.target.value.slice(0, 120);
+    persist();
+  } else if (event.target.id === "pomodoro-profile-select") {
+    const profile = resolveProfile(event.target.value, state.pomodoro.savedProfiles, state.pomodoro.config);
+    const form = event.target.closest("form");
+    for (const [name, value] of Object.entries({
+      focusMinutes: profile.focusMinutes,
+      shortBreakMinutes: profile.shortBreakMinutes,
+      longBreakMinutes: profile.longBreakMinutes,
+      sessionsBeforeLongBreak: profile.sessionsBeforeLongBreak,
+      maxCycles: profile.maxCycles || "",
+    })) {
+      const input = form.elements.namedItem(name);
+      if (input) input.value = value;
+    }
   }
 });
 
@@ -997,20 +1215,85 @@ app.addEventListener("submit", (event) => {
     persist();
     renderPage();
   }
-  if (event.target.id === "timer-settings") {
+  if (event.target.id === "pomodoro-config") {
     event.preventDefault();
     const formData = new FormData(event.target);
-    const focusMinutes = Number(formData.get("focus"));
-    const breakMinutes = Number(formData.get("break"));
-    if (!Number.isInteger(focusMinutes) || focusMinutes < 1 || focusMinutes > 180 || !Number.isInteger(breakMinutes) || breakMinutes < 1 || breakMinutes > 60) {
+    const configInput = {
+      focusMinutes: Number(formData.get("focusMinutes")),
+      shortBreakMinutes: Number(formData.get("shortBreakMinutes")),
+      longBreakMinutes: Number(formData.get("longBreakMinutes")),
+      sessionsBeforeLongBreak: Number(formData.get("sessionsBeforeLongBreak")),
+      maxCycles: formData.get("maxCycles") || null,
+    };
+    const valid = Number.isInteger(configInput.focusMinutes) && configInput.focusMinutes >= 1 && configInput.focusMinutes <= 180
+      && Number.isInteger(configInput.shortBreakMinutes) && configInput.shortBreakMinutes >= 1 && configInput.shortBreakMinutes <= 60
+      && Number.isInteger(configInput.longBreakMinutes) && configInput.longBreakMinutes >= 1 && configInput.longBreakMinutes <= 180
+      && Number.isInteger(configInput.sessionsBeforeLongBreak) && configInput.sessionsBeforeLongBreak >= 1 && configInput.sessionsBeforeLongBreak <= 12
+      && (configInput.maxCycles === null || (Number.isInteger(Number(configInput.maxCycles)) && Number(configInput.maxCycles) >= 1 && Number(configInput.maxCycles) <= 100));
+    const dailyGoalMinutes = Number(formData.get("dailyGoalMinutes"));
+    if (!valid || !Number.isInteger(dailyGoalMinutes) || dailyGoalMinutes < 0 || dailyGoalMinutes > 1440) {
       toast("Ingresá una duración válida dentro de los límites indicados.");
       return;
     }
-    state.pomodoro = { ...state.pomodoro, focusMinutes, breakMinutes };
-    timer.setDurations(focusMinutes, breakMinutes);
-    persist();
+    const requestedProfileId = String(formData.get("profileId"));
+    const selectedProfile = resolveProfile(requestedProfileId, state.pomodoro.savedProfiles, configInput);
+    const profileMatchesDurations = selectedProfile.focusMinutes === configInput.focusMinutes
+      && selectedProfile.shortBreakMinutes === configInput.shortBreakMinutes
+      && selectedProfile.longBreakMinutes === configInput.longBreakMinutes
+      && selectedProfile.sessionsBeforeLongBreak === configInput.sessionsBeforeLongBreak
+      && (selectedProfile.maxCycles ?? null) === (configInput.maxCycles === null ? null : Number(configInput.maxCycles));
+    const profileId = profileMatchesDurations ? requestedProfileId : "custom";
+    const config = {
+      ...configInput,
+      profileId,
+      profileName: profileId === "custom" ? "Personalizado" : selectedProfile.name,
+      autoStartBreak: formData.has("autoStartBreak"),
+      autoStartFocus: formData.has("autoStartFocus"),
+    };
+    const currentSnapshot = pomodoro.snapshot();
+    if (currentSnapshot.phase === PHASE.FOCUS && currentSnapshot.sessionId && currentSnapshot.sessionFocusMs > 0) {
+      const ended = pomodoro.finishFocusEarly(Date.now(), "configuration-changed");
+      if (ended.event) {
+        state.pomodoro.history = recordPomodoroSession(state.pomodoro.history, ended.event, {
+          ...(state.pomodoro.activeContext || state.pomodoro.context),
+          profileName: currentSnapshot.config.profileName,
+        });
+      }
+    }
+    state.pomodoro.config = config;
+    state.pomodoro.focusMinutes = config.focusMinutes;
+    state.pomodoro.breakMinutes = config.shortBreakMinutes;
+    state.pomodoro.dailyGoalMinutes = dailyGoalMinutes;
+    state.pomodoro.soundEnabled = formData.has("soundEnabled");
+    state.pomodoro.notificationsEnabled = formData.has("notificationsEnabled");
+    state.pomodoro.activeContext = null;
+    pomodoro.setConfig(config);
+    if (state.pomodoro.notificationsEnabled && "Notification" in window && Notification.permission === "default") {
+      Notification.requestPermission().then((permission) => {
+        if (permission !== "granted") toast("El navegador no habilitó las notificaciones.");
+      }).catch((error) => console.warn("No se pudo solicitar permiso de notificaciones.", error));
+    }
+    persistPomodoro();
     renderPage();
-    toast("Duración del Pomodoro actualizada.");
+    toast("Configuración del Pomodoro actualizada.");
+  }
+  if (event.target.id === "pomodoro-profile-save") {
+    event.preventDefault();
+    const profileName = new FormData(event.target).get("profileName").trim();
+    const result = createSavedProfile({
+      name: profileName,
+      ...state.pomodoro.config,
+    }, state.pomodoro.savedProfiles);
+    if (!result.profile) {
+      toast(result.error);
+      return;
+    }
+    state.pomodoro.savedProfiles = result.profiles;
+    state.pomodoro.config = configFromProfile(result.profile);
+    pomodoro.setConfig(state.pomodoro.config);
+    persistPomodoro();
+    renderPage();
+    toast("Perfil Pomodoro guardado.");
   }
   if (event.target.id === "spotify-form") {
     event.preventDefault();
@@ -1033,9 +1316,37 @@ app.addEventListener("submit", (event) => {
 });
 
 app.addEventListener("keydown", (event) => {
-  if (activeView !== "flashcards" || !document.querySelector("#flashcard")) return;
-  const typing = ["INPUT", "TEXTAREA", "SELECT"].includes(event.target.tagName);
+  const typing = ["INPUT", "TEXTAREA", "SELECT"].includes(event.target.tagName) || event.target.isContentEditable;
   if (typing) return;
+  if (activeView === "pomodoro" && !event.altKey && !event.ctrlKey && !event.metaKey
+    && !["BUTTON", "A"].includes(event.target.tagName)) {
+    if (event.code === "Space") {
+      event.preventDefault();
+      if (pomodoro.status === STATUS.RUNNING) {
+        pomodoro.pause();
+        persistPomodoro();
+        updateTimerDisplay();
+      } else {
+        startPomodoro();
+      }
+    } else if (event.key.toLowerCase() === "r") {
+      resetPomodoroRun();
+    } else if (event.key.toLowerCase() === "s") {
+      const snapshot = pomodoro.snapshot();
+      if (snapshot.phase === PHASE.FOCUS && snapshot.sessionId) {
+        const result = pomodoro.finishFocusEarly(Date.now(), "skipped");
+        if (result.event) handlePomodoroEvents([result.event]);
+        renderPage();
+      } else if (snapshot.phase !== PHASE.FOCUS) {
+        const result = pomodoro.skip();
+        if (result.event) notifyPomodoro("Descanso omitido. Podés volver a concentrarte.");
+        persistPomodoro();
+        renderPage();
+      }
+    }
+    return;
+  }
+  if (activeView !== "flashcards" || !document.querySelector("#flashcard")) return;
   if (event.key === " " && (event.target.id === "flashcard" || event.target === document.body)) {
     event.preventDefault();
     flashFlipped = !flashFlipped;
@@ -1049,6 +1360,8 @@ app.addEventListener("keydown", (event) => {
 });
 
 document.addEventListener("visibilitychange", timerTick);
+const recoveredPomodoro = pomodoro.catchUp(Date.now());
+if (recoveredPomodoro.events.length) handlePomodoroEvents(recoveredPomodoro.events);
 applyTheme();
 renderPage();
 setInterval(timerTick, 250);

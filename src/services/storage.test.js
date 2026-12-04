@@ -32,7 +32,14 @@ test("migra el progreso anterior sin perder datos y agrega la práctica vacía",
   const state = loadState();
   assert.deepEqual(state.completedSections, previous.completedSections);
   assert.deepEqual(state.cardHistory, previous.cardHistory);
-  assert.deepEqual(state.pomodoro, { ...previous.pomodoro, focusedMinutes: 0 });
+  assert.equal(state.pomodoro.focusMinutes, 30);
+  assert.equal(state.pomodoro.breakMinutes, 10);
+  assert.equal(state.pomodoro.completedSessions, 2);
+  assert.equal(state.pomodoro.focusedMinutes, 0);
+  assert.equal(state.pomodoro.config.focusMinutes, 30);
+  assert.equal(state.pomodoro.config.shortBreakMinutes, 10);
+  assert.equal(state.pomodoro.config.profileId, "custom");
+  assert.deepEqual(state.pomodoro.history, []);
   assert.equal(state.playlistUrl, previous.playlistUrl);
   assert.equal(state.fontScale, 110);
   assert.equal(state.theme, "dark");
@@ -113,6 +120,21 @@ test("conserva simulacros y métricas Pomodoro válidos y descarta registros da�
   assert.deepEqual(state.examHistory, [completedExam]);
   assert.equal(state.pomodoro.completedSessions, 4);
   assert.equal(state.pomodoro.focusedMinutes, 100);
+});
+
+test("migra configuraciones Pomodoro antiguas y conserva también las métricas históricas", () => {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify({
+    completedSections: ["u1-1-1"],
+    pomodoro: { focusMinutes: 32, breakMinutes: 7, completedSessions: 9, focusedMinutes: 225 },
+  }));
+  const state = loadState();
+  assert.deepEqual(state.completedSections, ["u1-1-1"]);
+  assert.equal(state.pomodoro.completedSessions, 9);
+  assert.equal(state.pomodoro.focusedMinutes, 225);
+  assert.equal(state.pomodoro.config.focusMinutes, 32);
+  assert.equal(state.pomodoro.config.shortBreakMinutes, 7);
+  assert.equal(state.pomodoro.config.longBreakMinutes, 15);
+  assert.equal(state.pomodoro.config.profileId, "custom");
 });
 
 test("guarda, recupera y restablece el estado", () => {
