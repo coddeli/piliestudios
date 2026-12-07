@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-5",
+  "sections": [
+    {
+      "id": "lt-5-1",
+      "number": "5.1",
+      "title": "Transporte marítimo y comparación con fluvial",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Transporte marítimo:",
+          "text": "traslado de mercancías o personas mediante buques por mares y océanos. El buque no es una entidad aislada sino un eslabón de una cadena logística integrada: proveedor, transporte terrestre, terminal portuaria, buque, puerto de destino y cliente."
+        },
+        {
+          "type": "table",
+          "columns": ["", "Marítimo", "Fluvial"],
+          "rows": [
+            [
+              { "header": true, "text": "Dónde" },
+              { "text": "Mares y océanos." },
+              { "text": "Ríos y vías navegables." }
+            ],
+            [
+              { "header": true, "text": "Alcance" },
+              { "text": "Internacional; buques de gran tamaño." },
+              { "text": "Regional; buques o barcazas menores." }
+            ],
+            [
+              { "header": true, "text": "Restricciones" },
+              { "text": "Calado y canales de acceso portuarios." },
+              { "text": "Calado, profundidad y puentes." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-5-2",
+      "number": "5.2",
+      "title": "Negocio naviero y clasificación de buques",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Negocio naviero (shipping): mercado de fletamento, compraventa y construcción de buques, desguace, seguros, clasificación, agencias marítimas, bunkering (combustible) y operación de terminales."
+        },
+        {
+          "type": "table",
+          "columns": ["Buque", "Carga", "Medida"],
+          "rows": [
+            [
+              { "header": true, "text": "Portacontenedores" },
+              { "text": "Contenedores normalizados." },
+              { "text": "TEU (Twenty-foot Equivalent Units)." }
+            ],
+            [
+              { "header": true, "text": "Graneleros (bulk carriers)" },
+              { "text": "Sólidos a granel sin empaque (minerales, carbón, granos)." },
+              { "text": "DWT (deadweight tonnage / peso muerto)." }
+            ],
+            [
+              { "header": true, "text": "Tanques (tankers)" },
+              { "text": "Líquidos a granel (petróleo crudo, derivados, químicos). Categorías Aframax y Suezmax." },
+              { "text": "" }
+            ],
+            [
+              { "header": true, "text": "Gaseros (LNG / LPG)" },
+              { "text": "Gases licuados en condiciones especiales de presión y temperatura." },
+              { "text": "" }
+            ],
+            [
+              { "header": true, "text": "Ro-Ro y car carrier" },
+              { "text": "Cargas rodantes mediante rampas (vehículos, camiones, maquinaria)." },
+              { "text": "" }
+            ],
+            [
+              { "header": true, "text": "Reefer (frigoríficos)" },
+              { "text": "Perecederos (frutas, carnes) que exigen cadena de frío." },
+              { "text": "" }
+            ],
+            [
+              { "header": true, "text": "Carga general" },
+              { "text": "Mercancías diversas no contenedorizadas (box shape)." },
+              { "text": "" }
+            ],
+            [
+              { "header": true, "text": "Heavy lift" },
+              { "text": "Cargas pesadas y sobredimensionadas para proyectos industriales o mineros." },
+              { "text": "" }
+            ],
+            [
+              { "header": true, "text": "Tramp" },
+              { "text": "Navegación libre: sin itinerarios, rutas ni puertos fijos; busca cargas a demanda, alquilando el buque completo (frecuentemente graneles). \"Funciona como un taxi marítimo\"." },
+              { "text": "" }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: la columna \"Medida\" está vacía para tanques, gaseros, Ro-Ro, reefer, carga general, heavy lift y tramp. No se completó con información externa."
+        }
+      ]
+    },
+    {
+      "id": "lt-5-3",
+      "number": "5.3",
+      "title": "Conceptos clave",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Eslora", "text": "longitud total del buque." },
+            { "term": "Calado", "text": "profundidad que alcanza la parte sumergida bajo la línea de flotación." },
+            { "term": "Manga", "text": "ancho máximo del buque." },
+            { "term": "DWT", "text": "capacidad de peso total que el buque puede transportar de manera segura." },
+            { "term": "Hinterland", "text": "área terrestre vinculada económica y logísticamente con un puerto." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-5-4",
+      "number": "5.4",
+      "title": "Concepto de puerto",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Puerto:",
+          "text": "recinto marítimo, fluvial o lacustre, natural o creado, cuyas instalaciones permiten operaciones de carga y descarga y servicios al transporte, actuando además como nodo de control aduanero y fiscal."
+        }
+      ]
+    },
+    {
+      "id": "lt-5-5",
+      "number": "5.5",
+      "title": "Infraestructura, superestructura y equipos",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Infraestructura", "text": "obras físicas fijas (muelles, canales de acceso, diques)." },
+            { "term": "Superestructura", "text": "equipamiento sobre la infraestructura (grúas pórtico, depósitos, terminales)." },
+            { "term": "Grúa pórtico", "text": "estructura metálica en forma de puente o pórtico, parte de la superestructura; manipula y transfiere cargas pesadas entre el buque y el transporte terrestre." },
+            { "term": "STS (Ship to Shore)", "text": "grúa muelle: tipo de pórtico gigante ubicado al borde del muelle." },
+            { "term": "RTG (Rubber Tyred Gantry)", "text": "pórtico sobre neumáticos: grúa móvil que se desplaza sobre ruedas de goma dentro del patio de contenedores." },
+            { "term": "RMG / RMI (Rail Mounted Gantry)", "text": "pórtico sobre rieles de acero fijos, a lo largo del patio o en la zona de transferencia ferroviaria." },
+            { "term": "Focal Point", "text": "entidad, centro de control o sistema de información centralizado que coordina y comunica a todos los actores del nodo portuario y de la cadena." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-5-6",
+      "number": "5.6",
+      "title": "Terminales especializadas y términos operativos",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "De pasajeros", "text": "atraque seguro de cruceros y ferris; embarque y desembarque y control de migraciones." },
+            { "term": "Car carrier (Ro-Ro)", "text": "buques de carga rodante y transporte de vehículos." }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Términos operativos"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "POL / POD", "text": "Port of Loading / Port of Discharge." },
+            { "term": "ETD / ETA", "text": "Estimated Time of Departure / of Arrival." },
+            { "term": "Cut-off", "text": "fecha y hora límite para entregar la carga o la documentación en la terminal." },
+            { "term": "Transshipment", "text": "trasbordo de carga de un buque a otro en un puerto intermedio." },
+            { "term": "THC", "text": "Terminal Handling Charge: costo logístico, recargo predecible pero muy variable según la geografía, que cobra la naviera por la manipulación física y los movimientos del contenedor dentro del puerto." }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-11",
+  "sections": [
+    {
+      "id": "fm-11-1",
+      "number": "C.1",
+      "title": "Conceptos que se confunden",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tabla transversal del resumen para distinguir pares de conceptos que suelen confundirse en el estudio y en los finales."
+        },
+        {
+          "type": "table",
+          "columns": ["Par", "Diferencia"],
+          "rows": [
+            [{ "header": true, "text": "Necesidad / deseo / demanda" }, { "text": "Carencia / forma de satisfacerla / deseo con poder de compra." }],
+            [{ "header": true, "text": "Estratégico / táctico" }, { "text": "Qué (segmentación, diferenciación y posicionamiento) / cómo (4P)." }],
+            [{ "header": true, "text": "Segmentar / diferenciar / posicionar" }, { "text": "Dividir / distinguir la oferta / lugar en la mente." }],
+            [{ "header": true, "text": "Micro / macro" }, { "text": "Cercano / general." }],
+            [{ "header": true, "text": "Primaria / derivada" }, { "text": "Consumo final / producción." }],
+            [{ "header": true, "text": "Complementarios / sustitutos" }, { "text": "Elasticidad cruzada negativa / positiva." }],
+            [{ "header": true, "text": "Consumidor / cliente" }, { "text": "Usa / compra." }],
+            [{ "header": true, "text": "Primarios / secundarios" }, { "text": "Para esta investigación / ya existentes." }],
+            [{ "header": true, "text": "Identidad / imagen" }, { "text": "Lo que quiere ser / cómo la ven." }],
+            [{ "header": true, "text": "Amplitud / longitud / profundidad" }, { "text": "Líneas / artículos totales / variantes." }],
+            [{ "header": true, "text": "Relleno / estiramiento" }, { "text": "Dentro / en los extremos." }],
+            [{ "header": true, "text": "Difusión / adopción" }, { "text": "Mercado (comunicación) / decisión individual." }],
+            [{ "header": true, "text": "Publicidad / propaganda / RRPP" }, { "text": "Pagada y controlada / controla el medio / confianza e imagen." }],
+            [{ "header": true, "text": "Integración vertical / horizontal" }, { "text": "Distinto nivel, no competidoras / mismo nivel, competidoras." }],
+            [{ "header": true, "text": "Canal directo / corto / largo" }, { "text": "Sin intermediarios / uno / fabricante-mayorista-minorista-consumidor." }],
+            [{ "header": true, "text": "Push / pull" }, { "text": "Hacia el canal / atrae al consumidor." }],
+            [{ "header": true, "text": "Inseparabilidad / caducidad / heterogeneidad" }, { "text": "Simultaneidad / no almacenar / calidad variable." }],
+            [{ "header": true, "text": "Procesos / personas / evidencia" }, { "text": "Cómo / quién / señales tangibles." }],
+            [{ "header": true, "text": "Marketing social / con causa" }, { "text": "Ideas y conductas / empresa que apoya para vender." }]
+          ]
+        }
+      ]
+    }
+  ]
+}

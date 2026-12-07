@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-10",
+  "cards": [
+    {
+      "id": "fm-10-1-01",
+      "sectionId": "fm-10-1",
+      "question": "¿Qué son los servicios según el apunte?",
+      "answer": "Son actividades intangibles y perecederas, fruto de esfuerzos humanos o mecánicos, generalmente con participación del cliente; no se poseen físicamente, no se transportan ni se almacenan, y se venden o se rentan."
+    },
+    {
+      "id": "fm-10-1-02",
+      "sectionId": "fm-10-1",
+      "question": "¿Cómo evolucionó el marketing mix de los servicios desde las 4P?",
+      "answer": "De las 4P, con foco en los bienes, se agregaron los participantes (luego personas), las pruebas físicas y los procesos."
+    },
+    {
+      "id": "fm-10-2-01",
+      "sectionId": "fm-10-2",
+      "question": "¿Qué significan la intangibilidad y la inseparabilidad de los servicios?",
+      "answer": "La intangibilidad implica que el servicio no se percibe antes de comprar. La inseparabilidad implica que producción y consumo son simultáneos y están ligados al prestador."
+    },
+    {
+      "id": "fm-10-2-02",
+      "sectionId": "fm-10-2",
+      "question": "¿Qué significan la heterogeneidad y el carácter perecedero de los servicios?",
+      "answer": "La heterogeneidad o variabilidad implica que el servicio cambia según quién, cuándo y dónde se presta. El carácter perecedero o caducidad implica que no se almacena ni se inventaría."
+    },
+    {
+      "id": "fm-10-3-01",
+      "sectionId": "fm-10-3",
+      "question": "¿Cómo se clasifican los servicios según el grado de mecanización, la participación y el prestador?",
+      "answer": "Según mecanización: mecanizado (cajero), parcial (taxi) y de conocimiento humano (abogado). Según participación: tarea instrumental, participación del cliente o mixto. Según prestador: público o privado."
+    },
+    {
+      "id": "fm-10-3-02",
+      "sectionId": "fm-10-3",
+      "question": "¿Qué tipos de servicios existen según la labor?",
+      "answer": "Básicos, transporte, financieros, reparación, asesoría, coaching/outsourcing, militares, asistencia, turismo y estética."
+    },
+    {
+      "id": "fm-10-4-01",
+      "sectionId": "fm-10-4",
+      "question": "¿Cuáles son las 7P de los servicios y cómo se forman?",
+      "answer": "Son las 4P (Producto, Precio, Plaza y Promoción) más Personas, Procesos y Evidencia física."
+    },
+    {
+      "id": "fm-10-4-02",
+      "sectionId": "fm-10-4",
+      "question": "¿Qué comprende cada una de las 7P en servicios?",
+      "answer": "Producto: actividades, especificaciones, control, tecnología, usos y valor. Precio: valor por unidad de servicio. Plaza: medio de interacción y entrega, físico o digital. Promoción: publicidad, ofertas y pruebas. Personas: empleados y su desempeño, con capacitación y motivación. Procesos: elementos y rutinas que afectan cómo se maneja el servicio, con flujos eficientes. Evidencia física: indicadores tangibles como local, uniformes, envase y recibo."
+    }
+  ]
+}

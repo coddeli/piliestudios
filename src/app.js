@@ -188,6 +188,8 @@ function resetSubjectUiState() {
   practiceCardId = null;
   practiceCardFlipped = false;
   practiceRoundComplete = false;
+  flashUnit = "all";
+  flashFilter = "all";
   revealedOpen.clear();
   choiceRetrying.clear();
   contentSearch = "";
@@ -201,6 +203,7 @@ function installLoadedContent(loaded) {
   allSections = loaded.sections;
   subject = loaded.subject;
   currentSubjectId = loaded.subject.id;
+  document.title = `${subject.title} — Estudio personal`;
   rootState.activeSubjectId = currentSubjectId;
   const currentProgress = subjectState();
   examBank = buildExamBank(practiceBySection, units);
@@ -262,7 +265,7 @@ async function changeSubject(subjectId) {
 }
 
 function currentSubjectTitle() {
-  return subject?.title || "Administración";
+  return subject?.title || "Materia activa";
 }
 
 function findSection(id) {
@@ -379,6 +382,7 @@ function renderPage() {
     searchSections,
     selectedExamResultId,
     selectedSection,
+    subject,
     subjectState,
     units,
     allProfiles,

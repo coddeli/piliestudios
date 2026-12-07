@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-2",
+  "sections": {
+    "lt-2-1": {
+      "open": [
+        {
+          "id": "lt-p-2-1-o1",
+          "question": "Una empresa llena sus contenedores por prueba y error, con embalajes de tamaños muy distintos, y no conoce las medidas internas del equipo. Explique qué consecuencias tiene y qué objetivos debería perseguir un cubicaje correcto.",
+          "reference": "El llenado empírico, los embalajes inadecuados o de tamaño variable y el desconocimiento de las medidas del contenedor son causas típicas de un mal cubicaje. Un cubicaje correcto debe minimizar los costos operativos, maximizar el uso de la capacidad y reducir los tiempos de entrega, beneficiando al transportista, al exportador y al importador."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-2-1-m1",
+          "question": "¿Cuál de las siguientes es una causa típica de un mal cubicaje?",
+          "options": [
+            "Desconocer las medidas internas del contenedor.",
+            "Usar un software que simula la carga en 3D.",
+            "Repartir el peso en todo el piso.",
+            "Medir el volumen de la carga en metros cúbicos."
+          ],
+          "correctIndex": 0,
+          "explanation": "El desconocimiento de las medidas del contenedor, junto con embalajes inadecuados y el llenado empírico sin software, son causas de mal cubicaje. Las otras opciones son prácticas correctas."
+        }
+      ]
+    },
+    "lt-2-2": {
+      "open": [
+        {
+          "id": "lt-p-2-2-o1",
+          "question": "Explique la diferencia entre peso neto, peso bruto y volumen, y ordene los pasos de unitarización desde la caja hasta la decisión final.",
+          "reference": "El peso neto es la mercadería sin embalaje; el peso bruto es la mercadería con todos sus embalajes; el volumen es el espacio ocupado, en m³. La secuencia es: caja (embalaje terciario modular respecto al pallet), unidad de carga (cajas + pallet + film esquinero, movida con autoelevador), contenedor (equipo ISO que actúa como envase consolidado) y decisión (elegir el pallet y el contenedor óptimos para el pedido)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-2-2-m1",
+          "question": "¿Qué incluye el peso bruto de una carga?",
+          "options": [
+            "Solamente el pallet y el film.",
+            "La mercadería con todos sus embalajes.",
+            "Solamente la mercadería, sin embalaje.",
+            "El volumen ocupado por la carga."
+          ],
+          "correctIndex": 1,
+          "explanation": "El peso bruto incluye la mercadería con todos sus embalajes. El peso neto es la mercadería sin embalaje y el volumen es el espacio ocupado, en m³."
+        }
+      ]
+    },
+    "lt-2-3": {
+      "open": [
+        {
+          "id": "lt-p-2-3-o1",
+          "question": "Un contenedor se llena con cajas livianas y voluminosas. ¿Qué restricción del cubicaje se agota primero y qué regla general permite decidirlo?",
+          "reference": "Se agota primero el volumen: una carga liviana y voluminosa llena por volumen, mientras que una carga densa llena por peso. La regla es que manda la restricción que se agota primero, considerando las tres restricciones: volumen (medidas internas reales), peso (carga útil del contenedor y carga dinámica del pallet) y altura y apilamiento."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-2-3-m1",
+          "question": "¿Qué medidas del contenedor deben usarse para calcular el cubicaje?",
+          "options": [
+            "Solo la altura de la puerta.",
+            "Solo la superficie del piso del pallet.",
+            "Las medidas internas reales.",
+            "Las medidas externas nominales."
+          ],
+          "correctIndex": 2,
+          "explanation": "El volumen debe calcularse con las medidas internas reales del contenedor, nunca con las externas."
+        }
+      ]
+    },
+    "lt-2-4": {
+      "open": [
+        {
+          "id": "lt-p-2-4-o1",
+          "question": "Debe elegir entre pallet europeo y americano para un contenedor de 40'. Compare dimensiones, cantidad de pallets y superficie cubierta, y explique por qué “más pallets no siempre es más carga”.",
+          "reference": "El europeo mide 1200 × 800 mm (0,96 m²) y el americano 1200 × 1000 mm (1,20 m²). En un 40' entran 25 europeos teóricos y 24 en la práctica (24,0 m², 85%), frente a 22 americanos (26,4 m², 93%). Aunque entran más europeos, el americano cubre más superficie de piso; por eso hay que decidir según cuántas cajas entran por mosaico."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-2-4-m1",
+          "question": "¿Cuántos pallets europeos entran en la práctica en un contenedor de 40'?",
+          "options": [
+            "24.",
+            "25.",
+            "22.",
+            "11."
+          ],
+          "correctIndex": 0,
+          "explanation": "En un 40' entran 25 pallets europeos teóricos y 24 en la práctica. Los 22 corresponden al pallet americano y los 11 a un contenedor de 20'."
+        }
+      ]
+    },
+    "lt-2-5": {
+      "open": [
+        {
+          "id": "lt-p-2-5-o1",
+          "question": "Una empresa necesita pallets muy livianos para carga aérea y otra debe mover líquidos. ¿Qué pallet especial conviene en cada caso y qué aporta el software de optimización?",
+          "reference": "Para carga aérea conviene el pallet de cartón, con tara menor a 7 kg; para líquidos o cargas muy pesadas, el pallet metálico. El software (EasyCargo y Cube-IQ) simula la carga en 3D, optimiza el espacio y el peso por eje y reduce los tiempos de carga."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-2-5-m1",
+          "question": "¿Qué programas se mencionan para simular y optimizar la carga en 3D?",
+          "options": [
+            "EasyCargo y Cube-IQ.",
+            "TACT y AWB.",
+            "SIL y CRM.",
+            "BASC y CSC."
+          ],
+          "correctIndex": 0,
+          "explanation": "EasyCargo y Cube-IQ simulan la carga en 3D y optimizan espacio y peso por eje. TACT y AWB son documentos o tarifas aéreas; SIL es un sistema de información logístico; BASC y CSC se vinculan con seguridad y certificación de contenedores."
+        }
+      ]
+    }
+  }
+}

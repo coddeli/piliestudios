@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-6",
+  "cards": [
+    {
+      "id": "fm-6-1-01",
+      "sectionId": "fm-6-1",
+      "question": "¿Qué es un producto y qué dos enfoques admite su análisis?",
+      "answer": "Es todo bien, servicio o idea con valor que satisface una necesidad o deseo. Puede enfocarse en el producto (sus atributos) o en las necesidades (los problemas que resuelve)."
+    },
+    {
+      "id": "fm-6-1-02",
+      "sectionId": "fm-6-1",
+      "question": "¿Cuáles son los tres niveles del producto según Kotler?",
+      "answer": "Beneficio básico; producto tangible (calidad, marca, envase, estilo y diseño); y producto aumentado (posventa, garantía, instalación, entrega y financiación)."
+    },
+    {
+      "id": "fm-6-1-03",
+      "sectionId": "fm-6-1",
+      "question": "¿Cuáles son los cuatro niveles del producto según Levitt y qué ejemplo de hotel corresponde a cada uno?",
+      "answer": "Genérico: la cosa básica, la cama. Esperado: el mínimo que espera el cliente, la limpieza. Aumentado: lo que supera expectativas, la atención personalizada. Potencial: todo lo factible para atraer y retener, los servicios futuros."
+    },
+    {
+      "id": "fm-6-2-01",
+      "sectionId": "fm-6-2",
+      "question": "Distinga cartera, línea y las cuatro dimensiones de la mezcla de productos.",
+      "answer": "La cartera es el conjunto de productos y la línea son los productos homogéneos de una categoría. Amplitud: número de líneas. Longitud: total de artículos de la mezcla. Profundidad: variantes, modelos o tamaños de cada línea o producto. Consistencia: relación entre líneas."
+    },
+    {
+      "id": "fm-6-2-02",
+      "sectionId": "fm-6-2",
+      "question": "¿Qué son la extensión, el estiramiento, el relleno y la eliminación de una línea?",
+      "answer": "Extensión: nueva variedad en la misma categoría y marca, con menor costo de lanzamiento aunque puede no ampliar la demanda. Estiramiento: hacia los extremos, arriba, abajo o ambos. Relleno: incorporación de productos entre los extremos. Eliminación: abandono de un producto."
+    },
+    {
+      "id": "fm-6-3-01",
+      "sectionId": "fm-6-3",
+      "question": "¿Cómo se clasifican los productos según el comprador, la durabilidad y el esfuerzo de compra?",
+      "answer": "Según el comprador: de consumo (final) o industrial (organizaciones que compran para procesar, operar o revender). Según durabilidad: duraderos, no duraderos y servicios. Según esfuerzo de compra: conveniencia (frecuente, impulso o emergencia); compra esporádica (comparación); especialidad (único, prestigio y gran esfuerzo); preferencia (poco esfuerzo y alta preferencia de marca); y no buscados."
+    },
+    {
+      "id": "fm-6-4-01",
+      "sectionId": "fm-6-4",
+      "question": "¿Qué es la diferenciación, por qué vías se logra y qué pasa sin ella?",
+      "answer": "Es resaltar características sustanciales o accesorias para ser percibido como único, un “monopolio” en la mente. Se logra por marca, envase, publicidad, precio, distribución y servicios, y debe ser creíble y útil. Sin diferencia, el producto es una commodity y compite por precio."
+    },
+    {
+      "id": "fm-6-4-02",
+      "sectionId": "fm-6-4",
+      "question": "¿Qué es una marca y qué estrategias de marca existen?",
+      "answer": "La marca es un nombre, término, símbolo, diseño o combinación que identifica y diferencia; es una promesa de confianza y otorga protección legal. Estrategias: única (la misma para todo), múltiples (una por producto), segundas (de empresas con marca principal, para segmentar o ampliar), alianza (marcas complementarias), del distribuidor (propiedad del distribuidor, marcas blancas) y vertical (el producto es el concepto de la tienda)."
+    },
+    {
+      "id": "fm-6-4-03",
+      "sectionId": "fm-6-4",
+      "question": "¿Qué son el modelo, el envase y la etiqueta?",
+      "answer": "El modelo son los productos o variantes dentro de una marca. El envase contiene, protege, promociona y diferencia, y puede ser primario, secundario o terciario (transporte). La etiqueta informa y promociona: nombre, fabricante, composición, vencimiento, contenido, instrucciones, lote, origen y especificaciones."
+    },
+    {
+      "id": "fm-6-5-01",
+      "sectionId": "fm-6-5",
+      "question": "Distinga identidad, imagen y posicionamiento.",
+      "answer": "La identidad es lo que la marca aspira a ser. La imagen es la representación mental actual. El posicionamiento es el lugar frente a los competidores o el lugar ideal."
+    },
+    {
+      "id": "fm-6-5-02",
+      "sectionId": "fm-6-5",
+      "question": "¿Cuáles son las bases de posicionamiento?",
+      "answer": "Características, beneficios, ocasiones, otro producto, usuario y disociación."
+    },
+    {
+      "id": "fm-6-6-01",
+      "sectionId": "fm-6-6",
+      "question": "¿Cómo clasifica Booz, Allen & Hamilton los nuevos productos?",
+      "answer": "Nuevos para el mundo, nuevas líneas, adiciones, mejoras, reposicionamientos y menor costo."
+    },
+    {
+      "id": "fm-6-6-02",
+      "sectionId": "fm-6-6",
+      "question": "¿Cuáles son las ocho etapas del desarrollo de un nuevo producto?",
+      "answer": "1) Generación de ideas. 2) Selección. 3) Concepto. 4) Estrategia comercial. 5) Desarrollo (prototipo). 6) Test de producto. 7) Test de mercado. 8) Lanzamiento."
+    },
+    {
+      "id": "fm-6-7-01",
+      "sectionId": "fm-6-7",
+      "question": "Distinga difusión y adopción.",
+      "answer": "La difusión es el proceso de comunicación y aceptación en el mercado a lo largo del tiempo. La adopción es la decisión individual de aceptar el producto, sea por primera compra o por repetición."
+    },
+    {
+      "id": "fm-6-7-02",
+      "sectionId": "fm-6-7",
+      "question": "¿Cómo se distribuyen los adoptantes según Rogers y qué factores aceleran o frenan la adopción?",
+      "answer": "Innovadores: 2,5%, primeros y de alto nivel. Primeros adoptadores: 13,5%, influyentes. Primera mayoría: 34%, cautelosos. Última mayoría: 34%, adoptan cuando el producto está muy difundido. Rezagados: 16%, tradicionalistas. La velocidad de adopción depende de la ventaja relativa, la compatibilidad, la complejidad (frena), la divisibilidad (posibilidad de prueba) y la comunicabilidad."
+    },
+    {
+      "id": "fm-6-8-01",
+      "sectionId": "fm-6-8",
+      "question": "¿A qué se aplica el ciclo de vida del producto y qué ocurre en ventas, utilidades y competencia en cada etapa?",
+      "answer": "El producto tiene vida limitada y el CVP se aplica a una clase, una forma o una marca. Introducción: ventas lentas, sin utilidades y poca competencia. Crecimiento: ventas rápidas, suben las utilidades y aumenta la competencia. Madurez: ventas máximas que se estancan, presión sobre las utilidades y competencia intensa. Declive: caen las ventas, utilidades bajas o negativas y salen competidores."
+    },
+    {
+      "id": "fm-6-8-02",
+      "sectionId": "fm-6-8",
+      "question": "¿Qué es la curva de experiencia y qué ventaja genera?",
+      "answer": "Es la reducción del costo unitario a medida que se acumula producción, lo que genera una ventaja en precio."
+    }
+  ]
+}

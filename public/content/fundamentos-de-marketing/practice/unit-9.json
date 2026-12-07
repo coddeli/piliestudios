@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-9",
+  "sections": {
+    "fm-9-1": {
+      "open": [
+        {
+          "id": "fm-p-9-1-o1",
+          "question": "Defina promoción y explique su fin último, sus tres fines específicos y la diferencia entre medios personales e impersonales.",
+          "reference": "La promoción es comunicación: transmitir información del vendedor al comprador sobre el producto o la empresa. Su fin último es estimular la demanda. Sus fines específicos son informar, persuadir y recordar. Los medios pueden ser personales o impersonales."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-9-1-m1",
+          "question": "¿Cuál es el fin último de la promoción?",
+          "options": [
+            "Estimular la demanda.",
+            "Reducir los costos de producción.",
+            "Fijar el precio de venta.",
+            "Seleccionar el canal de distribución."
+          ],
+          "correctIndex": 0,
+          "explanation": "El fin último de la promoción es estimular la demanda; sus fines específicos son informar, persuadir y recordar."
+        }
+      ]
+    },
+    "fm-9-2": {
+      "open": [
+        {
+          "id": "fm-p-9-2-o1",
+          "question": "Distinga publicidad, propaganda, relaciones públicas y promoción de ventas. ¿Cuál de estos instrumentos no permite una comunicación regular ni el control del mensaje?",
+          "reference": "La publicidad son anuncios pagados, masivos, impersonales, con anunciante identificado y control del mensaje; puede ser comparativa. La propaganda es la difusión por medios cuyo mensaje controla el medio y surge de las relaciones públicas con los medios. Las relaciones públicas usan prensa, imagen y patrocinio para buscar confianza y opinión favorable. La promoción de ventas son incentivos de corta duración a consumidores, vendedores o intermediarios, con efecto inmediato. Las relaciones públicas no permiten comunicación regular ni control del mensaje."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-9-2-m1",
+          "question": "¿Qué instrumento consiste en incentivos de corta duración a consumidores, vendedores o intermediarios?",
+          "options": [
+            "La publicidad.",
+            "La propaganda.",
+            "Las relaciones públicas.",
+            "La promoción de ventas."
+          ],
+          "correctIndex": 3,
+          "explanation": "La promoción de ventas usa incentivos de corta duración y produce efecto inmediato. La publicidad es masiva y pagada; las RRPP buscan confianza e imagen."
+        }
+      ]
+    },
+    "fm-9-3": {
+      "open": [
+        {
+          "id": "fm-p-9-3-o1",
+          "question": "Ordene los pasos para diseñar comunicaciones eficaces y explique el modelo AIDA. ¿Qué se debe definir en el mensaje?",
+          "reference": "Los pasos son: 1) público meta, con imagen de familiaridad y preferencia; 2) objetivos cognoscitivo, afectivo y conductual; 3) mensaje AIDA (Atención, Interés, Deseo y Acción); 4) canales personales o no personales; 5) presupuesto costeable o porcentaje de ventas, con la crítica de que carece de enfoque estratégico; 6) mezcla de instrumentos; 7) medición de recuerdo, frecuencia, opinión, actitud, compra y recomendación; 8) CMI para integrar las comunicaciones y lograr claridad, coherencia e impacto. En el mensaje deben definirse el qué o contenido, el formato, la estructura y la fuente."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-9-3-m1",
+          "question": "¿Qué significa AIDA?",
+          "options": [
+            "Atención, Interés, Deseo y Acción.",
+            "Análisis, Información, Decisión y Acción.",
+            "Atención, Imagen, Distribución y Aceptación.",
+            "Anuncio, Impacto, Deseo y Alcance."
+          ],
+          "correctIndex": 0,
+          "explanation": "AIDA significa Atención, Interés, Deseo y Acción. En el mensaje se definen contenido, formato, estructura y fuente."
+        }
+      ]
+    }
+  }
+}

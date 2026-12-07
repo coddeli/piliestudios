@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-1",
+  "sections": {
+    "lt-1-1": {
+      "open": [
+        {
+          "id": "lt-p-1-1-o1",
+          "question": "Un cargador entrega un contenedor con el CoG desplazado y no declara la masa bruta real. Explique qué falla en la cadena de responsabilidad del Código CTU y qué actor asume la responsabilidad final.",
+          "reference": "Falla la obligación del shipper (cargador), que debe describir la carga con exactitud, incluida la masa bruta real y el CoG. El packer debe verificar la aptitud de la CTU, distribuir la masa, asegurar la carga y emitir el certificado de empaque; el carrier asegura la CTU en el medio y monitorea el tránsito. La responsabilidad final recae en el shipper."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-1-1-m1",
+          "question": "¿Cuál es la función principal del Código CTU?",
+          "options": [
+            "Regular el trámite aduanero de importación de contenedores.",
+            "Calcular las fuerzas que actúan sobre la mercancía en el transporte multimodal para prevenir fallas.",
+            "Establecer las tarifas de flete marítimo de referencia.",
+            "Certificar la resistencia estructural de cada contenedor en fábrica."
+          ],
+          "correctIndex": 1,
+          "explanation": "El Código CTU es un tratado de física logística aplicada: calcula las fuerzas en el transporte multimodal para prevenir fallas. Las tarifas son materia de TACT, el control aduanero se vincula con la placa CCC y la certificación estructural con la placa CSC."
+        }
+      ]
+    },
+    "lt-1-2": {
+      "open": [
+        {
+          "id": "lt-p-1-2-o1",
+          "question": "Un módulo de 40 t frena de emergencia a 0,8g. Calcule el empuje hacia adelante y explique por qué la fricción no alcanza para evitar el vuelco.",
+          "reference": "El empuje es 40 t × 0,8 = 32 t. La fricción no previene el vuelco: cuando la carga es alta y de base estrecha, si d (altura del CoG) es mayor que b (mitad del ancho de la base), vuelca antes de deslizarse. Por eso la sujeción contra vuelco es obligatoria."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-1-2-m1",
+          "question": "Con b = mitad del ancho de la base y d = altura del CoG, ¿en qué condición la carga vuelca antes de deslizarse?",
+          "options": [
+            "Cuando d es menor que b.",
+            "Cuando b es igual a cero.",
+            "Cuando d es igual a b.",
+            "Cuando d es mayor que b."
+          ],
+          "correctIndex": 3,
+          "explanation": "El criterio de vuelco indica que, si la altura del CoG (d) supera la mitad del ancho de la base (b), la carga vuelca antes de deslizarse."
+        }
+      ]
+    },
+    "lt-1-3": {
+      "open": [
+        {
+          "id": "lt-p-1-3-o1",
+          "question": "Una pieza pesada con huella pequeña se apoya directamente sobre el piso de un contenedor ISO. ¿Qué riesgo existe y cómo se mitiga?",
+          "reference": "El piso resiste 0,5 kN/cm², equivalente a la presión de una rueda de autoelevador. Una pieza con huella pequeña puede perforarlo. Se mitiga con reparto de carga (load spreading), usando cunas o vigas que dirijan la fuerza hacia las vigas inferiores de la CTU."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-1-3-m1",
+          "question": "¿Qué presión resiste el piso de un contenedor ISO?",
+          "options": [
+            "0,5 kN/cm².",
+            "5 kN/cm².",
+            "0,5 MPa.",
+            "50 kN/cm²."
+          ],
+          "correctIndex": 0,
+          "explanation": "El apunte fija la resistencia del piso en 0,5 kN/cm², equivalente a la presión de una rueda de autoelevador."
+        }
+      ]
+    },
+    "lt-1-4": {
+      "open": [
+        {
+          "id": "lt-p-1-4-o1",
+          "question": "Debe asegurar una carga pesada que soportará frenadas de 0,8g. Justifique qué método de sujeción elegiría y por qué los otros no bastan.",
+          "reference": "Para fuerzas longitudinales de frenado conviene el bloqueo (shoring/bracing), que transfiere la fuerza al marco rígido por compresión pura y ofrece máxima resistencia a 0,8g. La fricción o tie-down es deficiente para carga pesada porque las aceleraciones verticales de 1g anulan la fricción. El trincado es excelente para evitar el vuelco y para cargas fuera de gálibo, pero el deslizamiento se controla preferentemente con bloqueo y apuntalamiento."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-1-4-m1",
+          "question": "¿Qué método de sujeción es DEFICIENTE para carga pesada porque las aceleraciones verticales anulan la fricción?",
+          "options": [
+            "Bloqueo o shoring.",
+            "Fricción o tie-down.",
+            "Apuntalamiento con maderas diagonales.",
+            "Trincado o lashing."
+          ],
+          "correctIndex": 1,
+          "explanation": "La fricción o tie-down aumenta el peso aparente con tensión, pero las aceleraciones verticales de 1g anulan la fricción y harían falta demasiadas eslingas. El bloqueo y el trincado son excelentes para carga pesada."
+        }
+      ]
+    },
+    "lt-1-5": {
+      "open": [
+        {
+          "id": "lt-p-1-5-o1",
+          "question": "Interprete MSL, LC y STF. Luego explique qué ocurre si un trincado por tensión directa se instala a 20° respecto del piso.",
+          "reference": "MSL es la carga máxima de sujeción certificada del elemento; LC es la capacidad de amarre garantizada, de más de 1.000 kg por argolla ISO; STF es la tensión previa necesaria en el sistema. El trincado por tensión directa requiere entre 75° y 90° respecto del piso; por debajo de 30° pierde capacidad de retención, por lo que a 20° no retendría adecuadamente."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-1-5-m1",
+          "question": "¿Qué significa la sigla STF en la anatomía del trincaje?",
+          "options": [
+            "Standard Tension Force.",
+            "Maximum Securing Load.",
+            "Lashing Capacity.",
+            "Ship to Shore."
+          ],
+          "correctIndex": 0,
+          "explanation": "STF es Standard Tension Force, la tensión previa necesaria en el sistema. MSL es Maximum Securing Load, LC es Lashing Capacity y STS es Ship to Shore."
+        }
+      ]
+    },
+    "lt-1-6": {
+      "open": [
+        {
+          "id": "lt-p-1-6-o1",
+          "question": "Después de estibar, queda un espacio vacío entre la carga y la puerta del contenedor. Explique por qué es peligroso y qué reglas de arquitectura de estiba deben aplicarse.",
+          "reference": "Todo espacio vacío (void) permite que la carga acumule energía cinética y se desplace. Debe repartirse el peso en todo el piso, usarse dunnage para ocluir los vacíos y armar muros de estiba contiguos."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-1-6-m1",
+          "question": "¿Qué altura mínima deben tener los calzos o cuñas de madera en cargas rodantes?",
+          "options": [
+            "1/3 del radio de la rueda.",
+            "1/2 del radio de la rueda.",
+            "2/3 del radio de la rueda.",
+            "Igual al diámetro de la rueda."
+          ],
+          "correctIndex": 0,
+          "explanation": "Los calzos o cuñas son obligatorios en cargas rodantes y deben tener una altura mínima de 1/3 del radio de la rueda."
+        }
+      ]
+    },
+    "lt-1-7": {
+      "open": [
+        {
+          "id": "lt-p-1-7-o1",
+          "question": "Explique los cuatro paneles del protocolo de debida diligencia del Código CTU e indique qué documento acredita la masa bruta verificada.",
+          "reference": "A. Proveedor (Packer): certificación ISO 9000 u OEA y personal entrenado en el Código CTU. B. Idoneidad de la CTU: placa CSC válida, travesaños, postes y rieles sin daños e inspección de luz. C. Distribución y sujeción: validación LDD del CoG real, vigas de reparto con límite de 0,5 kN/cm² y ángulos de trincas para 0,8g frontal y 0,5g lateral. D. Cierre y custodia: VGM documentada y sello ISO 17712 en tráfico internacional. La masa bruta verificada se acredita con la VGM."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-1-7-m1",
+          "question": "En el reparto de carga del protocolo, ¿qué límite de presión debe respetarse y con qué elemento se logra?",
+          "options": [
+            "0,5 MPa, con cuñas de madera.",
+            "5 kN/cm², con film stretch.",
+            "50 kN/cm², con zunchos.",
+            "0,5 kN/cm², con vigas de reparto."
+          ],
+          "correctIndex": 3,
+          "explanation": "El panel C exige vigas de reparto con un límite de 0,5 kN/cm², equivalente a la presión de una rueda de autoelevador. El film y los zunchos no reparten la presión sobre el piso."
+        }
+      ]
+    },
+    "lt-1-8": {
+      "open": [
+        {
+          "id": "lt-p-1-8-o1",
+          "question": "Explique cómo se relacionan los tres pilares de la sujeción de la carga y qué aporta cada uno.",
+          "reference": "La dinámica física (la ciencia) aporta el cálculo del CoG, las aceleraciones, el vuelco y la masa. La ingeniería de sujeción (la técnica) aplica los métodos y materiales. La debida diligencia (el protocolo) verifica y documenta mediante el checklist Circ. 1531, la auditoría del proveedor y la cadena legal."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-1-8-m1",
+          "question": "¿Cuál de los siguientes NO es uno de los tres pilares de la sujeción de la carga?",
+          "options": [
+            "Ingeniería de sujeción.",
+            "Dinámica física.",
+            "Debida diligencia.",
+            "Gestión aduanera."
+          ],
+          "correctIndex": 3,
+          "explanation": "Los tres pilares son dinámica física, ingeniería de sujeción y debida diligencia. La gestión aduanera no forma parte de esa enumeración."
+        }
+      ]
+    }
+  }
+}

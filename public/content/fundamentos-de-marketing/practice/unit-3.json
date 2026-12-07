@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-3",
+  "sections": {
+    "fm-3-1": {
+      "open": [
+        {
+          "id": "fm-p-3-1-o1",
+          "question": "Un consumidor compra un producto para su casa y otro lo compra para su empresa. Explique qué aspectos del comportamiento cambian y por qué su estudio es difícil.",
+          "reference": "Cambia el tipo de consumidor: final en el primer caso y organizacional en el segundo. En ambos se analizan la compra o adquisición (incluido el pago), el uso o consumo final (propio o de terceros) y los factores internos y externos. El estudio es difícil por la cantidad de factores, porque el comportamiento cambia con el ciclo de vida del producto y porque varía según el tipo de producto, su interés y su riesgo."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-3-1-m1",
+          "question": "¿Qué aspectos comprende el comportamiento del consumidor?",
+          "options": [
+            "Compra o adquisición, uso o consumo final, y factores internos y externos.",
+            "Solamente el pago del producto.",
+            "Solamente la decisión de compra.",
+            "La producción y la distribución del producto."
+          ],
+          "correctIndex": 0,
+          "explanation": "Comprende la compra o adquisición (incluido el pago), el uso o consumo final (propio o de terceros) y los factores internos y externos."
+        }
+      ]
+    },
+    "fm-3-2": {
+      "open": [
+        {
+          "id": "fm-p-3-2-o1",
+          "question": "Compare los enfoques económico, psicológico y motivacional del comportamiento del consumidor.",
+          "reference": "El económico supone una elección racional: el consumidor conoce sus deseos y su única motivación es maximizar la utilidad; no contempla el proceso de decisión. El psicológico suma variables económicas, psicológicas internas y sociales externas. El motivacional explica el comportamiento por sus causas: el ser humano actúa por necesidades."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-3-2-m1",
+          "question": "¿Qué enfoque supone que el consumidor solo busca maximizar su utilidad y no contempla el proceso de decisión?",
+          "options": [
+            "El enfoque social.",
+            "El enfoque psicológico.",
+            "El enfoque económico.",
+            "El enfoque motivacional."
+          ],
+          "correctIndex": 2,
+          "explanation": "El enfoque económico plantea una elección racional para maximizar la utilidad y no contempla el proceso de decisión. El psicológico suma variables internas y externas, y el motivacional explica las causas."
+        }
+      ]
+    },
+    "fm-3-3": {
+      "open": [
+        {
+          "id": "fm-p-3-3-o1",
+          "question": "Distinga consumidor, cliente, influenciador y decisor. Luego explique qué analizan las preguntas “qué” y “cuánto” de las siete preguntas del comportamiento.",
+          "reference": "El consumidor usa el producto, el cliente lo compra, el influenciador informa o induce y el decisor elige el producto o la marca. La pregunta “qué” analiza la distribución de la demanda, los productos con demanda creciente o decreciente y la jerarquía entre productos deseados. La pregunta “cuánto” analiza las compras repetitivas y define tamaños de envase y presentación."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-3-3-m1",
+          "question": "¿Qué papel elige el producto o la marca en el proceso de compra?",
+          "options": [
+            "El decisor.",
+            "El cliente.",
+            "El consumidor.",
+            "El influenciador."
+          ],
+          "correctIndex": 0,
+          "explanation": "El decisor elige el producto o la marca. El consumidor lo usa, el cliente lo compra y el influenciador informa o induce."
+        }
+      ]
+    },
+    "fm-3-4": {
+      "open": [
+        {
+          "id": "fm-p-3-4-o1",
+          "question": "Ordene las cinco etapas del proceso de decisión de compra y distinga la disonancia cognitiva de la emocional. ¿Cómo cambia el proceso en el hábito o en la compra por impulso?",
+          "reference": "Las etapas son: 1) reconocimiento del problema, donde influyen la motivación y el entorno; 2) búsqueda de información interna (memoria) y externa (amigos, familia, anuncios); 3) evaluación de alternativas, donde ayuda el posicionamiento; 4) decisión de compra o no compra, definitiva o temporal; 5) sensaciones posteriores, de satisfacción o insatisfacción. La disonancia cognitiva son dudas por compra por impulso o arrepentimiento; la emocional es sentir que no vale lo pensado o que se perdió dinero. En el hábito o la inercia se simplifican las etapas; en la compra por impulso puede invertirse el orden."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-3-4-m1",
+          "question": "¿Cuál es la primera etapa del proceso de decisión de compra?",
+          "options": [
+            "El reconocimiento del problema.",
+            "La búsqueda de información.",
+            "La evaluación de alternativas.",
+            "La decisión de compra."
+          ],
+          "correctIndex": 0,
+          "explanation": "El proceso comienza con el reconocimiento del problema, influido por la motivación y el entorno; luego siguen búsqueda, evaluación, decisión y sensaciones posteriores."
+        }
+      ]
+    },
+    "fm-3-5": {
+      "open": [
+        {
+          "id": "fm-p-3-5-o1",
+          "question": "Distinga motivación, percepción y actitud. Explique la secuencia de la motivación y los tres componentes de la actitud según Allport.",
+          "reference": "La motivación es la predisposición que dirige la conducta a obtener lo que se desea; su secuencia es necesidad (carencia), deseo (satisfactor concreto) y motivación (impulso). La percepción es la interpretación de estímulos; sigue la secuencia exposición, atención, comprensión y retención, y es selectiva porque se atiende a lo conforme con las creencias y se evita lo contrario. La actitud, según Allport, es una predisposición aprendida a responder de modo favorable o desfavorable; sus componentes son cognoscitivo (creencias), afectivo (valoración) y activo (tendencia a actuar)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-3-5-m1",
+          "question": "¿Cuáles son los tres componentes de la actitud según Allport?",
+          "options": [
+            "Cognoscitivo, afectivo y activo.",
+            "Necesidad, deseo y motivación.",
+            "Exposición, atención y retención.",
+            "Fisiológico, psicológico y social."
+          ],
+          "correctIndex": 0,
+          "explanation": "La actitud tiene componentes cognoscitivo (creencias), afectivo (valoración) y activo (tendencia a actuar). Necesidad, deseo y motivación forman la secuencia motivacional."
+        }
+      ]
+    },
+    "fm-3-6": {
+      "open": [
+        {
+          "id": "fm-p-3-6-o1",
+          "question": "Explique los roles de la familia en el proceso de compra y las condiciones que hacen más probable la compra conjunta.",
+          "reference": "El iniciador interviene en el reconocimiento del problema; quien obtiene información, en la búsqueda; el influyente, en la evaluación de la marca; el decisor, en la intención de compra; el agente de compras, en la compra; y el consumidor, en la evaluación posterior. La compra conjunta es más probable si la decisión es importante o el riesgo es alto, si hay tiempo, si la familia es joven y si no hay hijos; con hijos tiende a delegarse."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-3-6-m1",
+          "question": "¿Qué rol familiar incide en el reconocimiento del problema?",
+          "options": [
+            "El decisor.",
+            "El iniciador.",
+            "El consumidor.",
+            "El agente de compras."
+          ],
+          "correctIndex": 1,
+          "explanation": "El iniciador incide en el reconocimiento del problema; el decisor en la intención de compra, el agente de compras en la compra y el consumidor en la evaluación posterior."
+        }
+      ]
+    },
+    "fm-3-7": {
+      "open": [
+        {
+          "id": "fm-p-3-7-o1",
+          "question": "¿Qué modelo usaría para explicar el cambio de marca y qué modelo para describir el proceso completo de estímulos y decisiones? Justifique.",
+          "reference": "Para el cambio de marca, el modelo de Markov. Para describir el proceso completo de estímulos y decisiones, el modelo de Kotler: los estímulos de marketing (4P) y otros (económicos, tecnológicos, políticos y culturales) entran al proceso del comprador (reconocimiento, búsqueda, evaluación, decisión y conducta poscompra) y producen decisiones sobre producto, marca, distribuidor, tiempo y monto. Los modelos tienen la ventaja de dar una visión global y apoyar estrategias, pero solo recogen elementos comunes, no todos pesan igual y no sirven igual para compras complejas o por hábito."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-3-7-m1",
+          "question": "¿Qué modelo se ocupa especialmente del cambio de marca?",
+          "options": [
+            "El modelo de Markov.",
+            "El modelo de Kotler.",
+            "El modelo de Howard-Sheth.",
+            "El modelo de Engel-Kollat-Blackwell."
+          ],
+          "correctIndex": 0,
+          "explanation": "El modelo de Markov se asocia al cambio de marca. Kotler describe el proceso de estímulos y decisiones; Howard-Sheth y Engel-Kollat-Blackwell son otros modelos globales."
+        }
+      ]
+    },
+    "fm-3-8": {
+      "open": [
+        {
+          "id": "fm-p-3-8-o1",
+          "question": "Distinga las tres situaciones de compra de una organización y ordene las etapas del proceso de compra industrial. ¿Qué función cumplen los gatekeepers?",
+          "reference": "Las situaciones son: primera compra (decisión nueva, mucha información y muchas alternativas); recompra rutinaria (poca información y pocas alternativas); y modificación de recompra (novedad intermedia e información moderada). Las etapas son: 1) reconocimiento del problema; 2) especificaciones y solicitud de compra; 3) identificación de alternativas; 4) evaluación; 5) selección de producto y proveedor (pedido); 6) evaluación del desempeño. Los gatekeepers filtran información en la etapa de especificaciones y solicitud. El proceso es más largo en la primera compra."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-3-8-m1",
+          "question": "¿Qué situación de compra industrial implica una decisión nueva, mucha información y muchas alternativas?",
+          "options": [
+            "La recompra rutinaria.",
+            "La primera compra.",
+            "La compra por impulso.",
+            "La modificación de recompra."
+          ],
+          "correctIndex": 1,
+          "explanation": "La primera compra es una decisión nueva con mucha información y alternativas. La recompra rutinaria implica poca información y la modificación de recompra una novedad intermedia."
+        }
+      ]
+    }
+  }
+}

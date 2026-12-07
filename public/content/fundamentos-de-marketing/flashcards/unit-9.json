@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-9",
+  "cards": [
+    {
+      "id": "fm-9-1-01",
+      "sectionId": "fm-9-1",
+      "question": "¿Qué es la promoción y cuáles son sus fines y medios?",
+      "answer": "La promoción es comunicación: transmitir información del vendedor al comprador sobre el producto o la empresa. Su fin último es estimular la demanda, y sus fines son informar, persuadir y recordar. Los medios pueden ser personales o impersonales."
+    },
+    {
+      "id": "fm-9-2-01",
+      "sectionId": "fm-9-2",
+      "question": "¿Qué caracteriza a la venta personal, el marketing directo, la publicidad y las relaciones públicas?",
+      "answer": "Venta personal: oral e interactiva; informa, persuade, desarrolla actitudes y sirve; incluye prospección. Marketing directo: correo, telemarketing, cupones y bases de datos; se dirige a segmentos específicos. Publicidad: anuncios pagados, masivos, impersonales, con anunciante identificado y control del mensaje; puede ser comparativa. Relaciones públicas: prensa, imagen y patrocinio; buscan confianza y opinión favorable."
+    },
+    {
+      "id": "fm-9-2-02",
+      "sectionId": "fm-9-2",
+      "question": "¿Qué distingue a la propaganda y a la promoción de ventas?",
+      "answer": "La propaganda es la difusión por medios cuyo mensaje controla el medio; surge de las relaciones públicas con los medios. La promoción de ventas son incentivos de corta duración a consumidores, vendedores o intermediarios, y producen efecto inmediato."
+    },
+    {
+      "id": "fm-9-2-03",
+      "sectionId": "fm-9-2",
+      "question": "¿Qué instrumentos permiten comunicación regular, respuesta directa y control del mensaje?",
+      "answer": "Comunicación regular: venta personal, marketing directo y publicidad; no así las RRPP ni la promoción de ventas. Respuesta directa: venta personal y marketing directo. Control del mensaje: venta personal, marketing directo, publicidad y promoción de ventas; no las RRPP."
+    },
+    {
+      "id": "fm-9-3-01",
+      "sectionId": "fm-9-3",
+      "question": "¿Cuáles son los pasos para diseñar comunicaciones eficaces?",
+      "answer": "1) Público meta: imagen de familiaridad y preferencia. 2) Objetivos: cognoscitivo, afectivo y conductual. 3) Mensaje AIDA: Atención, Interés, Deseo y Acción; definir qué (contenido), formato, estructura y fuente. 4) Canales personales o no personales. 5) Presupuesto: costeable o porcentaje de ventas (crítica: sin enfoque estratégico). 6) Mezcla de instrumentos. 7) Medición: recuerdo, frecuencia, opinión, actitud, compra y recomendación. 8) CMI: integrar las comunicaciones para lograr claridad, coherencia e impacto."
+    },
+    {
+      "id": "fm-9-3-02",
+      "sectionId": "fm-9-3",
+      "question": "¿Qué significa AIDA y qué debe definirse en el mensaje?",
+      "answer": "AIDA significa Atención, Interés, Deseo y Acción. En el mensaje deben definirse el qué (contenido), el formato, la estructura y la fuente."
+    }
+  ]
+}

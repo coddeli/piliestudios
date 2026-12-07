@@ -42,6 +42,7 @@ export function createViewRenderers(context) {
     searchSections,
     selectedExamResultId,
     selectedSection,
+    subject,
     subjectState,
     units,
     allProfiles,
@@ -86,7 +87,7 @@ function renderDashboard() {
       </section>
     </section>
     <section style="margin-top:34px">
-      <div class="panel-heading" style="margin-bottom:14px"><div><p class="eyebrow">Tu recorrido</p><h2 class="panel-title">Las cuatro unidades</h2></div><button class="text-button" data-view="flashcards">Ir a flashcards →</button></div>
+      <div class="panel-heading" style="margin-bottom:14px"><div><p class="eyebrow">Tu recorrido</p><h2 class="panel-title">Unidades de la materia</h2></div><button class="text-button" data-view="flashcards">Ir a flashcards →</button></div>
       <div class="grid grid-2">${units.map((unit, index) => {
         const status = progress.units[index];
         const firstIncomplete = unit.sections.find((section) => !currentProgress.completedSections.includes(section.id));
@@ -462,7 +463,7 @@ function renderSettings() {
       </div>
       <div class="settings-section"><h2>Progreso local</h2><p>El progreso de ${escapeHTML(currentSubjectTitle())} (apartados completados, flashcards calificadas, favoritas, práctica, simulacros y sesiones Pomodoro de esta materia) se guarda separado de tus preferencias globales (tema, tamaño de letra, perfiles Pomodoro y enlace de Spotify) y del resto de materias en LocalStorage. No se envían datos a ningún servidor.</p><div class="button-row"><button class="button danger" type="button" data-reset-progress>Restablecer progreso de ${escapeHTML(currentSubjectTitle())}</button><button class="button secondary" type="button" data-reset-all>Restablecer todo (materias y preferencias)</button></div></div>
     </section>
-    <p class="muted" style="margin-top:14px;font-size:11px">Material fuente: Resumen_Administracion_Unidades_1_a_3.pdf y Resumen_Administracion_Unidad_4.pdf.</p>
+    <p class="muted" style="margin-top:14px;font-size:11px">Material fuente: ${escapeHTML(subject?.source || `resúmenes de ${subject?.title || currentSubjectTitle()}`)}.</p>
   </div>`;
 }
 

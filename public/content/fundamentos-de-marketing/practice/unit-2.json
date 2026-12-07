@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-2",
+  "sections": {
+    "fm-2-1": {
+      "open": [
+        {
+          "id": "fm-p-2-1-o1",
+          "question": "Distinga mercado actual de mercado potencial y explique los tres tipos de límites del mercado. ¿Cuál es el más modificable y por qué?",
+          "reference": "El mercado actual es la demanda de hoy; el potencial es el máximo de compradores disponibles para el sector en un período, que con estímulos pueden demandar. Los límites no son inamovibles: físicos o geográficos; características del consumidor (demográficas, socioeconómicas, étnicas y culturales); y uso del producto. El más modificable es el límite por uso, porque nuevas aplicaciones amplían el mercado."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-2-1-m1",
+          "question": "¿Cuál de los límites del mercado es el más modificable según el apunte?",
+          "options": [
+            "El uso del producto, porque nuevas aplicaciones amplían el mercado.",
+            "El límite geográfico, porque el territorio es fijo.",
+            "El límite étnico, porque no cambia.",
+            "El límite demográfico, porque la población es constante."
+          ],
+          "correctIndex": 0,
+          "explanation": "El límite por uso es el más modificable: nuevas aplicaciones amplían el mercado. Los límites físicos y las características del consumidor son más estables."
+        }
+      ]
+    },
+    "fm-2-2": {
+      "open": [
+        {
+          "id": "fm-p-2-2-o1",
+          "question": "Clasifique el mercado según el comprador y según el producto, y explique por qué las empresas y los organismos públicos tienen demanda derivada.",
+          "reference": "Según el comprador: particulares (consumo propio); empresas (demanda derivada, clasificadas por tamaño, actividad y propiedad); organismos públicos (demanda derivada, sin fin económico, clasificados por territorio y centralización); y otras instituciones. Según el producto: agropecuarios y del mar, materias primas, manufacturados, servicios, activos financieros e ideas. Empresas y organismos públicos tienen demanda derivada porque su compra depende de la demanda final de otros productos o de las necesidades de la sociedad, no de un consumo propio directo."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-2-2-m1",
+          "question": "¿Qué tipo de demanda caracteriza a las empresas y a los organismos públicos?",
+          "options": [
+            "Demanda exclusivamente estacional.",
+            "Demanda derivada.",
+            "Demanda independiente del mercado.",
+            "Demanda primaria de consumo final."
+          ],
+          "correctIndex": 1,
+          "explanation": "Las empresas y los organismos públicos tienen demanda derivada: depende de la demanda final de otros productos o de las necesidades sociales."
+        }
+      ]
+    },
+    "fm-2-3": {
+      "open": [
+        {
+          "id": "fm-p-2-3-o1",
+          "question": "Un mercado tiene un solo oferente y muchas barreras de entrada; otro tiene muchos oferentes y producto homogéneo. Identifique ambas estructuras y explique cuál es la más frecuente.",
+          "reference": "El primero es un monopolio: un oferente, muchos demandantes y muchas barreras de entrada. El segundo es competencia perfecta: muchos oferentes y demandantes con producto homogéneo, como los cereales. La más frecuente es la competencia monopolística, con muchos oferentes y demandantes pero producto diferenciado. El oligopolio tiene pocos oferentes y muchos demandantes, y el apunte de cátedra no lo desarrolla."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-2-3-m1",
+          "question": "¿Qué estructura de competencia es la más frecuente y se caracteriza por producto diferenciado?",
+          "options": [
+            "La competencia perfecta.",
+            "El oligopolio.",
+            "El monopolio.",
+            "La competencia monopolística."
+          ],
+          "correctIndex": 3,
+          "explanation": "La competencia monopolística tiene muchos oferentes y demandantes y producto diferenciado; es la más frecuente. La perfecta tiene producto homogéneo y el monopolio un solo oferente."
+        }
+      ]
+    },
+    "fm-2-4": {
+      "open": [
+        {
+          "id": "fm-p-2-4-o1",
+          "question": "Explique qué aspectos componen la estructura del consumo y distinga las instituciones directas de las indirectas con un ejemplo.",
+          "reference": "La estructura del consumo considera cuántos son, sus ingresos, su nivel de vida, cómo gastan, dónde está el potencial y su capacidad de compra. Las instituciones directas son proveedores e intermediarios y generan transacciones. Las instituciones indirectas facilitan, promueven, informan, protegen al consumidor y controlan normas; por ejemplo, un organismo de defensa del consumidor."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-2-4-m1",
+          "question": "¿Qué tipo de instituciones facilitan, promueven, informan, protegen al consumidor y controlan normas?",
+          "options": [
+            "Las instituciones indirectas.",
+            "Las instituciones directas.",
+            "Los proveedores.",
+            "Los intermediarios."
+          ],
+          "correctIndex": 0,
+          "explanation": "Las instituciones indirectas facilitan, promueven, informan, protegen al consumidor y controlan normas. Proveedores e intermediarios son instituciones directas que generan transacciones."
+        }
+      ]
+    },
+    "fm-2-5": {
+      "open": [
+        {
+          "id": "fm-p-2-5-o1",
+          "question": "Clasifique como microentorno o macroentorno: una suba del desempleo, una huelga de proveedores, una nueva ley y un cambio de valores sociales.",
+          "reference": "La suba del desempleo es macroentorno económico; la nueva ley, macroentorno legal; y el cambio de valores sociales, macroentorno sociocultural. La huelga de proveedores es microentorno, porque afecta de forma inmediata y próxima a la empresa. El microentorno incluye proveedores, intermediarios, competencia, mercado e instituciones; el macroentorno, los factores demográfico, económico, sociocultural, legal, político, tecnológico y medioambiental."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-2-5-m1",
+          "question": "¿Cuál de los siguientes factores pertenece al microentorno y no al macroentorno?",
+          "options": [
+            "Las leyes y los tratados.",
+            "La inflación y el desempleo.",
+            "La natalidad y los movimientos migratorios.",
+            "Los proveedores y los intermediarios."
+          ],
+          "correctIndex": 3,
+          "explanation": "Proveedores, intermediarios, competencia, mercado e instituciones forman el microentorno. La inflación, las leyes y la natalidad son factores del macroentorno."
+        }
+      ]
+    },
+    "fm-2-6": {
+      "open": [
+        {
+          "id": "fm-p-2-6-o1",
+          "question": "Ante una devaluación en Argentina, explique el efecto en el microentorno y la respuesta posible en cada una de las 4P. Luego indique qué efecto tiene la inflación en el canal.",
+          "reference": "La devaluación encarece los insumos importados del proveedor. La respuesta en el mix puede ser: en producto, sustituir insumos; en precio, ajustar; en plaza, negociar stock; en promoción, comunicar valor. La inflación hace que los supermercados pidan plazos y que avancen las marcas blancas; la respuesta incluye envases chicos, cuotas y descuentos."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-2-6-m1",
+          "question": "Según el ejemplo argentino, ¿qué efecto inmediato tiene una devaluación sobre el proveedor?",
+          "options": [
+            "Aumenta la demanda de productos importados.",
+            "Elimina la necesidad de ajustar precios.",
+            "Encarece los insumos importados.",
+            "Reduce el precio de los insumos nacionales."
+          ],
+          "correctIndex": 2,
+          "explanation": "La devaluación encarece los insumos importados del proveedor, lo que obliga a responder en producto, precio, plaza y promoción."
+        }
+      ]
+    },
+    "fm-2-7": {
+      "open": [
+        {
+          "id": "fm-p-2-7-o1",
+          "question": "Explique los tres objetivos del estudio de la demanda y distinga demanda primaria de derivada. ¿Qué indica una elasticidad cruzada negativa y qué indica una positiva?",
+          "reference": "Los objetivos son: medir (potencial como interesados alcanzables con marketing, en unidades físicas, valores monetarios Q × P y participación de mercado); explicar (variables controlables y no controlables, su influencia, interacción y cuantificación); y pronosticar (prever a partir del pasado y del presente). La demanda primaria es la de consumo final y la derivada la de procesos productivos. La elasticidad cruzada negativa indica complementarios: baja el precio de B y sube la demanda de A. La positiva indica sustitutos: sube el precio de B y sube la demanda de A. Cero indica independientes."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-2-7-m1",
+          "question": "Si la elasticidad cruzada entre A y B es negativa, ¿qué relación existe entre ambos productos?",
+          "options": [
+            "Son sustitutos.",
+            "Son independientes.",
+            "Son complementarios.",
+            "Son idénticos."
+          ],
+          "correctIndex": 2,
+          "explanation": "La elasticidad cruzada negativa indica complementarios: al bajar el precio de B sube la demanda de A. La positiva indica sustitutos y cero, independientes."
+        }
+      ]
+    }
+  }
+}

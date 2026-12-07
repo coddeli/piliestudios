@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-7",
+  "sections": {
+    "lt-7-1": {
+      "open": [
+        {
+          "id": "lt-p-7-1-o1",
+          "question": "Defina transporte fluvial, indique qué carga es la ideal y explique sus ventajas frente al camión y el ferrocarril.",
+          "reference": "Es el transporte sobre aguas interiores no marítimas (ríos, lagos y canales) con embarcaciones de al menos 50 TM; requiere navegabilidad. La carga ideal son los graneles (mineral de hierro, carbón, arena, cereales, oleaginosas, fertilizantes y químicos): baja relación valor/peso, poco sensibles al tiempo y con fletes unitarios muy bajos. Tomando la hidrovía como 1,00, el ferrocarril cuesta 1,40 y el camión 3,20. Con 1 litro de gasoil, 1 t se mueve 251 km por barcaza, 101 km por tren y 29 km por camión. Además, no tiene congestión, presenta baja siniestralidad y no tiene riesgo de robo."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-7-1-m1",
+          "question": "Un exportador de mineral de hierro busca el menor flete unitario y no tiene urgencia. ¿Qué modo conviene y por qué?",
+          "options": [
+            "El aéreo, por su rapidez y bajo costo por kg.",
+            "El carretero, por ser siempre el más barato en largas distancias.",
+            "El fluvial, por su bajo flete unitario para graneles poco sensibles al tiempo.",
+            "El ferroviario, porque siempre supera al fluvial en ahorro."
+          ],
+          "correctIndex": 2,
+          "explanation": "El fluvial es el modo de menor flete unitario para graneles de baja relación valor/peso y poco sensibles al tiempo. Tomando la hidrovía como 1,00, el ferrocarril cuesta 1,40 y el camión 3,20; el aéreo es el más caro por kg."
+        }
+      ]
+    },
+    "lt-7-2": {
+      "open": [
+        {
+          "id": "lt-p-7-2-o1",
+          "question": "Compare las cuencas fluviales de EE.UU., Europa y China en vías, ríos, infraestructura, carga y volumen anual.",
+          "reference": "EE.UU.: 41.000 km de vías (19.300 de carga), ríos Misisipi, Ohio y Arkansas, más de 200 esclusas y presas, granos, carbón, petróleo y químicos, y alrededor de 600 Mt anuales. Europa: 37.000 km de red de carga, ríos Rin, Danubio, Sena y Elba, esclusas, canales y puertos continentales, materias primas y contenedores, y alrededor de 550 Mt. China: 127.000 km (110.000 con 5.600 vías), ríos Yangtsé, Perla, Amarillo y Gran Canal, esclusas gigantescas como Tres Gargantas, minerales, carbón, acero y grano, y más de 4.000 Mt."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-7-2-m1",
+          "question": "¿Qué cuenca mueve más de 4.000 millones de toneladas anuales por vías fluviales?",
+          "options": [
+            "Europa.",
+            "Brasil.",
+            "China.",
+            "EE.UU."
+          ],
+          "correctIndex": 2,
+          "explanation": "China mueve más de 4.000 Mt anuales. EE.UU. mueve alrededor de 600 Mt y Europa alrededor de 550 Mt."
+        }
+      ]
+    },
+    "lt-7-3": {
+      "open": [
+        {
+          "id": "lt-p-7-3-o1",
+          "question": "Explique la importancia de Sudamérica en la navegación fluvial y defina la Hidrovía Paraguay-Paraná con sus países y extensión.",
+          "reference": "Sudamérica tiene 110.000 km de vías navegables y 3 de las 24 mayores cuencas del mundo (Orinoco, Amazonas y Plata). El eje Orinoco–Amazonas–Paraguay-Paraná es el sistema de agua dulce continuo más extenso del mundo. La Hidrovía Paraguay-Paraná es un tratado de cinco países (Argentina, Bolivia, Brasil, Paraguay y Uruguay), con 3.442 km desde Puerto Cáceres (Brasil) hasta Nueva Palmira (Uruguay)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-7-3-m1",
+          "question": "¿Cuál de los siguientes países NO integra la Hidrovía Paraguay-Paraná?",
+          "options": [
+            "Paraguay.",
+            "Bolivia.",
+            "Argentina.",
+            "Chile."
+          ],
+          "correctIndex": 3,
+          "explanation": "La Hidrovía la integran Argentina, Bolivia, Brasil, Paraguay y Uruguay. Chile no forma parte del tratado."
+        }
+      ]
+    },
+    "lt-7-4": {
+      "open": [
+        {
+          "id": "lt-p-7-4-o1",
+          "question": "Ordene cronológicamente las normas y organismos de la Hidrovía Paraguay-Paraná y explique qué es el CIH y qué representa el CPTC.",
+          "reference": "Tratado de la Cuenca del Plata (1969); CIH, Comité Intergubernamental y órgano político de coordinación (1989); Programa Alto Paraná (1989); Acuerdo de Santa Cruz de la Sierra (1992); Acuerdo de Transporte Fluvial (1995, con prórroga indefinida firmada en 2018); CPTC (1989), que representa al sector armatorial privado."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-7-4-m1",
+          "question": "¿Qué es el CIH?",
+          "options": [
+            "El programa de interconexión de cuencas de 1998.",
+            "La asociación que representa al sector armatorial privado.",
+            "El acuerdo que creó la Hidrovía en 1992.",
+            "El Comité Intergubernamental, órgano político de coordinación creado en 1989."
+          ],
+          "correctIndex": 3,
+          "explanation": "El CIH es el Comité Intergubernamental, órgano político de coordinación de 1989. El CPTC representa al sector armatorial privado y el Acuerdo de Santa Cruz de la Sierra es de 1992."
+        }
+      ]
+    },
+    "lt-7-5": {
+      "open": [
+        {
+          "id": "lt-p-7-5-o1",
+          "question": "Explique los calados de los tramos de la Hidrovía y los límites que imponen el puente General Belgrano y la esclusa de Yacyretá a los convoyes.",
+          "reference": "Puerto Cáceres–Asunción (barcacero): 7 a 8 pies. Asunción–Confluencia–Santa Fe e Iguazú–Confluencia: 10 pies. Santa Fe–Puerto San Martín (fluviomarítimo): 25 pies. Puerto San Martín–Océano: 34 pies. El puente General Belgrano impone un máximo de 4×4 barcazas. La esclusa de Yacyretá, de 220 × 25 m, obliga a fraccionar el convoy en 3×2."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-7-5-m1",
+          "question": "¿Qué calado tiene el tramo Santa Fe–Puerto San Martín?",
+          "options": [
+            "10 pies.",
+            "34 pies.",
+            "25 pies.",
+            "7 a 8 pies."
+          ],
+          "correctIndex": 2,
+          "explanation": "El tramo Santa Fe–Puerto San Martín (fluviomarítimo) tiene 25 pies. Los 10 pies corresponden a Asunción–Confluencia–Santa Fe y los 34 pies a Puerto San Martín–Océano."
+        }
+      ]
+    },
+    "lt-7-6": {
+      "open": [
+        {
+          "id": "lt-p-7-6-o1",
+          "question": "Describa la composición de la flota entre Confluencia y Santa Fe, las banderas predominantes y la distribución de la carga anual al norte de Santa Fe.",
+          "reference": "La flota tiene 140 remolcadores, 2.215 barcazas (1.900 de granel sólido, 290 de líquido y 25 portacontenedores) y 35 buques de ultramar. En barcazas predomina Paraguay con 74,2%, Bolivia 12,6% y Argentina 9,1%; en remolcadores, Paraguay 71%, Bolivia 13% y Argentina 11%. La carga anual al norte de Santa Fe es de 22 Mt: granos 11, líquidos 4,5, minerales 4, contenedores 2 y varias 0,5; predomina el sentido aguas abajo."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-7-6-m1",
+          "question": "¿Qué bandera predomina entre las barcazas de la flota?",
+          "options": [
+            "Paraguay, con 74,2%.",
+            "Bolivia, con 12,6%.",
+            "Argentina, con 9,1%.",
+            "Uruguay, con 4,1%."
+          ],
+          "correctIndex": 0,
+          "explanation": "Paraguay predomina con 74,2% de las barcazas, seguido por Bolivia con 12,6% y Argentina con 9,1%."
+        }
+      ]
+    }
+  }
+}

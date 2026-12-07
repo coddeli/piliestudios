@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-5",
+  "cards": [
+    {
+      "id": "lt-5-1-01",
+      "sectionId": "lt-5-1",
+      "question": "¿Qué es el transporte marítimo y por qué el buque no es una entidad aislada?",
+      "answer": "Es el traslado de mercancías o personas mediante buques por mares y océanos. El buque es un eslabón de una cadena logística integrada que incluye proveedor, transporte terrestre, terminal portuaria, buque, puerto de destino y cliente."
+    },
+    {
+      "id": "lt-5-1-02",
+      "sectionId": "lt-5-1",
+      "question": "¿Qué diferencias hay entre transporte marítimo y fluvial en ámbito, alcance y restricciones?",
+      "answer": "El marítimo opera en mares y océanos, tiene alcance internacional y usa buques de gran tamaño; sus restricciones son el calado y los canales de acceso portuarios. El fluvial opera en ríos y vías navegables, tiene alcance regional y usa buques o barcazas menores; sus restricciones son el calado, la profundidad y los puentes."
+    },
+    {
+      "id": "lt-5-2-01",
+      "sectionId": "lt-5-2",
+      "question": "¿Qué actividades comprende el negocio naviero (shipping)?",
+      "answer": "El mercado de fletamento, la compraventa y construcción de buques, el desguace, los seguros, la clasificación, las agencias marítimas, el bunkering (combustible) y la operación de terminales."
+    },
+    {
+      "id": "lt-5-2-02",
+      "sectionId": "lt-5-2",
+      "question": "¿Cómo se clasifican los buques según la carga que transportan y qué medida se usa para portacontenedores y graneleros?",
+      "answer": "Portacontenedores: contenedores normalizados, medidos en TEU (Twenty-foot Equivalent Units). Graneleros (bulk carriers): sólidos a granel sin empaque (minerales, carbón, granos), medidos en DWT (deadweight tonnage o peso muerto). También existen tanques para líquidos a granel (con categorías Aframax y Suezmax), gaseros LNG/LPG, Ro-Ro y car carrier, reefer, carga general, heavy lift y tramp."
+    },
+    {
+      "id": "lt-5-2-03",
+      "sectionId": "lt-5-2",
+      "question": "¿Qué es un buque tramp y por qué se lo compara con un taxi marítimo?",
+      "answer": "Es un buque de navegación libre: no tiene itinerarios, rutas ni puertos fijos, sino que busca cargas a demanda y alquila el buque completo, frecuentemente para graneles. Se lo compara con un taxi marítimo porque opera según la demanda y no con una ruta regular."
+    },
+    {
+      "id": "lt-5-3-01",
+      "sectionId": "lt-5-3",
+      "question": "¿Qué miden la eslora, el calado y la manga de un buque?",
+      "answer": "La eslora es la longitud total del buque. El calado es la profundidad que alcanza la parte sumergida bajo la línea de flotación. La manga es el ancho máximo del buque."
+    },
+    {
+      "id": "lt-5-3-02",
+      "sectionId": "lt-5-3",
+      "question": "¿Qué son el DWT y el hinterland de un puerto?",
+      "answer": "El DWT es la capacidad de peso total que el buque puede transportar de manera segura. El hinterland es el área terrestre vinculada económica y logísticamente con un puerto."
+    },
+    {
+      "id": "lt-5-4-01",
+      "sectionId": "lt-5-4",
+      "question": "¿Qué es un puerto según el apunte?",
+      "answer": "Es un recinto marítimo, fluvial o lacustre, natural o creado, cuyas instalaciones permiten operaciones de carga y descarga y servicios al transporte, y que además actúa como nodo de control aduanero y fiscal."
+    },
+    {
+      "id": "lt-5-5-01",
+      "sectionId": "lt-5-5",
+      "question": "Distinga infraestructura y superestructura portuaria.",
+      "answer": "La infraestructura son las obras físicas fijas: muelles, canales de acceso y diques. La superestructura es el equipamiento montado sobre la infraestructura: grúas pórtico, depósitos y terminales."
+    },
+    {
+      "id": "lt-5-5-02",
+      "sectionId": "lt-5-5",
+      "question": "¿Qué son las grúas STS, RTG y RMG/RMI y qué función cumple el Focal Point?",
+      "answer": "La STS (Ship to Shore) es la grúa de muelle, un pórtico gigante al borde del muelle. La RTG (Rubber Tyred Gantry) es un pórtico sobre neumáticos que se desplaza por el patio de contenedores. La RMG/RMI (Rail Mounted Gantry) es un pórtico sobre rieles fijos, a lo largo del patio o de la zona de transferencia ferroviaria. El Focal Point es la entidad, centro de control o sistema de información centralizado que coordina y comunica a todos los actores del nodo portuario y de la cadena."
+    },
+    {
+      "id": "lt-5-6-01",
+      "sectionId": "lt-5-6",
+      "question": "¿Qué servicios ofrecen las terminales de pasajeros y las terminales car carrier (Ro-Ro)?",
+      "answer": "La terminal de pasajeros ofrece atraque seguro de cruceros y ferris, embarque y desembarque y control de migraciones. La terminal car carrier (Ro-Ro) atiende buques de carga rodante y el transporte de vehículos."
+    },
+    {
+      "id": "lt-5-6-02",
+      "sectionId": "lt-5-6",
+      "question": "¿Qué significan POL/POD, ETD/ETA, cut-off, transshipment y THC?",
+      "answer": "POL/POD: puerto de carga (Port of Loading) y puerto de descarga (Port of Discharge). ETD/ETA: hora estimada de salida y de llegada. Cut-off: fecha y hora límite para entregar la carga o la documentación en la terminal. Transshipment: trasbordo de carga de un buque a otro en un puerto intermedio. THC (Terminal Handling Charge): costo logístico que cobra la naviera por la manipulación física y los movimientos del contenedor dentro del puerto; es predecible pero muy variable según la geografía."
+    }
+  ]
+}

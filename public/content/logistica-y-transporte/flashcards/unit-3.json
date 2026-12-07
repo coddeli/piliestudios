@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-3",
+  "cards": [
+    {
+      "id": "lt-3-1-01",
+      "sectionId": "lt-3-1",
+      "question": "¿Qué posiciones ocupa Argentina en el comercio mundial de granos y subproductos de soja?",
+      "answer": "Es 1.° exportador mundial de harina y aceite de soja y de biodiésel; 2.° en sorgo y girasol; 3.° en poroto de soja y maíz."
+    },
+    {
+      "id": "lt-3-1-02",
+      "sectionId": "lt-3-1",
+      "question": "¿Qué lugar ocupa el Gran Rosario en los embarques mundiales y qué composición tiene el grano de soja?",
+      "answer": "En 2019 el Gran Rosario lideró los embarques mundiales de soja (41,4 Mt) y maíz (29,0 Mt), por encima de New Orleans y Santos. El grano de soja tiene 40% de proteína y 20% de aceite."
+    },
+    {
+      "id": "lt-3-1-03",
+      "sectionId": "lt-3-1",
+      "question": "¿Cómo se distribuye la producción de soja en Argentina y cuánto producen los principales países en 2026/27?",
+      "answer": "Es el principal cultivo extensivo del país y se produce sobre todo en la Región Pampeana y, en menor medida, en el NEA y NOA. Producción 2026/27: Brasil 186 Mt, EE.UU. 123 Mt, Argentina 50 Mt y China 21 Mt."
+    },
+    {
+      "id": "lt-3-2-01",
+      "sectionId": "lt-3-2",
+      "question": "¿Qué es la cadena de valor y qué eslabones comprende la cadena de la soja?",
+      "answer": "Es el conjunto de actividades interrelacionadas que crean valor desde la concepción hasta el cliente final, incluido el servicio posventa. En la soja comprende insumos, producción, cosecha, almacenamiento, acopio, transporte, industrialización (harina, pellets, aceite), terminal portuaria y exportación."
+    },
+    {
+      "id": "lt-3-2-02",
+      "sectionId": "lt-3-2",
+      "question": "¿Qué diferencia hay entre arrendamiento con monto fijo y arrendamiento por porcentaje de la cosecha?",
+      "answer": "El monto fijo se pacta en quintales por hectárea y traslada el riesgo al productor. El porcentaje de la cosecha comparte el riesgo entre las partes."
+    },
+    {
+      "id": "lt-3-2-03",
+      "sectionId": "lt-3-2",
+      "question": "¿Qué es la siembra directa, desde cuándo se usa y qué beneficios aporta?",
+      "answer": "Es una técnica agrícola usada desde 1996/97, con semillas transgénicas RR (Roundup Ready) inoculadas con Rhizobium, que fija nitrógeno. Deja rastrojo, conserva la humedad y evita la erosión."
+    },
+    {
+      "id": "lt-3-2-04",
+      "sectionId": "lt-3-2",
+      "question": "¿Cuál es el punto óptimo de cosecha de la soja y qué humedad se busca en el silo?",
+      "answer": "Se cosecha con la planta seca. El punto óptimo es el estadio R8 (95% de vainas amarillo-amarronadas), con 13,5% a 15% de humedad. En el silo se busca 13%; si no se alcanza, se hace secado posterior."
+    },
+    {
+      "id": "lt-3-3-01",
+      "sectionId": "lt-3-3",
+      "question": "¿Qué modo de transporte conviene para distancias menores y mayores a 300 km en la cadena granaria?",
+      "answer": "El camión es ideal para menos de 300 km por su servicio puerta a puerta, aunque genera estacionalidad y congestión en cosecha. El ferrocarril es competitivo a más de 300 km: ahorra 30% a 50% en fletes y consume 8 veces menos combustible. La trocha ancha ofrece más capacidad y velocidad que la angosta."
+    },
+    {
+      "id": "lt-3-3-02",
+      "sectionId": "lt-3-3",
+      "question": "¿Cómo ingresaron las 76,5 Mt al Gran Rosario en 2021 y qué características tiene el clúster agroindustrial santafesino?",
+      "answer": "En 2021 ingresaron 54,7 Mt por camión (1.956.200 camiones), 11,9 Mt por ferrocarril (254.000 vagones) y 9,8 Mt por barcazas (6.500 barcazas). El clúster es una concentración geográfica de empresas, productores, servicios, investigación y puertos que cooperan y compiten: el 74% de la producción de los seis cultivos principales está a menos de 300 km de los puertos, el 65% de la soja a menos de 300 km de Rosario y Rosario concentra el 86% de la capacidad de molienda."
+    },
+    {
+      "id": "lt-3-4-01",
+      "sectionId": "lt-3-4",
+      "question": "¿Cómo se organiza la exportación granaria entre los puertos del Paraná y Bahía Blanca o Quequén?",
+      "answer": "Se carga masivamente en los puertos del Paraná (Up River) y se completa la carga (top-off) en Bahía Blanca o Quequén debido al límite de calado. Los precios de referencia son los de Matba Rofex."
+    },
+    {
+      "id": "lt-3-4-02",
+      "sectionId": "lt-3-4",
+      "question": "¿Qué funciones cumplen el broker, el perito clasificador y los recibidores en la terminal granelera?",
+      "answer": "El broker es el intermediario comercial: consigue el mejor precio y define volúmenes, fechas y condiciones. El perito clasificador es un experto imparcial que determina la calidad mediante la calada (humedad, olor, granos dañados y peso hectolítrico) y calcula mermas o rechazos. Los recibidores representan al comprador o al vendedor en la descarga."
+    },
+    {
+      "id": "lt-3-4-03",
+      "sectionId": "lt-3-4",
+      "question": "¿Qué otros actores intervienen en la terminal granelera y qué hacen?",
+      "answer": "La inspección internacional (SGS, Control Union y Bureau Veritas) certifica volumen y calidad antes de zarpar. El agente marítimo o consignatario es el representante legal del armador. Los estibadores cargan y estiban el grano en la bodega."
+    },
+    {
+      "id": "lt-3-5-01",
+      "sectionId": "lt-3-5",
+      "question": "¿Qué es una terminal granelera y qué tres áreas la componen?",
+      "answer": "Es una terminal que trabaja con graneles sin embolsar ni embalar, como soja y maíz. Sus tres áreas son recepción (playa, balanza de ingreso y plataformas volcadoras), almacenamiento (celdas, silos, circuitos y balanza) y embarque (circuitos, balanzas y pescantes)."
+    },
+    {
+      "id": "lt-3-5-02",
+      "sectionId": "lt-3-5",
+      "question": "¿Qué son el sistema STOP y la aplicación Muving?",
+      "answer": "STOP es el Sistema de Turnos Obligatorio para Puertos: una plataforma estatal obligatoria que ordena el tránsito fuera del puerto, reduce la congestión, evita robos y optimiza los tiempos de descarga. Muving App es una plataforma de la Bolsa de Comercio de Rosario que organiza la documentación comercial y coordina los camiones dentro del puerto mediante cupos y bandas horarias, turnos digitales, prioridad de ingreso y calada, y monitoreo en tiempo real."
+    },
+    {
+      "id": "lt-3-6-01",
+      "sectionId": "lt-3-6",
+      "question": "¿Cuál es la secuencia del recorrido de un camión en la terminal granelera y cómo se obtiene el peso neto entregado?",
+      "answer": "1) Pesaje bruto al ingreso, con el camión cargado. 2) Calado: se extraen 3 muestras del chasis y 5 del acoplado, y el perito acepta o rechaza el lote. 3) Plataforma de descarga: el camión se eleva hasta 35° y vuelca la mercadería. 4) Pesaje de tara a la salida. El peso neto entregado es el peso bruto menos la tara."
+    },
+    {
+      "id": "lt-3-7-01",
+      "sectionId": "lt-3-7",
+      "question": "¿Cómo funciona el silo bolsa y cuánto grano puede contener?",
+      "answer": "Es un tubo de polietileno con filtro UV que genera un ambiente anaeróbico: el grano consume O₂ y genera CO₂, lo que inhibe hongos e insectos. Tiene bajo costo, independencia logística y conserva hasta 12 meses. Un silo de 60 m × 2 m contiene unas 200 t."
+    },
+    {
+      "id": "lt-3-7-02",
+      "sectionId": "lt-3-7",
+      "question": "Compare la celda australiana, el silo vertical y las celdas o megaceldas como formas de almacenamiento.",
+      "answer": "La celda australiana tiene parantes reforzados y chapas galvanizadas, es desmontable y de rápido montaje. El silo vertical es un cilindro fijo de acero o cemento, muy automatizado, aislado del clima y plagas, con descarga por gravedad, pero de costo inicial alto; va de 100 a 15.000 t y tiene termometría y aireación. Las celdas van de 30.000 a 60.000 t (40–60 m de ancho y 150–350 m de largo) y las megaceldas de 100.000 a 150.000 t en el Gran Rosario."
+    },
+    {
+      "id": "lt-3-8-01",
+      "sectionId": "lt-3-8",
+      "question": "¿Qué subproductos se obtienen del crushing de la soja y cómo se produce el biodiésel?",
+      "answer": "Del crushing se obtienen harina proteica, pellets y expeller. Del aceite se obtienen lecitina (por desgomado del crudo) y biodiésel (con glicerina), mediante transesterificación: reacción de un aceite o grasa con un alcohol y un catalizador."
+    }
+  ]
+}

@@ -351,6 +351,79 @@ test("mantiene dos materias con progreso independiente y restablece solo la eleg
   assert.equal(fullReset.global.theme, "light");
 });
 
+test("mantiene separados los historiales de Logística y Marketing al cambiar de materia activa", () => {
+  let state = initialState("logistica-y-transporte");
+  state.global.theme = "dark";
+  state.global.fontScale = 110;
+  state.global.playlistUrl = "https://open.spotify.com/playlist/estudio";
+  const { completedExam } = makeSampleExams();
+
+  state = updateSubjectProgress(state, "logistica-y-transporte", {
+    completedSections: ["lt-1-1"],
+    lastSection: "lt-1-1",
+    cardHistory: { "lt-1-1-01": { rating: "good", reviews: 2 } },
+    favoriteCards: ["lt-1-1-01"],
+    practice: {
+      open: { "lt-p-1-1-o1": { rating: "known", reviews: 1 } },
+      multipleChoice: { "lt-p-1-1-m1": { selectedIndex: 2, correct: true, attempts: 1 } },
+    },
+    examHistory: [{ ...completedExam, id: "exam-logistica" }],
+    pomodoro: {
+      completedSessions: 3,
+      focusedMinutes: 75,
+      history: [],
+      context: { unitId: "unit-1", sectionId: "lt-1-1", activity: "Lectura", task: "Logística" },
+    },
+  });
+  state = updateSubjectProgress(state, "fundamentos-de-marketing", {
+    completedSections: ["fm-1-1"],
+    lastSection: "fm-1-1",
+    cardHistory: { "fm-1-1-01": { rating: "partial", reviews: 1 } },
+    favoriteCards: ["fm-1-1-01"],
+    practice: {
+      open: { "fm-p-1-1-o1": { rating: "partial", reviews: 2 } },
+      multipleChoice: { "fm-p-1-1-m1": { selectedIndex: 1, correct: false, attempts: 2 } },
+    },
+    examHistory: [{ ...completedExam, id: "exam-marketing" }],
+    pomodoro: {
+      completedSessions: 5,
+      focusedMinutes: 125,
+      history: [],
+      context: { unitId: "unit-1", sectionId: "fm-1-1", activity: "Práctica", task: "Marketing" },
+    },
+  });
+  state = { ...state, activeSubjectId: "fundamentos-de-marketing" };
+  saveState(state);
+
+  const reloaded = loadState();
+  assert.equal(reloaded.activeSubjectId, "fundamentos-de-marketing");
+  const logistica = getSubjectProgress(reloaded, "logistica-y-transporte");
+  const marketing = getSubjectProgress(reloaded, "fundamentos-de-marketing");
+
+  assert.deepEqual(logistica.completedSections, ["lt-1-1"]);
+  assert.deepEqual(marketing.completedSections, ["fm-1-1"]);
+  assert.deepEqual(Object.keys(logistica.cardHistory), ["lt-1-1-01"]);
+  assert.deepEqual(Object.keys(marketing.cardHistory), ["fm-1-1-01"]);
+  assert.deepEqual(logistica.favoriteCards, ["lt-1-1-01"]);
+  assert.deepEqual(marketing.favoriteCards, ["fm-1-1-01"]);
+  assert.deepEqual(Object.keys(logistica.practice.open), ["lt-p-1-1-o1"]);
+  assert.deepEqual(Object.keys(marketing.practice.open), ["fm-p-1-1-o1"]);
+  assert.deepEqual(logistica.examHistory.map((exam) => exam.id), ["exam-logistica"]);
+  assert.deepEqual(marketing.examHistory.map((exam) => exam.id), ["exam-marketing"]);
+  assert.equal(logistica.pomodoro.focusedMinutes, 75);
+  assert.equal(marketing.pomodoro.focusedMinutes, 125);
+  assert.equal(reloaded.global.theme, "dark");
+  assert.equal(reloaded.global.fontScale, 110);
+  assert.equal(reloaded.global.playlistUrl, "https://open.spotify.com/playlist/estudio");
+
+  // Volver a Logística cambia solo la materia activa; Marketing conserva todo su historial.
+  saveState({ ...reloaded, activeSubjectId: "logistica-y-transporte" });
+  const back = loadState();
+  assert.equal(back.activeSubjectId, "logistica-y-transporte");
+  assert.deepEqual(getSubjectProgress(back, "fundamentos-de-marketing"), marketing);
+  assert.deepEqual(getSubjectProgress(back, "logistica-y-transporte"), logistica);
+});
+
 test("sanea estado corrupto o parcial sin errores silenciosos", () => {
   const { completedExam } = makeSampleExams();
   localStorage.setItem(STORAGE_KEY, JSON.stringify({

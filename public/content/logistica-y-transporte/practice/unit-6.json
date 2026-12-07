@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-6",
+  "sections": {
+    "lt-6-1": {
+      "open": [
+        {
+          "id": "lt-p-6-1-o1",
+          "question": "Compare FCL y LCL en cuanto a ocupación del contenedor, lugar de carga y tratamiento en destino.",
+          "reference": "En FCL una carga ocupa la capacidad total del contenedor, en volumen o peso; se carga y precinta en el depósito del exportador y viaja cerrado e intacto hasta el destino final, para uno o varios consignatarios. En LCL la mercadería de un solo cliente no llena el contenedor: cargas de varios exportadores se agrupan en una estación de transferencia o CFS y se desconsolidan al llegar al puerto de destino."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-6-1-m1",
+          "question": "¿Dónde se consolidan las cargas de varios exportadores en el régimen LCL?",
+          "options": [
+            "En la aduana del país importador.",
+            "En una estación de transferencia o CFS.",
+            "A bordo del buque, durante la travesía.",
+            "En el depósito del exportador, sin intervención de terceros."
+          ],
+          "correctIndex": 1,
+          "explanation": "En LCL las cargas se agrupan en una estación de transferencia o CFS y se desconsolidan en el puerto de destino. En FCL la carga se precinta en el depósito del exportador."
+        }
+      ]
+    },
+    "lt-6-2": {
+      "open": [
+        {
+          "id": "lt-p-6-2-o1",
+          "question": "Explique qué acredita la placa CSC y qué acredita la placa CCC, e indique qué datos incluye la CSC.",
+          "reference": "La CSC acredita que el contenedor cumple los estándares internacionales de resistencia estructural y seguridad física; incluye país y número de aprobación, fecha de fabricación, número de serie del fabricante, peso bruto máximo, carga de apilamiento y fechas de revisión periódica (ACEP). La CCC acredita que cumple las exigencias aduaneras para transportar mercancías bajo precinto aduanero, con una estructura que impide extraer o introducir mercancías de manera ilícita."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-6-2-m1",
+          "question": "¿Qué placa acredita el cumplimiento de las exigencias aduaneras para transportar mercancía bajo precinto?",
+          "options": [
+            "La placa CSC.",
+            "La placa CCC.",
+            "El sello ISO 17712.",
+            "La matrícula ISO 6346."
+          ],
+          "correctIndex": 1,
+          "explanation": "La CCC acredita el cumplimiento aduanero y la aptitud para transportar mercancía bajo precinto. La CSC acredita resistencia estructural y el sello ISO 17712 es un sello de alta seguridad."
+        }
+      ]
+    },
+    "lt-6-3": {
+      "open": [
+        {
+          "id": "lt-p-6-3-o1",
+          "question": "Explique qué es un contenedor ISO y qué identifican su matrícula, la placa CSC y la placa CCC.",
+          "reference": "Un contenedor ISO cumple estrictamente las normas ISO y de instituciones como la OMI, con medidas estandarizadas de 20', 40' y 45'. La matrícula se graba según ISO 6346. La placa CSC acredita el cumplimiento de los estándares internacionales de resistencia estructural y seguridad física. La placa CCC acredita el cumplimiento de las exigencias aduaneras para transportar mercancías bajo precinto aduanero."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-6-3-m1",
+          "question": "¿Qué norma regula la matrícula grabada de un contenedor ISO?",
+          "options": [
+            "ISO 6346.",
+            "ISO 9000.",
+            "ISO 17712.",
+            "ISO 780."
+          ],
+          "correctIndex": 0,
+          "explanation": "La matrícula se graba según ISO 6346. ISO 9000 es una certificación de calidad, ISO 17712 regula sellos de alta seguridad e ISO 780 regula pictogramas de manipulación."
+        }
+      ]
+    },
+    "lt-6-4": {
+      "open": [
+        {
+          "id": "lt-p-6-4-o1",
+          "question": "Describa el Dry Van/High Cube, el Flat Rack, el ISO Tank, el Open Top y el Reefer y explique para qué carga sirve cada uno.",
+          "reference": "Dry Van: caja metálica cerrada para carga seca general embalada; el High Cube ofrece más altura. Flat Rack: estructura sin paredes laterales ni techo, con plataforma base y testeros abatibles, ideal para maquinaria pesada. ISO Tank: cisterna cilíndrica dentro de un armazón metálico ISO, para líquidos a granel o gases licuados. Open Top: sin techo rígido. Reefer: refrigerado."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-6-4-m1",
+          "question": "¿Qué contenedor es ideal para maquinaria pesada por no tener paredes laterales ni techo?",
+          "options": [
+            "El Reefer.",
+            "El Dry Van.",
+            "El Flat Rack.",
+            "El ISO Tank."
+          ],
+          "correctIndex": 2,
+          "explanation": "El Flat Rack tiene plataforma base y testeros, sin paredes laterales ni techo, y es ideal para maquinaria pesada. El Dry Van es cerrado, el ISO Tank es una cisterna y el Reefer es refrigerado."
+        }
+      ]
+    },
+    "lt-6-5": {
+      "open": [
+        {
+          "id": "lt-p-6-5-o1",
+          "question": "Distinga la Booking Confirmation del Bill of Lading y explique las tres funciones jurídicas de este último.",
+          "reference": "La Booking Confirmation es la reserva de espacio emitida por la naviera antes del embarque; es un acuerdo operativo previo, sin valor de contrato legal formal. El Bill of Lading (B/L o conocimiento de embarque) es el documento definitivo emitido tras el embarque efectivo y cumple tres funciones: contrato de transporte entre cargador y naviera, recibo de la mercancía y título de propiedad negociable que se transfiere por endoso."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-6-5-m1",
+          "question": "¿Cuál de las siguientes NO es una función del Bill of Lading?",
+          "options": [
+            "Reservar espacio antes del embarque.",
+            "Servir como contrato de transporte.",
+            "Servir como recibo de la mercancía.",
+            "Ser título de propiedad negociable."
+          ],
+          "correctIndex": 0,
+          "explanation": "La reserva de espacio antes del embarque es la función de la Booking Confirmation. El B/L es contrato de transporte, recibo de la mercancía y título de propiedad negociable."
+        }
+      ]
+    },
+    "lt-6-6": {
+      "open": [
+        {
+          "id": "lt-p-6-6-o1",
+          "question": "Explique qué son las sociedades de clasificación, qué es la IACS y en qué se diferencian la certificación de clase y la estatutaria.",
+          "reference": "Las sociedades de clasificación son entidades técnicas independientes y privadas que actúan como árbitros técnicos: establecen reglas de construcción, verifican su cumplimiento durante la vida útil y certifican el estado técnico. La IACS es la Asociación Internacional de Sociedades de Clasificación, fundada en 1968; sus miembros clasifican aproximadamente el 90% del tonelaje mercante mundial. La certificación de clase garantiza la integridad estructural del casco, la maquinaria de propulsión, los sistemas eléctricos y del gobierno, y la emite la sociedad de clasificación. La estatutaria garantiza el cumplimiento de normas internacionales (SOLAS, MARPOL, ISM, ISPS y líneas de carga) y es delegada por las Administraciones de Bandera a las sociedades, que actúan como Recognized Organizations."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-6-6-m1",
+          "question": "¿A qué agrupa la IACS?",
+          "options": [
+            "A las terminales portuarias.",
+            "A las sociedades de clasificación más prestigiosas.",
+            "A las aerolíneas internacionales.",
+            "A las aseguradoras marítimas."
+          ],
+          "correctIndex": 1,
+          "explanation": "La IACS es la Asociación Internacional de Sociedades de Clasificación, fundada en 1968, y reúne a las más prestigiosas."
+        }
+      ]
+    },
+    "lt-6-7": {
+      "open": [
+        {
+          "id": "lt-p-6-7-o1",
+          "question": "Explique el marco BASC y la obligación del usuario en el comodato de un contenedor. ¿Por qué la inspección de puertas y mecanismos de cierre es un punto crítico?",
+          "reference": "BASC (Business Alliance for Secure Commerce) es una alianza empresarial internacional que fija estándares de seguridad para prevenir narcotráfico, contrabando y terrorismo en la cadena de suministro. En el comodato, la naviera entrega el contenedor bajo contrato de arrendamiento o comodato y el usuario asume la obligación legal de restituirlo en condiciones aptas. Las puertas y mecanismos de cierre son críticos porque por allí se accede al interior y se intenta vulnerar el precinto; los otros puntos son piso interior y exterior, techo y costados, y contenedores reefer."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-6-7-m1",
+          "question": "¿Cuál es un punto crítico de inspección física de un contenedor según BASC?",
+          "options": [
+            "La bandera del buque que lo transporta.",
+            "El color de la pintura exterior.",
+            "El precio del flete marítimo.",
+            "Las puertas y los mecanismos de cierre."
+          ],
+          "correctIndex": 3,
+          "explanation": "Los puntos críticos son puertas y mecanismos de cierre, piso interior y exterior, techo y costados, y contenedores reefer."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-10",
+  "sections": [
+    {
+      "id": "fm-10-1",
+      "number": "10.1",
+      "title": "Concepto y evolución de los servicios",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Servicios:",
+          "text": "actividades intangibles y perecederas, fruto de esfuerzos humanos o mecánicos, generalmente con participación del cliente; no se poseen físicamente, no se transportan ni se almacenan; se venden o se rentan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Evolución: de las 4P (con foco en los bienes) se agregaron los participantes (luego personas), las pruebas físicas y los procesos."
+        }
+      ]
+    },
+    {
+      "id": "fm-10-2",
+      "number": "10.2",
+      "title": "Características e implicancias",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Característica", "Significado"],
+          "rows": [
+            [
+              { "header": true, "text": "Intangibilidad" },
+              { "text": "No se percibe antes de comprar." }
+            ],
+            [
+              { "header": true, "text": "Inseparabilidad" },
+              { "text": "Producción y consumo son simultáneos y están ligados al prestador." }
+            ],
+            [
+              { "header": true, "text": "Heterogeneidad (variabilidad)" },
+              { "text": "Cambia según quién, cuándo y dónde se presta." }
+            ],
+            [
+              { "header": true, "text": "Carácter perecedero (caducidad)" },
+              { "text": "No se almacena ni se inventaría." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el PDF marca como EXT la columna de implicancias y estrategias; por eso solo se transcriben los significados de cada característica."
+        }
+      ]
+    },
+    {
+      "id": "fm-10-3",
+      "number": "10.3",
+      "title": "Clasificación de los servicios",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lead": "Según el grado de mecanización:",
+          "text": "mecanizado (cajero), parcial (taxi) y de conocimiento humano (abogado)."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Según la participación:",
+          "text": "tarea instrumental, participación del cliente o mixto."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Según el prestador:",
+          "text": "público o privado."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Según la labor:",
+          "text": "básicos, transporte, financieros, reparación, asesoría, coaching/outsourcing, militares, asistencia, turismo y estética."
+        }
+      ]
+    },
+    {
+      "id": "fm-10-4",
+      "number": "10.4",
+      "title": "Las 7P de los servicios",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["P", "En servicios"],
+          "rows": [
+            [{ "header": true, "text": "Producto" }, { "text": "Actividades, especificaciones, control, tecnología, usos y valor." }],
+            [{ "header": true, "text": "Precio" }, { "text": "Valor por unidad de servicio." }],
+            [{ "header": true, "text": "Plaza" }, { "text": "Medio de interacción y entrega, físico o digital." }],
+            [{ "header": true, "text": "Promoción" }, { "text": "Publicidad, ofertas y pruebas." }],
+            [{ "header": true, "text": "Personas" }, { "text": "Empleados y su desempeño; capacitación y motivación." }],
+            [{ "header": true, "text": "Procesos" }, { "text": "Elementos y rutinas que afectan cómo se maneja el servicio; flujos eficientes." }],
+            [{ "header": true, "text": "Evidencia física" }, { "text": "Indicadores tangibles: local, uniformes, envase y recibo." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Las 7P son las 4P (Producto, Precio, Plaza y Promoción) más Personas, Procesos y Evidencia física."
+        }
+      ]
+    }
+  ]
+}

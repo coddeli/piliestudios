@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-7",
+  "cards": [
+    {
+      "id": "lt-7-1-01",
+      "sectionId": "lt-7-1",
+      "question": "¿Qué es el transporte fluvial y qué carga es la ideal para este modo?",
+      "answer": "Es el transporte sobre aguas interiores no marítimas (ríos, lagos y canales) con embarcaciones de al menos 50 TM; requiere navegabilidad. La carga ideal son los graneles (mineral de hierro, carbón, arena, cereales, oleaginosas, fertilizantes y químicos): baja relación valor/peso, poco sensibles al tiempo y con fletes unitarios muy bajos."
+    },
+    {
+      "id": "lt-7-1-02",
+      "sectionId": "lt-7-1",
+      "question": "¿Cómo se comparan los fletes y la eficiencia energética del transporte fluvial, ferroviario y carretero?",
+      "answer": "Tomando la hidrovía como 1,00, el ferrocarril cuesta 1,40 (+40%) y el camión 3,20 (+220%). En eficiencia, con 1 litro de gasoil 1 t se mueve 251 km por barcaza, 101 km por tren y 29 km por camión."
+    },
+    {
+      "id": "lt-7-1-03",
+      "sectionId": "lt-7-1",
+      "question": "¿Qué ventajas adicionales ofrece el transporte fluvial y qué barreras enfrenta en países en desarrollo?",
+      "answer": "Ventajas: no tiene congestión, presenta baja siniestralidad —por lo que es apto para cargas peligrosas— y no tiene riesgo de robo. Barreras en países en desarrollo: poca inversión, normativas débiles y falta de coordinación institucional."
+    },
+    {
+      "id": "lt-7-2-01",
+      "sectionId": "lt-7-2",
+      "question": "¿Cuáles son las principales cuencas fluviales del mundo y qué volumen anual mueve cada una?",
+      "answer": "EE.UU. (Misisipi, Ohio y Arkansas): alrededor de 600 Mt anuales. Europa (Rin, Danubio, Sena y Elba): alrededor de 550 Mt. China (Yangtsé, Perla, Amarillo y Gran Canal): más de 4.000 Mt."
+    },
+    {
+      "id": "lt-7-2-02",
+      "sectionId": "lt-7-2",
+      "question": "¿Qué particularidades presentan las vías fluviales de China, EE.UU., Europa y Brasil?",
+      "answer": "China: el 80% de la carga fluvial va por el Yangtsé y rinde 20 veces más TM-km que la UE. EE.UU.: los convoyes llegan a 40 barcazas (5×8) en el Bajo Misisipi, pero al norte de Saint Louis el límite es de 15 (3×5); mueve pocos contenedores porque sus ríos van de norte a sur y el flujo de contenedores va de este a oeste. Europa: el Rin canaliza el 50% de la carga de Rotterdam y el Volga tiene 3,6 m de calado para buques de 5.000 t. Brasil: tiene 60.000 km de vías (13.000 comerciales) y podría cuadruplicar su volumen."
+    },
+    {
+      "id": "lt-7-3-01",
+      "sectionId": "lt-7-3",
+      "question": "¿Qué lugar ocupa Sudamérica en la navegación fluvial mundial y qué ejes de interconexión se estudian?",
+      "answer": "Sudamérica tiene 110.000 km de vías navegables y 3 de las 24 mayores cuencas del mundo (Orinoco, Amazonas y Plata). El eje Orinoco–Amazonas–Paraguay-Paraná es el sistema de agua dulce continuo más extenso del mundo. El programa CAF “Los ríos nos unen” (1998) estudia interconectar Orinoco–Amazonas por el canal Casiquiare y Amazonas–Plata por los ríos Guaporé/Mamoré con el Paraguay."
+    },
+    {
+      "id": "lt-7-3-02",
+      "sectionId": "lt-7-3",
+      "question": "¿Qué es la Hidrovía Paraguay-Paraná, qué países la integran y cuál es su extensión?",
+      "answer": "Es un tratado de cinco países —Argentina, Bolivia, Brasil, Paraguay y Uruguay—. Tiene 3.442 km, desde Puerto Cáceres (Brasil) hasta Nueva Palmira (Uruguay)."
+    },
+    {
+      "id": "lt-7-4-01",
+      "sectionId": "lt-7-4",
+      "question": "¿Qué normas y organismos regulan la Hidrovía Paraguay-Paraná y en qué años surgen?",
+      "answer": "Tratado de la Cuenca del Plata (1969); CIH, Comité Intergubernamental y órgano político de coordinación (1989); Programa Alto Paraná (1989); Acuerdo de Santa Cruz de la Sierra (1992); Acuerdo de Transporte Fluvial (1995, con prórroga indefinida firmada en 2018); y CPTC (1989), que representa al sector armatorial privado."
+    },
+    {
+      "id": "lt-7-5-01",
+      "sectionId": "lt-7-5",
+      "question": "¿Qué calados tienen los distintos tramos de la Hidrovía Paraguay-Paraná?",
+      "answer": "Puerto Cáceres–Asunción (barcacero): 7 a 8 pies. Asunción–Confluencia–Santa Fe e Iguazú–Confluencia: 10 pies. Santa Fe–Puerto San Martín (fluviomarítimo): 25 pies. Puerto San Martín–Océano: 34 pies."
+    },
+    {
+      "id": "lt-7-5-02",
+      "sectionId": "lt-7-5",
+      "question": "¿Qué dimensiones tienen las barcazas Mississippi y Jumbo, y qué convoyes se arman en la hidrovía?",
+      "answer": "La barcaza Mississippi tiene 10,66 m de manga, 60 m de eslora y 1.500 t. La Jumbo ensanchada tiene 16,67 m de manga, 60 m de eslora y 2.500 t. Los convoyes son: Cáceres–Corumbá y Corumbá–Asunción 4×4 (16 barcazas); Asunción–Confluencia 5×4 (20); Alto Paraná–Confluencia de 16 a 42 barcazas (hasta 6×7)."
+    },
+    {
+      "id": "lt-7-5-03",
+      "sectionId": "lt-7-5",
+      "question": "¿Cuáles son los pasos críticos para los convoyes de la hidrovía y qué límites imponen?",
+      "answer": "El puente General Belgrano impone un máximo de 4×4. La esclusa de Yacyretá, de 220 × 25 m, obliga a fraccionar el convoy en 3×2."
+    },
+    {
+      "id": "lt-7-6-01",
+      "sectionId": "lt-7-6",
+      "question": "¿Cómo se compone la flota que opera entre Confluencia y Santa Fe y qué banderas predominan?",
+      "answer": "La flota tiene 140 remolcadores, 2.215 barcazas (1.900 de granel sólido, 290 de líquido y 25 portacontenedores) y 35 buques de ultramar. En barcazas predomina Paraguay con 74,2%, seguido por Bolivia con 12,6% y Argentina con 9,1%. En remolcadores, Paraguay 71%, Bolivia 13% y Argentina 11%."
+    },
+    {
+      "id": "lt-7-6-02",
+      "sectionId": "lt-7-6",
+      "question": "¿Cómo se distribuye la carga anual al norte de Santa Fe y en qué sentido predomina?",
+      "answer": "Sobre 22 Mt anuales: granos 11 Mt, líquidos 4,5 Mt, minerales 4 Mt, contenedores 2 Mt y varias 0,5 Mt. Predomina el sentido aguas abajo."
+    }
+  ]
+}

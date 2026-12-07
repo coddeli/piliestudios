@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-9",
+  "sections": {
+    "lt-9-1": {
+      "open": [
+        {
+          "id": "lt-p-9-1-o1",
+          "question": "Explique la evolución normativa de los pesos y dimensiones en Argentina, desde la Ley 24.449 hasta el Dto. 689/2026.",
+          "reference": "La Ley 24.449 y el Dto. 779/95 fijaron los límites en el Anexo R. Los Dtos. 27/2018 y 32/2018 introdujeron la escalabilidad y habilitaron los bitrenes, con peso total igual a la suma de la capacidad de los ejes hasta 75 t. El Dto. 196/2025 y la Res. 1196/25 reformaron el Anexo R y los tramos restringidos para bitrenes. El Dto. 689/2026 sustituyó el Anexo R y permite que la Secretaría de Transporte lo modifique y fije cronogramas sin nuevo decreto."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-9-1-m1",
+          "question": "¿Qué norma sustituyó el Anexo R en 2026?",
+          "options": [
+            "El Dto. 689/2026.",
+            "El Dto. 779/95.",
+            "El Dto. 27/2018.",
+            "La Res. 1196/25."
+          ],
+          "correctIndex": 0,
+          "explanation": "El Dto. 689/2026 sustituyó el Anexo R. El Dto. 779/95 lo había fijado originalmente, los Dtos. 27/2018 y 32/2018 habilitaron los bitrenes y la Res. 1196/25 fijó tramos restringidos."
+        }
+      ]
+    },
+    "lt-9-2": {
+      "open": [
+        {
+          "id": "lt-p-9-2-o1",
+          "question": "Explique por qué el peso por eje importa más que el peso total para el pavimento, qué es el PBTC y cómo se lee la nomenclatura S1-D2-D3.",
+          "reference": "El deterioro del pavimento depende del peso por eje, no del peso total. El PBTC es el peso bruto total combinado: tara (tractor + remolques) más carga útil. En la nomenclatura, S = ruedas simples y D = ruedas dobles; S1-D2-D3 significa eje delantero simple, tándem doble en el tractor y trídem en el semirremolque."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-9-2-m1",
+          "question": "¿Qué significa la configuración S1-D2-D3?",
+          "options": [
+            "Un eje simple, un tándem doble y un eje simple en el remolque.",
+            "Tres ejes simples en el tractor y un tándem en el remolque.",
+            "Eje delantero doble, tándem simple y trídem en el tractor.",
+            "Eje delantero simple, tándem doble en el tractor y trídem en el semirremolque."
+          ],
+          "correctIndex": 3,
+          "explanation": "S = ruedas simples y D = ruedas dobles. S1-D2-D3 es eje delantero simple, tándem doble en el tractor y trídem en el semirremolque."
+        }
+      ]
+    },
+    "lt-9-3": {
+      "open": [
+        {
+          "id": "lt-p-9-3-o1",
+          "question": "Explique los siete cambios del nuevo Anexo R (Dto. 689/2026), incluyendo dimensiones, combustibles alternativos, potencia-peso, seguridad activa y tolerancia de pesaje.",
+          "reference": "1) Dimensiones y tolerancias: tractor con semirremolque de 18,60 a 19,30 m; automovilera de 22 a 23 m; primera tolerancia dimensional del 1,5%. 2) Combustibles alternativos: semirremolque hasta 19,60 m y bitrén hasta 31,25 m; +1.000 kg en rígidos y +2.000 kg en tractores con eje delantero homologado de más de 8 t y suspensión neumática trasera. 3) Pesos por eje según suspensión: la neumática admite más. 4) Relación potencia-peso: 5,00 CV/t hasta 42 t; 6,00 de 45 a 55,5 t; 6,75 de 56,5 a 58 t y bitrenes; transición hasta el 31/12/2026 para tractores de 45 a 52,5 t. 5) Seguridad activa: ABS obligatorio en acoplados y semirremolques; EBS + ESC progresivos en 0 km (O3 y O4 exceptuadas del EBS, salvo bitrenes). 6) Tolerancia de pesaje: hasta 500 kg sobre el peso máximo de la combinación. 7) Nuevas configuraciones: rígido S1-S1-D1 (22,5 t); carretón S1-D2-D3 (49,5 t); semirremolque S1-D2-D1-D3 (57,2 t, neumática); acoplado S1-D2-D2-D2 (58 t, neumática en todos los tándems); en D1-D1-D1 se exige neumática y no se reconvierten usados."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-9-3-m1",
+          "question": "¿Qué relación potencia-peso se exige a los bitrenes?",
+          "options": [
+            "6,75 CV/t.",
+            "5,00 CV/t.",
+            "6,00 CV/t.",
+            "7,00 CV/t."
+          ],
+          "correctIndex": 0,
+          "explanation": "La relación es 5,00 CV/t hasta 42 t; 6,00 de 45 a 55,5 t; y 6,75 de 56,5 a 58 t y en bitrenes."
+        }
+      ]
+    },
+    "lt-9-4": {
+      "open": [
+        {
+          "id": "lt-p-9-4-o1",
+          "question": "Compare la suspensión mecánica y la neumática en las configuraciones de ejes simple, tándem y trídem, e indique qué configuración admite más peso.",
+          "reference": "Simple con ruedas individuales: 6,0 t mecánica y 6,3 t neumática. Simple con neumático superancho: 6,0 t mecánica (8,0 t en maquinaria especial) y 8,0 t neumática. Simple con ruedas dobles: 10,5 t y 11,0 t. Tándem doble con ruedas individuales: 10,0 t y 10,5 t. Tándem doble con ruedas dobles: 18,0 t y 18,9 t. Tándem doble con superancho + dobles: 15,0 t y 16,5 t. Trídem con ruedas dobles: 25,5 t y 26,8 t. La neumática siempre admite más peso; el trídem con ruedas dobles es la configuración de mayor peso."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-9-4-m1",
+          "question": "¿Cuánto admite un trídem con ruedas dobles y suspensión neumática?",
+          "options": [
+            "16,5 t.",
+            "25,5 t.",
+            "26,8 t.",
+            "18,9 t."
+          ],
+          "correctIndex": 2,
+          "explanation": "El trídem con ruedas dobles admite 25,5 t con mecánica y 26,8 t con neumática. Las otras cifras corresponden a tándems."
+        }
+      ]
+    },
+    "lt-9-5": {
+      "open": [
+        {
+          "id": "lt-p-9-5-o1",
+          "question": "Defina bitrén, compare las clases B0, B1, B2 y B3 y explique su circulación y eficiencia energética.",
+          "reference": "El bitrén es un vehículo articulado de un camión tractor y dos semirremolques unidos por una quinta rueda en el primero. B0: S1-D2-D2-D2, 20,50 m (21,50 m alternativo), 60 t y 6,75 CV/t. B1: S1-D2-D2-D2, 22,40 m (23,40 m alternativo), 60 t. B2: S1-D2-D3-D3, 22,40 a 25,50 m (26,50 m alternativo), 75 t. B3: S1-D2-D3-D3, 25,50 a 30,25 m (31,25 m alternativo), 75 t. Circulan libremente por la Red Vial Nacional, salvo tramos restringidos por geometría riesgosa o curvas cerradas (Res. 1196/25), que requieren permiso previo; un puente con límite de carga no es tramo restringido si el bitrén no supera su capacidad. En eficiencia, un camión de 30 t consume 0,0117 l/t·km y un bitrén de 52 t consume 0,0077 l/t·km, más de un tercio menos; el bitrén de 75 t mejora un 20% la carga útil por litro frente al semirremolque de 45 t."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-9-5-m1",
+          "question": "¿Qué PBTC tiene un bitrén de clase B2?",
+          "options": [
+            "60 t.",
+            "45 t.",
+            "52 t.",
+            "75 t."
+          ],
+          "correctIndex": 3,
+          "explanation": "Las clases B2 y B3 tienen un PBTC de 75 t; B0 y B1 tienen 60 t. Las cifras de 52 t y 45 t corresponden a los ejemplos de eficiencia, no a clases de bitrén."
+        }
+      ]
+    },
+    "lt-9-6": {
+      "open": [
+        {
+          "id": "lt-p-9-6-o1",
+          "question": "Describa los principales equipos carreteros y explique para qué carga se usa cada uno.",
+          "reference": "Camión con acoplado: largo máximo 20,50 m y plataforma de 9,60 m (10,50 m solo en acoplados de 4 ejes). Furgón: carrocería cerrada. Sider: lona deslizable para carga lateral rápida. Playo: con o sin barandas, para paletizada o contenedores. Cisterna: graneles líquidos; las de aluminio llevan hasta 36,7 t por menor tara (+7%). Tolva: graneles agrícolas o minerales. Carretón o cama baja: maquinaria pesada (hasta 22,40 m). Automovilera (cigüeña): vehículos (hasta 23,00 m). Cañero: caña de azúcar en el NOA. Portacontenedor: twist-locks para 20' y 40' o isotanques. Refrigerado: unidad de frío hasta −20 °C con monitoreo satelital."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-9-6-m1",
+          "question": "¿Cuánto pueden transportar las cisternas de aluminio gracias a su menor tara?",
+          "options": [
+            "Hasta 36,7 t.",
+            "Hasta 26,8 t.",
+            "Hasta 22,4 t.",
+            "Hasta 20,5 t."
+          ],
+          "correctIndex": 0,
+          "explanation": "Las cisternas de aluminio llevan hasta 36,7 t por menor tara, un 7% más. Las otras cifras corresponden a pesos de ejes, largos de carretón y largo de camión con acoplado."
+        }
+      ]
+    },
+    "lt-9-7": {
+      "open": [
+        {
+          "id": "lt-p-9-7-o1",
+          "question": "Explique la regla de oro de la sujeción de carga y qué método corresponde a carga paletizada, contenedores, maquinaria, tuberías y vehículos en RO-RO.",
+          "reference": "La regla de oro es que el método de trincaje se elige según la carga, no al revés. Paletizada: cintas, cinchas o barras de bloqueo. Contenedores o furgones: cintas con sacos de estiba. Flat rack o maquinaria: cadenas pesadas, correas de alta tensión y barras de bloqueo. Tuberías: cuñas de madera en la base y cintas. Vehículos en RO-RO: cintas fijadas a las ruedas y calzos."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-9-7-m1",
+          "question": "¿Cómo se sujetan los vehículos en RO-RO?",
+          "options": [
+            "Con sacos de estiba y cintas.",
+            "Con cadenas pesadas y barras de bloqueo.",
+            "Con cuñas de madera en la base y cintas.",
+            "Con cintas fijadas a las ruedas y calzos."
+          ],
+          "correctIndex": 3,
+          "explanation": "Los vehículos en RO-RO se sujetan con cintas fijadas a las ruedas y calzos. Las cuñas y cintas son para tuberías; cadenas y barras para maquinaria; sacos de estiba para contenedores o furgones."
+        }
+      ]
+    },
+    "lt-9-8": {
+      "open": [
+        {
+          "id": "lt-p-9-8-o1",
+          "question": "Explique las ventajas y desventajas del transporte carretero internacional, qué exige el Convenio ATIT y qué documentos son la CRT y el MIC/DTA.",
+          "reference": "Ventajas: puerta a puerta, flexibilidad de ruta y rapidez a corta y mediana distancia (hasta 500 km en 2 a 3 días). Desventajas: menos capacidad que barco o tren, mayor costo por tonelada en largas distancias y congestión urbana. El Convenio ATIT (ALADI) integra Argentina, Bolivia, Brasil, Chile, Paraguay, Perú y Uruguay y exige seguro de responsabilidad civil y de contrato, representante legal en destino, inspección técnica vehicular y cumplimiento de la norma de pesos del país (en Argentina, Anexo R). La CRT es el contrato de transporte entre cargador y transportista; prueba que recibió la mercadería, funciona como factura del flete y puede ser nominativa, a la orden o al portador. El MIC/DTA es el documento aduanero único y bilingüe que reúne los datos de todas las CRT de la unidad; tiene cinco vías: partida, salida del país exportador, entrada al importador, destino final y transportista."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-9-8-m1",
+          "question": "¿Cuántas vías tiene el MIC/DTA?",
+          "options": [
+            "Cuatro.",
+            "Cinco.",
+            "Tres.",
+            "Seis."
+          ],
+          "correctIndex": 1,
+          "explanation": "El MIC/DTA tiene cinco vías: 1) partida, 2) salida del país exportador, 3) entrada al importador, 4) destino final y 5) transportista."
+        }
+      ]
+    }
+  }
+}

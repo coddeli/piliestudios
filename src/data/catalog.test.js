@@ -52,13 +52,27 @@ function assertNoHtml(value, location) {
   }
 }
 
-test("el catálogo declara solo Administración y usa la versión de esquema admitida", () => {
+test("el catálogo declara las materias y usa la versión de esquema admitida", () => {
   assert.equal(catalog.schemaVersion, 1);
-  assert.deepEqual(catalog.subjects.map((item) => item.id), ["administracion"]);
+  assert.deepEqual(catalog.subjects.map((item) => item.id), [
+    "administracion",
+    "logistica-y-transporte",
+    "fundamentos-de-marketing",
+  ]);
   assert.equal(catalog.subjects[0].metadata, "administracion/subject.json");
+  assert.equal(catalog.subjects[1].metadata, "logistica-y-transporte/subject.json");
+  assert.equal(catalog.subjects[2].metadata, "fundamentos-de-marketing/subject.json");
   assert.equal(subject.schemaVersion, 1);
   assert.equal(subject.id, "administracion");
   assert.deepEqual(subject.units.map((unit) => unit.id), ["unit-1", "unit-2", "unit-3", "unit-4"]);
+  assert.deepEqual(
+    catalog.subjects.map((entry) => readJson(entry.metadata).source),
+    [
+      "Resumen_Administracion_Unidades_1_a_3.pdf y Resumen_Administracion_Unidad_4.pdf",
+      "Resumen_Logistica_y_Transporte.pdf",
+      "Resumen Maestro Fundamentos de Marketing.pdf",
+    ],
+  );
   unitContents.forEach((content, index) => {
     assert.equal(content.schemaVersion, 1);
     assert.equal(content.unitId, subject.units[index].id);

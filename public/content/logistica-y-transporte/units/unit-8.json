@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-8",
+  "sections": [
+    {
+      "id": "lt-8-1",
+      "number": "8.1",
+      "title": "Importancia, ventajas y limitaciones",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "El transporte aéreo representa menos del 1% del volumen del comercio mundial, pero el 35% del valor. No compite en volumen sino en tiempo y resguardo de valor crítico."
+        },
+        {
+          "type": "table",
+          "columns": ["Ventajas", "Limitaciones"],
+          "rows": [
+            [
+              { "text": "Rapidez y puntualidad; menor siniestralidad (menos prima de seguro, embalaje más liviano); ahorro financiero por menos stock y capital inmovilizado." },
+              { "text": "Alto costo por kg; capacidad limitada por peso, volumen y puertas de bodega; depende del clima y del precio del combustible." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-8-2",
+      "number": "8.2",
+      "title": "Cargas críticas y organismos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cargas críticas: perecederos (salmón chileno), farmacéuticos (cadena de frío), electrónicos y repuestos de urgencia (AOG, Aircraft On Ground)."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "IATA", "text": "nace en La Haya (1919) y se refunda en 1945; agrupa a las aerolíneas. Estandariza la guía aérea (AWB), las tarifas (TACT), las mercancías peligrosas (DGR) y la compensación de pagos. Áreas de tráfico: TC1 América, TC2 Europa, África y Medio Oriente, TC3 Asia y Oceanía." },
+            { "term": "OACI / ICAO", "text": "depende de la ONU; normativa técnica global (Anexo 18 de mercancías peligrosas). 8 regiones: AFI, ASIA/PAC, CAR, EUR, MID, NAM, NAT, SAM." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-8-3",
+      "number": "8.3",
+      "title": "Modelos de comercialización",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Modelo", "Descripción"],
+          "rows": [
+            [
+              { "header": true, "text": "Línea regular" },
+              { "text": "Itinerarios fijos en red Hub & Spoke; usa bodegas de aviones de pasajeros (belly cargo) y cargueros puros." }
+            ],
+            [
+              { "header": true, "text": "Chárter" },
+              { "text": "Avión entero o parte, punto a punto; para cargas sobredimensionadas o urgencias. Máxima flexibilidad, mayor costo." }
+            ],
+            [
+              { "header": true, "text": "Integradores" },
+              { "text": "Puerta a puerta con flota, infraestructura y red propias (FedEx, UPS, DHL)." }
+            ],
+            [
+              { "header": true, "text": "Agente de carga (forwarder)" },
+              { "text": "Interviene en cerca del 80% de los envíos; consolida cargas para negociar espacio a precio mayorista." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-8-4",
+      "number": "8.4",
+      "title": "Peso tasable y TACT",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Peso volumétrico:",
+          "text": "largo × ancho × alto (cm) ÷ 6.000. Relación IATA 1:6 (1 m³ = 166,7 kg). Se cobra el mayor entre el peso real y el volumétrico (peso tasable)."
+        },
+        {
+          "type": "table",
+          "columns": ["Caso", "Cálculo", "Se factura"],
+          "rows": [
+            [
+              { "text": "Electrónica 100 × 80 × 60 cm, 50 kg reales" },
+              { "text": "480.000 ÷ 6.000 = 80 kg" },
+              { "text": "80 kg (manda el volumen)" }
+            ],
+            [
+              { "text": "Repuesto 40 × 30 × 30 cm, 35 kg reales" },
+              { "text": "36.000 ÷ 6.000 = 6 kg" },
+              { "text": "35 kg (manda el peso real)" }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "TACT (The Air Cargo Tariff): publicación de IATA, tarifa de referencia del mercado."
+        }
+      ]
+    },
+    {
+      "id": "lt-8-5",
+      "number": "8.5",
+      "title": "Guía aérea (AWB)",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Naturaleza", "text": "contrato de transporte y recibo de la mercancía. No es negociable ni título de propiedad (a diferencia del B/L marítimo)." },
+            { "term": "Número", "text": "prefijo de aerolínea (3 dígitos) + serie (7) + dígito de control (resto de dividir por 7)." },
+            { "term": "Originales", "text": "1 verde: transportista; 2 rosa: consignatario; 3 azul: expedidor. e-AWB: formato electrónico IATA (Cargo-IMP)." },
+            { "term": "Consolidación", "text": "MAWB la emite la aerolínea al forwarder; HAWB la emite el forwarder a cada cliente." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-8-6",
+      "number": "8.6",
+      "title": "Aeronaves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Clasificación: aeróstatos (más livianos que el aire) y aerodinos (más pesados: aviones, helicópteros, drones)."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Flota mundial", "text": "92% mixtos y 8% cargueros puros." },
+            { "term": "Mixtas", "text": "pasajeros arriba y carga en bodega inferior (A320, A330, B737, B777)." },
+            { "term": "Combi", "text": "pasajeros y carga en cubierta principal." },
+            { "term": "Convertibles / quick change", "text": "pasan de pasaje a carga rápidamente." },
+            { "term": "Cargueros puros", "text": "más de 100 t; B747-400 ERF, B767-300F." },
+            { "term": "Super-transportes", "text": "cargas indivisibles: Beluga, Antonov AN-124 y AN-225." },
+            { "term": "Drones / VANT", "text": "última milla, zonas aisladas, suministros médicos." }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Aeronave", "MTOW"],
+          "rows": [
+            [{ "header": true, "text": "Boeing 737" }, { "text": "49,2 t" }],
+            [{ "header": true, "text": "Airbus A320" }, { "text": "78 t" }],
+            [{ "header": true, "text": "A300 Beluga" }, { "text": "155 t" }],
+            [{ "header": true, "text": "A340-200" }, { "text": "275 t" }],
+            [{ "header": true, "text": "B747-200SF" }, { "text": "378 t" }],
+            [{ "header": true, "text": "B747-400" }, { "text": "397 t" }],
+            [{ "header": true, "text": "Antonov AN-124" }, { "text": "405 t" }],
+            [{ "header": true, "text": "Antonov AN-225" }, { "text": "640 t" }]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-8-7",
+      "number": "8.7",
+      "title": "ULD, embalaje y mercancías peligrosas",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "ULD (Unit Load Device):",
+          "text": "contenedor o pallet con red, certificado como parte estructural del avión. Código de 3 letras: 1.ª tipo (A = contenedor, P = pallet), 2.ª dimensiones de la base, 3.ª contorno o compatibilidad con el fuselaje."
+        },
+        {
+          "type": "table",
+          "columns": ["ULD", "Descripción"],
+          "rows": [
+            [{ "header": true, "text": "AKE (LD3)" }, { "text": "Bodega inferior; base 156 × 153 cm, alto 163 cm, 4,3 m³, 1.588 kg." }],
+            [{ "header": true, "text": "ALF (LD6)" }, { "text": "Bodega inferior; 406 cm de ancho, 8,9 m³, 3.175 kg." }],
+            [{ "header": true, "text": "PMC / P6P" }, { "text": "Pallet metálico con red, 318 × 244 cm, hasta 6.804 kg." }],
+            [{ "header": true, "text": "AMJ" }, { "text": "Contenedor alto de cubierta principal, 318 × 244 × 244 cm, unos 17 m³, 6.804 kg." }],
+            [{ "header": true, "text": "PGA" }, { "text": "Pallet heavy duty, 605,8 × 243,8 cm, tara 540 kg, 11.300 kg." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Embalaje: resiste cambios de presión y temperatura y vibraciones; madera con NIMF 15. Etiquetas: \"Este lado arriba\", \"Frágil\", \"Perecedero\", \"Animales vivos\", \"Material magnetizado\" y CAO (Cargo Aircraft Only)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mercancías peligrosas (DGR + Anexo 18): 9 clases: 1 explosivos, 2 gases, 3 líquidos inflamables, 4 sólidos inflamables, 5 comburentes y peróxidos, 6 tóxicas e infecciosas, 7 radiactivas, 8 corrosivos, 9 misceláneos (por ejemplo, baterías de litio). Documentos: declaración del expedidor y NOTOC al comandante."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ground handling: dollies, tractores, cintas, cargadores de tijera (Commander) y ETV. La hoja de centrado (weight & balance) posiciona los ULD respetando el payload y el CoG."
+        }
+      ]
+    },
+    {
+      "id": "lt-8-8",
+      "number": "8.8",
+      "title": "Libertades del aire",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Convenio de Chicago (1944): cada Estado tiene soberanía exclusiva y absoluta sobre su espacio aéreo. Las libertades son los derechos que los Estados se conceden para superar esas barreras."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "text": "1.ª y 2.ª: técnicas; aceptación casi universal por el Acuerdo de Tránsito (1944)." },
+            { "text": "3.ª a 5.ª: comerciales; se negocian en acuerdos bilaterales o regionales." },
+            { "text": "6.ª a 9.ª: nuevas; no figuran en Chicago; surgen de la práctica y de acuerdos de cielos abiertos." }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Libertad", "Derecho", "Ejemplo"],
+          "rows": [
+            [{ "header": true, "text": "1.ª Sobrevuelo" }, { "text": "Cruzar un país extranjero sin aterrizar." }, { "text": "Iberia a Buenos Aires sobrevuela Brasil." }],
+            [{ "header": true, "text": "2.ª Escala técnica" }, { "text": "Aterrizar solo por combustible o emergencia, sin tráfico comercial." }, { "text": "La misma aeronave carga combustible en São Paulo." }],
+            [{ "header": true, "text": "3.ª Salida" }, { "text": "Desembarcar en B lo embarcado en A." }, { "text": "Iberia lleva pasajeros de Madrid a Ciudad de México." }],
+            [{ "header": true, "text": "4.ª Retorno" }, { "text": "Embarcar en B con destino a A." }, { "text": "Iberia trae pasajeros de México a Madrid." }],
+            [{ "header": true, "text": "5.ª Más allá" }, { "text": "Tráfico entre B y C en una ruta que empieza o termina en A." }, { "text": "Madrid, México y Miami: embarca en México y desembarca en EE.UU." }],
+            [{ "header": true, "text": "6.ª Vía hub propio" }, { "text": "Transportar entre B y C con escala en A (una 4.ª más una 3.ª)." }, { "text": "American Airlines: Madrid, Miami y Toronto." }],
+            [{ "header": true, "text": "7.ª Base en el exterior" }, { "text": "Vuelos entre B y C sin tocar A." }, { "text": "Air France: Nueva York y Tokio." }],
+            [{ "header": true, "text": "8.ª Cabotaje consecutivo" }, { "text": "Cabotaje en B como extensión de un vuelo internacional de A." }, { "text": "Air Canada: Toronto, Londres y Edimburgo (con pasajeros locales Londres–Edimburgo)." }],
+            [{ "header": true, "text": "9.ª Cabotaje autónomo" }, { "text": "Vuelos domésticos en B sin conexión con A." }, { "text": "Air Canada entre Manchester y Glasgow." }]
+          ]
+        }
+      ]
+    }
+  ]
+}

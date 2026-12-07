@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-6",
+  "sections": {
+    "fm-6-1": {
+      "open": [
+        {
+          "id": "fm-p-6-1-o1",
+          "question": "Clasifique los siguientes elementos de un hotel en los niveles de producto de Kotler: la cama, la marca, la garantía de reserva y el servicio de posventa. Explique la diferencia entre producto tangible y producto aumentado.",
+          "reference": "La cama corresponde al beneficio básico; la marca, al producto tangible, junto con calidad, envase, estilo y diseño; la garantía de reserva y el servicio de posventa corresponden al producto aumentado, junto con instalación, entrega y financiación. El producto tangible es el conjunto de atributos que materializan el beneficio; el aumentado agrega servicios y beneficios adicionales alrededor del producto."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-6-1-m1",
+          "question": "¿A qué nivel del producto de Kotler corresponden la garantía, la instalación y la financiación?",
+          "options": [
+            "Al producto genérico.",
+            "Al beneficio básico.",
+            "Al producto aumentado.",
+            "Al producto tangible."
+          ],
+          "correctIndex": 2,
+          "explanation": "El producto aumentado incluye posventa, garantía, instalación, entrega y financiación. El beneficio básico es la necesidad que se satisface y el tangible son los atributos como calidad, marca y envase."
+        }
+      ]
+    },
+    "fm-6-2": {
+      "open": [
+        {
+          "id": "fm-p-6-2-o1",
+          "question": "Una empresa lanza una nueva variedad de galletitas con la misma marca y, más tarde, incorpora un producto entre los extremos de su línea. Identifique cada decisión y explique la diferencia entre amplitud, longitud y profundidad de la mezcla.",
+          "reference": "La nueva variedad es una extensión de línea: una nueva variedad en la misma categoría y marca, con menor costo de lanzamiento aunque puede no ampliar la demanda. El producto incorporado entre los extremos es un relleno. La amplitud es el número de líneas; la longitud, el total de artículos de la mezcla; y la profundidad, las variantes, modelos o tamaños de cada línea o producto. La consistencia es la relación entre líneas."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-6-2-m1",
+          "question": "¿Qué dimensión de la mezcla de productos mide el número de líneas?",
+          "options": [
+            "La consistencia.",
+            "La profundidad.",
+            "La longitud.",
+            "La amplitud."
+          ],
+          "correctIndex": 3,
+          "explanation": "La amplitud es el número de líneas; la longitud es el total de artículos; la profundidad son las variantes de cada producto y la consistencia la relación entre líneas."
+        }
+      ]
+    },
+    "fm-6-3": {
+      "open": [
+        {
+          "id": "fm-p-6-3-o1",
+          "question": "Un mismo notebook puede ser un producto de consumo o industrial. Explique de qué depende y clasifíquelo según la durabilidad y el esfuerzo de compra.",
+          "reference": "Depende del comprador: es de consumo si lo compra el consumidor final y industrial si lo compra una organización para procesar, operar o revender. Según la durabilidad es un producto duradero. Según el esfuerzo de compra, para un consumidor puede ser de compra esporádica o de comparación; para una empresa, la clasificación depende de si es una compra rutinaria o una primera compra con mayor análisis."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-6-3-m1",
+          "question": "¿Qué producto se caracteriza por ser único, de prestigio y exigir un gran esfuerzo de compra?",
+          "options": [
+            "El producto de especialidad.",
+            "El producto de conveniencia.",
+            "El producto de compra esporádica.",
+            "El producto no buscado."
+          ],
+          "correctIndex": 0,
+          "explanation": "El producto de especialidad es único, de prestigio y exige gran esfuerzo. El de conveniencia es frecuente, el de compra esporádica se compara y el no buscado no se busca activamente."
+        }
+      ]
+    },
+    "fm-6-4": {
+      "open": [
+        {
+          "id": "fm-p-6-4-o1",
+          "question": "Una empresa con una marca principal quiere atender un segmento de precio más bajo sin dañar su marca. ¿Qué estrategia de marca le conviene y por qué? Explique también qué es una marca del distribuidor.",
+          "reference": "Le conviene una estrategia de segundas marcas: son marcas de empresas que tienen una marca principal y sirven para segmentar o ampliar el mercado sin canibalizar la principal. La marca del distribuidor es propiedad del distribuidor; son las llamadas marcas blancas. Otras estrategias son única (la misma para todo), múltiples (una por producto), alianza (marcas complementarias) y vertical (el producto es el concepto de la tienda)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-6-4-m1",
+          "question": "¿Qué son las marcas blancas?",
+          "options": [
+            "Marcas propiedad del distribuidor.",
+            "Marcas de una alianza entre competidores.",
+            "Marcas únicas para todos los productos.",
+            "Marcas de empresas sin marca principal."
+          ],
+          "correctIndex": 0,
+          "explanation": "Las marcas blancas son marcas del distribuidor. La marca única es la misma para todo, la múltiple es una por producto y la de alianza reúne marcas complementarias."
+        }
+      ]
+    },
+    "fm-6-5": {
+      "open": [
+        {
+          "id": "fm-p-6-5-o1",
+          "question": "Distinga identidad, imagen y posicionamiento. Luego aplique dos bases de posicionamiento a una marca de yogurt.",
+          "reference": "La identidad es lo que la marca aspira a ser; la imagen es la representación mental actual; el posicionamiento es el lugar frente a los competidores o el lugar ideal. Las bases de posicionamiento son características, beneficios, ocasiones, otro producto, usuario y disociación. Un yogurt puede posicionarse por beneficio (salud digestiva) o por usuario (deportistas), entre otras bases."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-6-5-m1",
+          "question": "¿Qué es la identidad de marca?",
+          "options": [
+            "Lo que la marca aspira a ser.",
+            "El lugar que ocupa frente a los competidores.",
+            "El precio que fija en el mercado.",
+            "Cómo la ven actualmente los consumidores."
+          ],
+          "correctIndex": 0,
+          "explanation": "La identidad es lo que la marca aspira a ser; la imagen es la representación mental actual y el posicionamiento el lugar frente a los competidores o el lugar ideal."
+        }
+      ]
+    },
+    "fm-6-6": {
+      "open": [
+        {
+          "id": "fm-p-6-6-o1",
+          "question": "Ordene las ocho etapas del desarrollo de un nuevo producto y clasifique según Booz, Allen & Hamilton los siguientes casos: un producto que no existía en el mundo y una mejora de un producto existente.",
+          "reference": "Las etapas son: 1) generación de ideas; 2) selección; 3) concepto; 4) estrategia comercial; 5) desarrollo (prototipo); 6) test de producto; 7) test de mercado; 8) lanzamiento. Un producto que no existía en el mundo es “nuevo para el mundo”; una mejora de un producto existente es una “mejora”. Las otras categorías de Booz, Allen & Hamilton son nuevas líneas, adiciones, reposicionamientos y menor costo."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-6-6-m1",
+          "question": "¿Qué etapa sigue inmediatamente al concepto en el desarrollo de un nuevo producto?",
+          "options": [
+            "La generación de ideas.",
+            "La estrategia comercial.",
+            "El lanzamiento.",
+            "El test de mercado."
+          ],
+          "correctIndex": 1,
+          "explanation": "El orden es generación de ideas, selección, concepto, estrategia comercial, desarrollo, test de producto, test de mercado y lanzamiento."
+        }
+      ]
+    },
+    "fm-6-7": {
+      "open": [
+        {
+          "id": "fm-p-6-7-o1",
+          "question": "Distinga difusión de adopción y explique los cinco factores que determinan la velocidad de adopción. ¿Qué categoría de adoptantes representa el 16% y cuál el 34%?",
+          "reference": "La difusión es el proceso de comunicación y aceptación en el mercado a lo largo del tiempo; la adopción es la decisión individual de aceptar el producto, por primera compra o repetición. La velocidad depende de la ventaja relativa, la compatibilidad, la complejidad (frena), la divisibilidad o posibilidad de prueba y la comunicabilidad. El 16% corresponde a los rezagados, tradicionalistas; el 34% corresponde a la primera mayoría (cautelosos) y también a la última mayoría (adoptan cuando el producto está muy difundido)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-6-7-m1",
+          "question": "¿Qué factor frena la velocidad de adopción de un producto?",
+          "options": [
+            "La posibilidad de prueba.",
+            "La compatibilidad.",
+            "La ventaja relativa.",
+            "La complejidad."
+          ],
+          "correctIndex": 3,
+          "explanation": "La complejidad frena la adopción. La ventaja relativa, la compatibilidad, la divisibilidad o posibilidad de prueba y la comunicabilidad la favorecen."
+        }
+      ]
+    },
+    "fm-6-8": {
+      "open": [
+        {
+          "id": "fm-p-6-8-o1",
+          "question": "Una marca tiene ventas estancadas, competencia intensa y presión sobre las utilidades. ¿En qué etapa del CVP está y qué ocurre con las ventas? Luego explique la curva de experiencia.",
+          "reference": "Está en madurez: las ventas alcanzan su máximo y se estancan, hay presión sobre las utilidades y competencia intensa. El CVP se aplica a una clase, una forma o una marca. La curva de experiencia es la reducción del costo unitario a medida que se acumula producción, lo que genera una ventaja en precio."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-6-8-m1",
+          "question": "¿Qué caracteriza a la etapa de madurez del ciclo de vida del producto?",
+          "options": [
+            "Ventas lentas y ausencia de utilidades.",
+            "Ventas máximas que se estancan y competencia intensa.",
+            "Caída de ventas y salida de competidores.",
+            "Ventas en rápido crecimiento y aumento de utilidades."
+          ],
+          "correctIndex": 1,
+          "explanation": "En madurez las ventas alcanzan su máximo y se estancan, con presión sobre las utilidades y competencia intensa. El crecimiento rápido corresponde a crecimiento y la caída al declive."
+        }
+      ]
+    }
+  }
+}

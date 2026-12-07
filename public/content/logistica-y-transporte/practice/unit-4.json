@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-4",
+  "sections": {
+    "lt-4-1": {
+      "open": [
+        {
+          "id": "lt-p-4-1-o1",
+          "question": "Explique los elementos del ecosistema de transporte y aclare la inconsistencia de la fuente entre “4 componentes” y los elementos enumerados.",
+          "reference": "La fuente titula “Ecosistema de transporte: 4 componentes”, pero enumera seis: nodos (tecnologías de transporte), redes (sistema de ubicaciones enlazadas), infraestructura (rutas, canales, terminales y puertos), flujos (movimiento de personas, cargas e información), patrón de hinterland (área de influencia del puerto) y patrón jerárquico (estructura de la cadena de suministro)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-4-1-m1",
+          "question": "¿Cuál de los siguientes NO es uno de los elementos del ecosistema de transporte enumerados en el apunte?",
+          "options": [
+            "Patrón de costos.",
+            "Nodos.",
+            "Redes.",
+            "Patrón de hinterland."
+          ],
+          "correctIndex": 0,
+          "explanation": "Los elementos enumerados son nodos, redes, infraestructura, flujos, patrón de hinterland y patrón jerárquico. “Patrón de costos” no figura."
+        }
+      ]
+    },
+    "lt-4-2": {
+      "open": [
+        {
+          "id": "lt-p-4-2-o1",
+          "question": "Distinga la logística de la logística internacional y explique por qué esta última debe optimizar tiempo y costos.",
+          "reference": "La logística planea, lleva a cabo y controla el flujo y almacenamiento eficiente y efectivo de bienes, servicios e información desde el origen hasta el consumo, para satisfacer a los clientes. La logística internacional aplica ese arte de arbitrar flujos y modos a través de infraestructuras globales para superar fricciones territoriales, con un patrón jerárquico que exige optimizar tiempo y costos frente a las presiones ambientales."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-4-2-m1",
+          "question": "¿Qué flujo controla la logística según la definición del apunte?",
+          "options": [
+            "Bienes, servicios e información, desde el origen hasta el consumo.",
+            "Solamente el transporte marítimo internacional.",
+            "Solamente la compraventa de buques.",
+            "Solamente el control aduanero en frontera."
+          ],
+          "correctIndex": 0,
+          "explanation": "La logística planea, lleva a cabo y controla el flujo y almacenamiento de bienes, servicios e información desde el origen hasta el consumo, para satisfacer a los clientes."
+        }
+      ]
+    },
+    "lt-4-3": {
+      "open": [
+        {
+          "id": "lt-p-4-3-o1",
+          "question": "Una empresa confunde su cadena de abastecimiento con su cadena de suministro y no mide el tiempo total. Explique la diferencia entre ambos conceptos y el objetivo del SCM.",
+          "reference": "El SCM planifica, controla e implementa el flujo y almacenamiento de bienes, servicios e información desde el origen hasta el consumo. La cadena de abastecimiento coordina sistemáticamente desde el proveedor del proveedor hasta el cliente del cliente. La cadena de suministro es el conjunto de empresas integradas que buscan colocar los productos correctos, en las cantidades exactas, en el lugar, tiempo y forma, con flujo constante de información, producción y fondos. El objetivo del SCM es comprimir el tiempo total para eliminar los retrasos que suman costo sin aportar valor al cliente."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-4-3-m1",
+          "question": "¿Cuál es el objetivo del SCM según el apunte?",
+          "options": [
+            "Comprimir el tiempo total para eliminar retrasos que suman costo sin aportar valor.",
+            "Maximizar el inventario en cada eslabón de la cadena.",
+            "Reducir la cantidad de proveedores a uno solo.",
+            "Aumentar la cantidad de modos de transporte utilizados."
+          ],
+          "correctIndex": 0,
+          "explanation": "El objetivo del SCM es comprimir el tiempo total para eliminar los retrasos que suman costo sin aportar valor al cliente."
+        }
+      ]
+    },
+    "lt-4-4": {
+      "open": [
+        {
+          "id": "lt-p-4-4-o1",
+          "question": "Explique los componentes del Sistema de Información Logístico y qué gestiona cada macroproceso: SRM, ISCM y CRM.",
+          "reference": "El SIL tiene cuatro componentes: proceso de pedidos, sistema de análisis, soporte de decisiones e informes y salidas. SRM gestiona integralmente a los proveedores y la colaboración (negociación, entorno colaborativo y mitigación de riesgos). ISCM gestiona la cadena interna y orquesta los procesos (planificación estratégica, estrategia de operaciones, planificación de demanda y monitoreo y control). CRM gestiona la vinculación y satisfacción del cliente final (valor individual, sistemas de información y control de pedidos)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-4-4-m1",
+          "question": "¿Qué macroproceso se ocupa de la gestión integral de los proveedores?",
+          "options": [
+            "SRM.",
+            "ISCM.",
+            "CRM.",
+            "SIL."
+          ],
+          "correctIndex": 0,
+          "explanation": "SRM (Supply Relationship Management) gestiona integralmente a los proveedores y la colaboración con ellos. ISCM gestiona la cadena interna y CRM al cliente final; SIL es el sistema de información logístico."
+        }
+      ]
+    },
+    "lt-4-5": {
+      "open": [
+        {
+          "id": "lt-p-4-5-o1",
+          "question": "Distinga transporte multimodal de intermodal y explique quién coordina en cada caso.",
+          "reference": "En el multimodal hay varios modos coordinados por un único operador logístico en busca de eficiencia. En el intermodal se usan más de un modo, pero uno es el principal y el resto son accesorios."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-4-5-m1",
+          "question": "En el transporte intermodal, ¿cómo se organizan los modos?",
+          "options": [
+            "Todos los modos tienen el mismo peso y no hay principal.",
+            "Uno es el principal y los demás son accesorios.",
+            "Se usa un solo modo durante todo el trayecto.",
+            "Un único operador logístico coordina todos los modos."
+          ],
+          "correctIndex": 1,
+          "explanation": "El intermodal usa más de un modo, pero uno es el principal y el resto accesorios. La coordinación por un único operador logístico caracteriza al multimodal."
+        }
+      ]
+    },
+    "lt-4-6": {
+      "open": [
+        {
+          "id": "lt-p-4-6-o1",
+          "question": "Clasifique estas dos operaciones: (a) una naviera compra una terminal portuaria; (b) dos navieras competidoras se fusionan. Justifique.",
+          "reference": "(a) Es integración vertical: la empresa toma el control de una etapa consecutiva de la misma cadena de suministro. (b) Es integración horizontal: se expande adquiriendo, fusionándose o aliándose con competidores del mismo nivel o eslabón."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-4-6-m1",
+          "question": "¿Qué tipo de integración se produce entre empresas competidoras del mismo nivel de la cadena?",
+          "options": [
+            "Integración horizontal.",
+            "Integración vertical.",
+            "Integración multimodal.",
+            "Integración intermodal."
+          ],
+          "correctIndex": 0,
+          "explanation": "La integración horizontal se da entre competidores del mismo nivel. La vertical controla etapas consecutivas de la misma cadena."
+        }
+      ]
+    },
+    "lt-4-7": {
+      "open": [
+        {
+          "id": "lt-p-4-7-o1",
+          "question": "Compare CFR y CIF en cuanto a flete, seguro y transmisión del riesgo. Luego explique qué distingue a DAP, DPU y DDP.",
+          "reference": "En CFR el vendedor entrega la mercadería a bordo del buque en origen y paga el flete hasta destino; el riesgo pasa al comprador apenas la carga toca el barco en origen. CIF es idéntico, pero el vendedor además contrata y paga el seguro marítimo. En DAP el vendedor asume transporte y riesgo hasta destino, sin descargar. En DPU entrega y descarga en destino, con máximo control logístico. En DDP entrega con aduanas de importación pagadas, con máxima obligación para el vendedor."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-4-7-m1",
+          "question": "¿Qué incoterm representa la máxima obligación para el vendedor?",
+          "options": [
+            "FCA.",
+            "DAP.",
+            "DPU.",
+            "DDP."
+          ],
+          "correctIndex": 3,
+          "explanation": "DDP (Delivered Duty Paid) obliga al vendedor a entregar con las aduanas de importación pagadas. DPU implica descarga en destino y DAP entrega sin descargar; FCA es la entrega al transportista designado."
+        }
+      ]
+    },
+    "lt-4-8": {
+      "open": [
+        {
+          "id": "lt-p-4-8-o1",
+          "question": "Clasifique la carga general y la carga a granel, y explique qué hacen los armadores, los agentes de carga y las terminales portuarias.",
+          "reference": "La carga general son productos en cantidades pequeñas o artículos individuales; puede ser convencional (paquetes, sacos y tambores) o unitarizada (pallets y contenedores). La carga a granel va sin embalaje y en grandes volúmenes; puede ser sólida (cereales y minerales) o líquida (petróleo, químicos y gases). Los armadores y navieras son propietarios de los buques, operan o alquilan y controlan los depósitos de contenedores vacíos. Los agentes de carga resuelven problemas logísticos, emiten documentos y coordinan trámites. Las terminales proveen amarres, muelles y servicios de estiba."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-4-8-m1",
+          "question": "¿Quiénes son propietarios de los buques y controlan los depósitos de contenedores vacíos?",
+          "options": [
+            "Los agentes de carga.",
+            "Los puertos y terminales.",
+            "Los armadores y navieras.",
+            "Los peritos clasificadores."
+          ],
+          "correctIndex": 2,
+          "explanation": "Los armadores y navieras son propietarios de los buques, operan directamente o alquilan y controlan los depósitos de contenedores vacíos. Los agentes de carga son intermediarios y las terminales proveen infraestructura y estiba."
+        }
+      ]
+    }
+  }
+}

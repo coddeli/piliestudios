@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-8",
+  "cards": [
+    {
+      "id": "fm-8-1-01",
+      "sectionId": "fm-8-1",
+      "question": "¿Qué utilidades crea la distribución y qué actividades comprende?",
+      "answer": "Conecta producción y consumo y pone el producto a disposición del consumidor final cuando y donde lo necesita; crea utilidad de tiempo, lugar y posesión. También implica información, promoción y presentación en el punto de venta. Sus actividades son el diseño y selección del canal; la localización y dimensión de los puntos de venta; la logística o distribución física (transporte, almacenamiento, pedidos, existencias, embalaje y entrega); y la dirección de las relaciones internas del canal (cooperación, armonía y conflictos)."
+    },
+    {
+      "id": "fm-8-2-01",
+      "sectionId": "fm-8-2",
+      "question": "¿Qué es un canal de distribución y qué diferencia hay entre intermediarios comerciales y agentes?",
+      "answer": "Es la ruta del producto del productor al consumidor: personas u organizaciones interdependientes. Se analiza con enfoque funcional (flujo de productos) e institucional (estructura). Los intermediarios comerciales (mayoristas y minoristas) compran, adquieren la propiedad y revenden. Los agentes buscan clientes y negocian en nombre del productor sin asumir la propiedad."
+    },
+    {
+      "id": "fm-8-2-02",
+      "sectionId": "fm-8-2",
+      "question": "¿Qué funciones cumplen los intermediarios del canal?",
+      "answer": "Reducen transacciones; adecuan oferta y demanda; crean surtido; mueven el producto; realizan actividades de marketing (merchandising); transmiten la propiedad; financian; prestan servicios adicionales y asumen riesgos."
+    },
+    {
+      "id": "fm-8-3-01",
+      "sectionId": "fm-8-3",
+      "question": "Distinga canal directo, corto y largo.",
+      "answer": "Directo: sin intermediarios; típico de industrial y servicios. Corto: un único intermediario; típico de industriales. Largo: fabricante, mayorista, minorista y consumidor como mínimo; típico del consumo de conveniencia o compra frecuente."
+    },
+    {
+      "id": "fm-8-3-02",
+      "sectionId": "fm-8-3",
+      "question": "Compare la cobertura exclusiva, selectiva e intensiva.",
+      "answer": "Exclusiva: un solo punto por territorio; el minorista no vende competencia, el fabricante garantiza exclusividad y hay mucho control; adecuada para imagen de marca y mucho esfuerzo de venta y servicio técnico. Selectiva: pocos puntos elegidos por volumen, imagen o servicios; el minorista puede vender competencia; adecuada para compra esporádica. Intensiva: la mayor cantidad de puntos posible; adecuada para conveniencia, frecuencia y baja implicación."
+    },
+    {
+      "id": "fm-8-4-01",
+      "sectionId": "fm-8-4",
+      "question": "¿Qué factores condicionan la elección del canal, en orden?",
+      "answer": "1) Mercado: cantidad, dispersión y frecuencia de compra. 2) Producto: precio (caro, directa o exclusiva), estacionalidad, rotación, configuración y complejidad, moda y novedad, servicios posventa y prestigio, y gama. 3) Intermediarios: disponibilidad, eficiencia y objetivos compatibles. 4) Competencia. 5) Estrategia comercial. 6) Recursos y costos: la venta directa tiene costos fijos altos y los intermediarios generan más costos variables. 7) Limitaciones legales."
+    },
+    {
+      "id": "fm-8-4-02",
+      "sectionId": "fm-8-4",
+      "question": "Distinga las estrategias push y pull.",
+      "answer": "Push: se incentiva al canal para que promueva el producto; requiere distribuidores capacitados. Pull: se promueve directamente al consumidor; exige menos al canal y más promoción del fabricante."
+    },
+    {
+      "id": "fm-8-5-01",
+      "sectionId": "fm-8-5",
+      "question": "¿Qué es la cooperación en el canal y qué tipos de conflicto existen?",
+      "answer": "La cooperación ocurre cuando el distribuidor actúa como socio comercial, con objetivos y estrategias armónicos. El conflicto vertical es entre miembros de distintos niveles; el horizontal, entre miembros del mismo nivel. Sus causas son objetivos contrapuestos, perjuicios, falta de colaboración y estímulos."
+    },
+    {
+      "id": "fm-8-5-02",
+      "sectionId": "fm-8-5",
+      "question": "¿Qué es el poder en el canal y cuáles son sus bases?",
+      "answer": "Es la capacidad de controlar las variables de decisión de marketing de otro miembro de otro nivel. Sus bases son: coercitivo (amenaza de perjuicio económico); no coercitivo de recompensa (beneficio o compensación económica); experto (experiencia y conocimiento); de referencia (liderazgo y prestigio); legítimo (autoridad otorgada por contrato o acuerdo); y de persuasión (convencer a otros de una idea)."
+    },
+    {
+      "id": "fm-8-6-01",
+      "sectionId": "fm-8-6",
+      "question": "Distinga integración vertical e integración horizontal en el canal.",
+      "answer": "La vertical reúne a dos o más miembros de distinto nivel, dirigidos por uno de ellos, y se da entre empresas no competidoras. La horizontal se da entre empresas competidoras del mismo nivel."
+    },
+    {
+      "id": "fm-8-6-02",
+      "sectionId": "fm-8-6",
+      "question": "¿Qué es un mayorista y qué es un minorista?",
+      "answer": "El mayorista vende a minoristas, a otros mayoristas o a fabricantes, no al consumidor final; actúa como agente de venta del proveedor y de compra del cliente, y crea utilidad de tiempo, lugar y posesión. El minorista vende al consumidor final; es el último eslabón y el contacto con el mercado, y puede potenciar o alterar las acciones del fabricante. Se clasifica por actividad, propiedad o vinculación, ubicación y estrategia."
+    },
+    {
+      "id": "fm-8-7-01",
+      "sectionId": "fm-8-7",
+      "question": "¿Qué factores explican el merchandising y qué acciones comprende?",
+      "answer": "Factores: grandes superficies, autoservicio, grandes inversiones, aumento de la competencia y aumento del consumo. Acciones: presentación, pruebas, degustaciones, ambientación y publicidad."
+    },
+    {
+      "id": "fm-8-7-02",
+      "sectionId": "fm-8-7",
+      "question": "¿Qué es una franquicia y para qué tipos de producto es útil el comercio electrónico?",
+      "answer": "La franquicia es un contrato de servicios, bienes y cesión de marca; el franquiciado paga una cuota inicial y un porcentaje de los ingresos y cumple las condiciones. El comercio electrónico es útil para productos digitalizables, estandarizados e intangibles: reduce la dependencia de distribuidores, baja costos y amplía alcance y comodidad. Se desarrolla menos cuando el producto requiere prueba o inspección visual."
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-6",
+  "sections": [
+    {
+      "id": "fm-6-1",
+      "number": "6.1",
+      "title": "Concepto y niveles del producto",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Producto:",
+          "text": "todo bien, servicio o idea con valor que satisface una necesidad o deseo. Puede enfocarse en el producto (atributos) o en las necesidades (problemas que resuelve)."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Kotler:",
+          "text": "beneficio básico; producto tangible (calidad, marca, envase, estilo, diseño); producto aumentado (posventa, garantía, instalación, entrega, financiación)."
+        },
+        {
+          "type": "table",
+          "columns": ["Nivel de Levitt", "Qué es", "Ejemplo hotel"],
+          "rows": [
+            [{ "header": true, "text": "Genérico" }, { "text": "La cosa básica." }, { "text": "Cama." }],
+            [{ "header": true, "text": "Esperado" }, { "text": "Mínimo que espera el cliente." }, { "text": "Limpieza." }],
+            [{ "header": true, "text": "Aumentado" }, { "text": "Supera expectativas." }, { "text": "Atención personalizada." }],
+            [{ "header": true, "text": "Potencial" }, { "text": "Todo lo factible para atraer y retener." }, { "text": "Servicios futuros." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el PDF marca como EXT la idea de que un atributo diferencial imitado pasa de aumentado a esperado; no se incorporó."
+        }
+      ]
+    },
+    {
+      "id": "fm-6-2",
+      "number": "6.2",
+      "title": "Cartera y líneas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lead": "Cartera:",
+          "text": "conjunto de productos. Línea: productos homogéneos de una categoría."
+        },
+        {
+          "type": "table",
+          "columns": ["Dimensión", "Mide"],
+          "rows": [
+            [{ "header": true, "text": "Amplitud" }, { "text": "Número de líneas." }],
+            [{ "header": true, "text": "Longitud" }, { "text": "Total de artículos de la mezcla." }],
+            [{ "header": true, "text": "Profundidad" }, { "text": "Variantes, modelos o tamaños de cada línea o producto." }],
+            [{ "header": true, "text": "Consistencia" }, { "text": "Relación entre líneas." }]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Extensión", "text": "nueva variedad en la misma categoría y marca; menor costo de lanzamiento, aunque puede no ampliar la demanda." },
+            { "term": "Estiramiento", "text": "hacia los extremos: arriba, abajo o ambos." },
+            { "term": "Relleno", "text": "incorporación de productos entre los extremos." },
+            { "term": "Eliminación", "text": "abandono de un producto." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-6-3",
+      "number": "6.3",
+      "title": "Clasificación y productos industriales",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Según el comprador", "text": "de consumo (final) o industrial (organizaciones que compran para procesar, operar o revender)." },
+            { "term": "Según durabilidad", "text": "duraderos, no duraderos y servicios." },
+            { "term": "Según esfuerzo de compra", "text": "conveniencia (frecuente, impulso, emergencia); compra esporádica (comparación); especialidad (único, prestigio, gran esfuerzo); preferencia (poco esfuerzo, alta preferencia de marca); no buscados." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el PDF marca como EXT la clasificación detallada de productos industriales; el material de cátedra solo da la definición, por lo que no se incorporó el desarrollo."
+        }
+      ]
+    },
+    {
+      "id": "fm-6-4",
+      "number": "6.4",
+      "title": "Diferenciación e identificación",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Diferenciación:",
+          "text": "resaltar características sustanciales o accesorias para ser percibido como único (“monopolio” en la mente). Vías: marca, envase, publicidad, precio, distribución y servicios. Debe ser creíble y útil. Sin diferencia, el producto es una commodity y compite por precio."
+        },
+        {
+          "type": "definition",
+          "term": "Marca:",
+          "text": "nombre, término, símbolo, diseño o combinación que identifica y diferencia; es una promesa de confianza y otorga protección legal."
+        },
+        {
+          "type": "table",
+          "columns": ["Estrategia de marca", "Idea"],
+          "rows": [
+            [{ "header": true, "text": "Única" }, { "text": "La misma para todo." }],
+            [{ "header": true, "text": "Múltiples" }, { "text": "Una por producto." }],
+            [{ "header": true, "text": "Segundas" }, { "text": "De empresas con marca principal, para segmentar o ampliar." }],
+            [{ "header": true, "text": "Alianza" }, { "text": "Marcas complementarias." }],
+            [{ "header": true, "text": "Del distribuidor" }, { "text": "Propiedad del distribuidor; marcas blancas." }],
+            [{ "header": true, "text": "Vertical" }, { "text": "El producto es el concepto de la tienda." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Modelo, envase y etiqueta:",
+          "text": "el modelo son productos o variantes dentro de una marca. El envase contiene, protege, promociona y diferencia; puede ser primario, secundario o terciario (transporte). La etiqueta informa y promociona: nombre, fabricante, composición, vencimiento, contenido, instrucciones, lote, origen y especificaciones."
+        }
+      ]
+    },
+    {
+      "id": "fm-6-5",
+      "number": "6.5",
+      "title": "Imagen, identidad y posicionamiento",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Identidad", "text": "lo que la marca aspira a ser." },
+            { "term": "Imagen", "text": "representación mental actual." },
+            { "term": "Posicionamiento", "text": "lugar frente a los competidores o lugar ideal." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Bases de posicionamiento: características, beneficios, ocasiones, otro producto, usuario y disociación."
+        }
+      ]
+    },
+    {
+      "id": "fm-6-6",
+      "number": "6.6",
+      "title": "Nuevos productos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lead": "Booz, Allen & Hamilton:",
+          "text": "nuevos para el mundo, nuevas líneas, adiciones, mejoras, reposicionamientos y menor costo."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "text": "Generación de ideas." },
+            { "text": "Selección." },
+            { "text": "Concepto." },
+            { "text": "Estrategia comercial." },
+            { "text": "Desarrollo (prototipo)." },
+            { "text": "Test de producto." },
+            { "text": "Test de mercado." },
+            { "text": "Lanzamiento." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-6-7",
+      "number": "6.7",
+      "title": "Difusión, adopción y Rogers",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Difusión:",
+          "text": "proceso de comunicación y aceptación en el mercado a lo largo del tiempo."
+        },
+        {
+          "type": "definition",
+          "term": "Adopción:",
+          "text": "decisión individual de aceptar el producto (primera compra o repetición)."
+        },
+        {
+          "type": "table",
+          "columns": ["Categoría", "%", "Rasgo"],
+          "rows": [
+            [{ "header": true, "text": "Innovadores" }, { "text": "2,5" }, { "text": "Primeros; alto nivel." }],
+            [{ "header": true, "text": "Primeros adoptadores" }, { "text": "13,5" }, { "text": "Influyentes." }],
+            [{ "header": true, "text": "Primera mayoría" }, { "text": "34" }, { "text": "Cautelosos." }],
+            [{ "header": true, "text": "Última mayoría" }, { "text": "34" }, { "text": "Adoptan cuando el producto está muy difundido." }],
+            [{ "header": true, "text": "Rezagados" }, { "text": "16" }, { "text": "Tradicionalistas." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Velocidad de adopción:",
+          "text": "ventaja relativa, compatibilidad, complejidad (frena), divisibilidad (posibilidad de prueba) y comunicabilidad."
+        }
+      ]
+    },
+    {
+      "id": "fm-6-8",
+      "number": "6.8",
+      "title": "Ciclo de vida (CVP) y curva de experiencia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "El producto tiene vida limitada; el CVP se aplica a una clase, una forma o una marca."
+        },
+        {
+          "type": "table",
+          "columns": ["Etapa", "Ventas / utilidades / competencia"],
+          "rows": [
+            [{ "header": true, "text": "Introducción" }, { "text": "Ventas lentas; sin utilidades; poca competencia." }],
+            [{ "header": true, "text": "Crecimiento" }, { "text": "Ventas rápidas; suben las utilidades; aumenta la competencia." }],
+            [{ "header": true, "text": "Madurez" }, { "text": "Ventas máximas que se estancan; presión sobre las utilidades; competencia intensa." }],
+            [{ "header": true, "text": "Declive" }, { "text": "Caen las ventas; utilidades bajas o negativas; salen competidores." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el PDF marca las estrategias por etapa del CVP como “EXT en parte”; por eso no se transcribieron."
+        },
+        {
+          "type": "definition",
+          "term": "Curva de experiencia:",
+          "text": "el costo unitario baja a medida que se acumula producción, lo que genera una ventaja en precio."
+        }
+      ]
+    }
+  ]
+}

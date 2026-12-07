@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-1",
+  "sections": [
+    {
+      "id": "lt-1-1",
+      "number": "1.1",
+      "title": "Código CTU y cadena de responsabilidad",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Código CTU:",
+          "text": "no es un manual burocrático sino un tratado de física logística aplicada: calcula las fuerzas que actúan sobre la mercancía en el transporte multimodal (marítimo, carretero y ferroviario) para prevenir fallas. Lo emiten la OMI, la OIT y la CEPE."
+        },
+        {
+          "type": "paragraph",
+          "text": "El exceso de masa o la excentricidad del centro de gravedad (CoG) convierten una operación en un riesgo letal."
+        },
+        {
+          "type": "subtitle",
+          "text": "Cadena de responsabilidad (debida diligencia)"
+        },
+        {
+          "type": "table",
+          "columns": ["Actor", "Responsabilidad"],
+          "rows": [
+            [
+              { "header": true, "text": "Shipper (cargador)" },
+              { "text": "Describe la carga con exactitud (masa bruta real y CoG) y asume la responsabilidad final." }
+            ],
+            [
+              { "header": true, "text": "Packer (empaque / estiba)" },
+              { "text": "Verifica la aptitud de la CTU, distribuye la masa, asegura la carga y emite el certificado de empaque." }
+            ],
+            [
+              { "header": true, "text": "Carrier (transportista)" },
+              { "text": "Asegura la CTU en el medio (buque, tren, camión) y monitorea el tránsito." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-1-2",
+      "number": "1.2",
+      "title": "Dinámica de fuerzas y vuelco",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La carga soporta aceleraciones expresadas en fracciones de g (1g = 9,81 m/s²). Por ejemplo, un módulo de 40 t ejerce 32 t de empuje hacia adelante en una frenada de emergencia de 0,8g."
+        },
+        {
+          "type": "definition",
+          "term": "Criterio de vuelco:",
+          "text": "ocurre en cargas altas de base estrecha. Con b = mitad del ancho de la base y d = altura del CoG, si d es mayor que b, la carga vuelca antes de deslizarse."
+        },
+        {
+          "type": "paragraph",
+          "text": "La fricción no previene el vuelco, por lo que la sujeción contra vuelco es obligatoria."
+        }
+      ]
+    },
+    {
+      "id": "lt-1-3",
+      "number": "1.3",
+      "title": "Cargas puntuales y reparto de carga",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "El piso de un contenedor ISO resiste 0,5 kN/cm², equivalente a la presión de una rueda de autoelevador. Una pieza pesada con huella pequeña puede perforarlo, salvo que se use reparto de carga (load spreading) con cunas o vigas hacia las vigas inferiores de la CTU."
+        }
+      ]
+    },
+    {
+      "id": "lt-1-4",
+      "number": "1.4",
+      "title": "Principios de sujeción",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Método", "Mecanismo", "Para carga pesada", "Por qué"],
+          "rows": [
+            [
+              { "header": true, "text": "Fricción / tie-down" },
+              { "text": "Aumenta el peso aparente con tensión (top-over)." },
+              { "text": "DEFICIENTE" },
+              { "text": "Las aceleraciones verticales (1g) anulan la fricción; harían falta demasiadas eslingas." }
+            ],
+            [
+              { "header": true, "text": "Bloqueo (shoring / bracing)" },
+              { "text": "Barreras rígidas y maderas que transfieren la fuerza al marco (frame)." },
+              { "text": "EXCELENTE" },
+              { "text": "Máxima resistencia a fuerzas longitudinales de frenado (0,8g)." }
+            ],
+            [
+              { "header": true, "text": "Trincado (lashing)" },
+              { "text": "Cadenas o cables en dirección opuesta al movimiento." },
+              { "text": "EXCELENTE" },
+              { "text": "Evita el vuelco y sirve para cargas fuera de gálibo (out of gauge)." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Bloqueo:",
+          "text": "transfiere las fuerzas a postes esquineros y rieles por compresión pura. Las maderas diagonales evitan el estallido. Las paredes laterales de una CTU son débiles: la fuerza debe ir al marco rígido."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Trincado:",
+          "text": "se usa en flatracks (sin paredes) con carga fuera de gálibo. El cross lashing (cruzado) evita el deslizamiento longitudinal y transversal; el loop lashing (en bucle) evita el balanceo y el desplazamiento lateral."
+        },
+        {
+          "type": "paragraph",
+          "text": "Deslizamiento: bloqueo y apuntalamiento (método preferido). Vuelco: trincaje y amarre."
+        }
+      ]
+    },
+    {
+      "id": "lt-1-5",
+      "number": "1.5",
+      "title": "Anatomía del trincaje",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "MSL", "text": "Maximum Securing Load: carga máxima de sujeción certificada del elemento." },
+            { "term": "LC", "text": "Lashing Capacity: capacidad de amarre garantizada (más de 1.000 kg por argolla ISO)." },
+            { "term": "STF", "text": "Standard Tension Force: tensión previa necesaria en el sistema." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ángulos: el trincado por tensión directa requiere entre 75° y 90° respecto del piso; por debajo de 30° pierde capacidad de retención."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fricción (µ): madera sobre madera µ = 0,3; con alfombras antideslizantes µ = 0,6."
+        }
+      ]
+    },
+    {
+      "id": "lt-1-6",
+      "number": "1.6",
+      "title": "Materiales de trincaje y arquitectura de estiba",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Cintas de poliéster", "text": "flexibles, livianas, no se oxidan; para paletizada, contenedores y cajas." },
+            { "term": "Cadenas y cables", "text": "maquinaria pesada; cantoneras obligatorias en aristas vivas." },
+            { "term": "Sacos de estiba (dunnage bags)", "text": "rellenan espacios vacíos (voids)." },
+            { "term": "Barras y pilares de bloqueo", "text": "bloquean el desplazamiento interior." },
+            { "term": "Calzos o cuñas de madera", "text": "obligatorios en cargas rodantes; altura mínima 1/3 del radio de la rueda." },
+            { "term": "RO-RO", "text": "cintas de 2 a 2,4 t para vehículos de pasajeros y de 6 a 16 t para pesados." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Arquitectura de estiba: todo espacio vacío (void) permite que la carga acumule energía cinética. Las reglas son repartir el peso en todo el piso, usar dunnage para ocluir vacíos y armar muros de estiba contiguos."
+        }
+      ]
+    },
+    {
+      "id": "lt-1-7",
+      "number": "1.7",
+      "title": "Protocolo de debida diligencia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Panel", "Qué se verifica"],
+          "rows": [
+            [
+              { "header": true, "text": "A. Proveedor (Packer)" },
+              { "text": "Certificación ISO 9000 u OEA (Operador Económico Autorizado); personal con entrenamiento documentado en el Código CTU." }
+            ],
+            [
+              { "header": true, "text": "B. Idoneidad de la CTU" },
+              { "text": "Placa CSC válida; travesaños del piso, postes y rieles sin daños; inspección de luz (sin agujeros ni humedad)." }
+            ],
+            [
+              { "header": true, "text": "C. Distribución y sujeción" },
+              { "text": "Validación LDD del CoG real; vigas de reparto (límite 0,5 kN/cm²); ángulos de trincas optimizados para 0,8g frontal y 0,5g lateral." }
+            ],
+            [
+              { "header": true, "text": "D. Cierre y custodia" },
+              { "text": "VGM (masa bruta verificada) documentada; sello mecánico de alta seguridad ISO 17712 en tráfico internacional." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-1-8",
+      "number": "1.8",
+      "title": "Los 3 pilares",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "text": "Dinámica física (la ciencia): CoG, aceleraciones, vuelco y masa." },
+            { "text": "Ingeniería de sujeción (la técnica)." },
+            { "text": "Debida diligencia (el protocolo): checklist Circ. 1531, auditoría del proveedor y cadena legal." }
+          ]
+        }
+      ]
+    }
+  ]
+}

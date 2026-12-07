@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-5",
+  "cards": [
+    {
+      "id": "fm-5-1-01",
+      "sectionId": "fm-5-1",
+      "question": "¿Qué es el Sistema de Información de Marketing (SIM) y cuál es su circuito?",
+      "answer": "Es el conjunto de elementos, instrumentos y procedimientos para obtener, registrar y analizar datos y transformarlos en información útil para decidir. Su circuito es datos, procesamiento e información. La investigación aporta métodos; los datos internos y externos se organizan en bases ágiles; y el CRM permite segmentar y desarrollar marketing directo y relacional."
+    },
+    {
+      "id": "fm-5-2-01",
+      "sectionId": "fm-5-2",
+      "question": "¿Qué es la investigación comercial y en qué se diferencia de la investigación de mercados?",
+      "answer": "Es una investigación aplicada que usa métodos científicos para identificar y resolver problemas de marketing. Es más amplia que la investigación de mercados."
+    },
+    {
+      "id": "fm-5-2-02",
+      "sectionId": "fm-5-2",
+      "question": "¿Qué fines y qué función cumple la investigación comercial?",
+      "answer": "Fines: comprender el mercado y el entorno, identificar problemas y oportunidades y desarrollar y evaluar alternativas. Función: apoya —no reemplaza— a la dirección; reduce incertidumbre, influye en la decisión y justifica su costo."
+    },
+    {
+      "id": "fm-5-2-03",
+      "sectionId": "fm-5-2",
+      "question": "¿En qué áreas se aplica la investigación comercial?",
+      "answer": "Aplicaciones generales: mercado, potencial, segmentación y consumidor. Producto: imagen, test de concepto, test de producto y de mercado. Distribución: canales, localización y ambientación. Precio: estructura, elasticidades y percepción. Publicidad y RRPP: mensaje, medios, efectividad e imagen. Ventas: rendimiento, motivación, territorios y cuotas."
+    },
+    {
+      "id": "fm-5-3-01",
+      "sectionId": "fm-5-3",
+      "question": "¿Cuáles son las cuatro fases de la investigación comercial y qué comprende cada una?",
+      "answer": "1) Diseño: problema, objetivos, tipo, hipótesis y variables. 2) Obtención: fuentes, método, cuestionario, medio y muestra. 3) Tratamiento y análisis: edición (revisar), codificación (asignar números), grabación y análisis. 4) Interpretación e informe: confirmar o rechazar la hipótesis y presentar el informe escrito."
+    },
+    {
+      "id": "fm-5-3-02",
+      "sectionId": "fm-5-3",
+      "question": "Aplique las cuatro fases al ejemplo de una caída de ventas.",
+      "answer": "Diseño: ¿por qué cayeron las ventas? Hipótesis: el precio no es competitivo. Obtención: ventas internas e INDEC; focus group y encuesta. Tratamiento y análisis: cruzar ventas por zona, precio y cliente. Interpretación e informe: concluir y proponer un plan."
+    },
+    {
+      "id": "fm-5-4-01",
+      "sectionId": "fm-5-4",
+      "question": "Distinga investigación exploratoria, descriptiva y causal.",
+      "answer": "La exploratoria busca descubrir ideas y precisar el problema; es flexible y usa datos existentes, expertos y casos. La descriptiva busca describir, medir frecuencia, establecer relaciones y predecir; es la más usual y puede ser longitudinal (“película”: paneles o muestras distintas) o transversal (“foto”). La causal o experimental busca establecer causa-efecto mediante hipótesis y tratamientos aplicados a unidades experimentales."
+    },
+    {
+      "id": "fm-5-4-02",
+      "sectionId": "fm-5-4",
+      "question": "¿Qué diferencia hay entre un estudio longitudinal y uno transversal?",
+      "answer": "El longitudinal es una “película”: sigue la evolución con paneles o muestras distintas. El transversal es una “foto”: mide en un momento determinado."
+    },
+    {
+      "id": "fm-5-5-01",
+      "sectionId": "fm-5-5",
+      "question": "Compare la investigación cualitativa y la cuantitativa en muestra, instrumento y resultado.",
+      "answer": "Cualitativa: muestra pequeña; instrumento flexible (entrevista en profundidad, focus group y técnicas proyectivas); resultado de comprensión de motivaciones. Cuantitativa: muestra grande y representativa; instrumento estructurado (encuesta con preguntas cerradas); mide y generaliza si respeta el muestreo."
+    },
+    {
+      "id": "fm-5-5-02",
+      "sectionId": "fm-5-5",
+      "question": "¿Qué ventajas y desventajas tienen los datos primarios y los secundarios?",
+      "answer": "Primarios: se obtienen para esta investigación; son pertinentes y específicos, pero demandan tiempo y dinero. Secundarios: ya existen, internos o externos (INDEC, privados); son baratos y rápidos, pero pueden estar desactualizados o incompletos."
+    },
+    {
+      "id": "fm-5-5-03",
+      "sectionId": "fm-5-5",
+      "question": "¿Qué ventajas y límites tienen la observación y la comunicación como métodos de obtención?",
+      "answer": "La observación es objetiva y directa, pero lenta; no capta actitudes, intenciones ni el pasado. La comunicación (encuesta, entrevista y focus group) es flexible y rápida y capta opiniones, pero puede sesgar."
+    },
+    {
+      "id": "fm-5-5-04",
+      "sectionId": "fm-5-5",
+      "question": "¿Qué tipos de variables se investigan y cómo se ordenan las escalas de medición?",
+      "answer": "Se investigan comportamientos, atributos, actitudes u opiniones y motivaciones. Las escalas son nominal (categorías), ordinal (orden), interválica (distancias iguales sin cero absoluto) y proporcional (cero absoluto)."
+    },
+    {
+      "id": "fm-5-6-01",
+      "sectionId": "fm-5-6",
+      "question": "¿Qué analiza el PEST y cómo se construye un FODA?",
+      "answer": "El PEST analiza factores políticos, económicos, sociales y tecnológicos. El FODA cruza lo interno positivo (fortalezas) y negativo (debilidades) con lo externo positivo (oportunidades) y negativo (amenazas)."
+    },
+    {
+      "id": "fm-5-6-02",
+      "sectionId": "fm-5-6",
+      "question": "¿Cuál es el fin del FODA?",
+      "answer": "Maximizar las fortalezas y oportunidades y minimizar las debilidades y amenazas."
+    }
+  ]
+}

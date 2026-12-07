@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-3",
+  "sections": [
+    {
+      "id": "lt-3-1",
+      "number": "3.1",
+      "title": "Posición de Argentina",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Ranking mundial", "text": "1.° exportador de harina y aceite de soja y de biodiésel; 2.° en sorgo y girasol; 3.° en poroto de soja y maíz." },
+            { "term": "Gran Rosario", "text": "en 2019 lideró los embarques mundiales de soja (41,4 Mt) y maíz (29,0 Mt), por encima de New Orleans y Santos." },
+            { "term": "El grano", "text": "40% de proteína y 20% de aceite." }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Productores 2026/27", "Millones de t"],
+          "rows": [
+            [{ "header": true, "text": "Brasil" }, { "text": "186" }],
+            [{ "header": true, "text": "EE.UU." }, { "text": "123" }],
+            [{ "header": true, "text": "Argentina" }, { "text": "50" }],
+            [{ "header": true, "text": "China" }, { "text": "21" }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Es el principal cultivo extensivo del país. Se produce sobre todo en la Región Pampeana y, en menor medida, en el NEA y NOA."
+        }
+      ]
+    },
+    {
+      "id": "lt-3-2",
+      "number": "3.2",
+      "title": "Producción",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Cadena de valor:",
+          "text": "actividades interrelacionadas que crean valor desde la concepción hasta el cliente final, incluido el servicio postventa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eslabones: insumos, producción, cosecha, almacenamiento, acopio, transporte, industrialización (harina, pellets, aceite), terminal portuaria y exportación."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Arrendamiento", "text": "monto fijo en quintales/ha (riesgo del productor) o porcentaje de la cosecha (riesgo compartido)." },
+            { "term": "Siembra directa", "text": "desde 1996/97, con semillas transgénicas RR (Roundup Ready) inoculadas con Rhizobium (fijan nitrógeno). Deja rastrojo, conserva humedad y evita la erosión." },
+            { "term": "Cosecha", "text": "con la planta seca. Punto óptimo: grano con 13,5% a 15% de humedad, estadio R8 (95% de vainas amarillo-amarronadas). En silo: 13%; si no, secado posterior." },
+            { "term": "Tolva", "text": "depósito abierto arriba y con fondo inclinado para almacenar y dosificar graneles." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-3-3",
+      "number": "3.3",
+      "title": "Transporte y clúster",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Modo", "Características"],
+          "rows": [
+            [
+              { "header": true, "text": "Camión" },
+              { "text": "Ideal para menos de 300 km, puerta a puerta. Genera estacionalidad y congestión en cosecha." }
+            ],
+            [
+              { "header": true, "text": "Ferrocarril" },
+              { "text": "Competitivo a más de 300 km (ahorra 30% a 50% en fletes); consume 8 veces menos combustible. Trocha ancha (más capacidad y velocidad) frente a angosta." }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Ingreso al Gran Rosario 2021 (76,5 Mt)", "Volumen"],
+          "rows": [
+            [{ "header": true, "text": "Camión" }, { "text": "54,7 Mt (1.956.200 camiones)" }],
+            [{ "header": true, "text": "Ferrocarril" }, { "text": "11,9 Mt (254.000 vagones)" }],
+            [{ "header": true, "text": "Barcazas" }, { "text": "9,8 Mt (6.500 barcazas)" }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el total declarado es 76,5 Mt, pero la suma de los tres modos da 76,4 Mt. La diferencia de 0,1 Mt no está explicada en el PDF."
+        },
+        {
+          "type": "definition",
+          "term": "Clúster agroindustrial:",
+          "text": "concentración geográfica de empresas, productores, servicios, investigación y puertos que cooperan y compiten. En el santafesino, 74% de la producción de los 6 cultivos principales está a menos de 300 km de los puertos; 65% de la soja está a menos de 300 km de Rosario; Rosario concentra el 86% de la capacidad de molienda."
+        }
+      ]
+    },
+    {
+      "id": "lt-3-4",
+      "number": "3.4",
+      "title": "Terminales portuarias y actores",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Esquema de exportación: carga masiva en puertos del Paraná (Up River) y completamiento (top-off) en Bahía Blanca o Quequén por el límite de calado. Precios de referencia: Matba Rofex."
+        },
+        {
+          "type": "table",
+          "columns": ["Línea", "Terminal de contenedores", "Terminal granelera"],
+          "rows": [
+            [
+              { "header": true, "text": "1.ª" },
+              { "text": "Grúas pórtico" },
+              { "text": "Silos celda australianos o verticales / galerías de embarque" }
+            ],
+            [
+              { "header": true, "text": "2.ª" },
+              { "text": "Zona aduanera / depósito" },
+              { "text": "Control de calidad: calada (toma de muestras)" }
+            ],
+            [
+              { "header": true, "text": "3.ª" },
+              { "text": "Retiro de contenedores" },
+              { "text": "Booking / playa de camiones" }
+            ],
+            [
+              { "header": true, "text": "Actores" },
+              { "text": "Freight forwarder" },
+              { "text": "Brokers, peritos clasificadores, recibidores" }
+            ]
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Actores de la terminal granelera"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Broker", "text": "intermediario comercial: consigue el mejor precio y define volúmenes, fechas y condiciones." },
+            { "term": "Perito clasificador", "text": "experto imparcial que determina la calidad con la calada (humedad, olor, granos dañados, peso hectolítrico) y calcula mermas o rechazos." },
+            { "term": "Recibidores", "text": "representan a comprador o vendedor en la descarga." },
+            { "term": "Inspección internacional", "text": "SGS, Control Union y Bureau Veritas certifican volumen y calidad antes de zarpar." },
+            { "term": "Agente marítimo / consignatario", "text": "representante legal del armador." },
+            { "term": "Estibadores", "text": "cargan y estiban el grano en bodega." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-3-5",
+      "number": "3.5",
+      "title": "Terminal granelera, STOP y Muving",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La terminal granelera trabaja con graneles sin embolsar ni embalar, como soja y maíz. Tiene tres áreas: recepción (playa, balanza de ingreso, plataformas volcadoras), almacenamiento (celdas, silos, circuitos, balanza) y embarque (circuitos, balanzas, pescantes)."
+        },
+        {
+          "type": "paragraph",
+          "lead": "STOP:",
+          "text": "Sistema de Turnos Obligatorio para Puertos; plataforma estatal obligatoria que ordena el tránsito fuera del puerto, reduce la congestión, evita robos y optimiza tiempos de descarga."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Muving App:",
+          "text": "plataforma de la Bolsa de Comercio de Rosario que organiza la documentación comercial y coordina camiones dentro del puerto: cupos y bandas horarias, turnos digitales, prioridad de ingreso y calada, monitoreo en tiempo real."
+        }
+      ]
+    },
+    {
+      "id": "lt-3-6",
+      "number": "3.6",
+      "title": "Recorrido del camión",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "text": "Pesaje bruto (ingreso): con el camión cargado; define el peso inicial." },
+            { "text": "Calado: se extraen 3 muestras del chasis y 5 del acoplado; el perito acepta o rechaza el lote." },
+            { "text": "Plataforma de descarga: el camión se eleva hasta 35° y vuelca la mercadería." },
+            { "text": "Pesaje de tara (salida): peso vacío. Bruto menos tara = peso neto entregado." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-3-7",
+      "number": "3.7",
+      "title": "Almacenamiento",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Tipo", "Características"],
+          "rows": [
+            [
+              { "header": true, "text": "Silo bolsa" },
+              { "text": "Tubo de polietileno con filtro UV; ambiente anaeróbico (el grano consume O₂ y genera CO₂) que inhibe hongos e insectos. Bajo costo, independencia logística, conserva hasta 12 meses. 60 m × 2 m = unas 200 t." }
+            ],
+            [
+              { "header": true, "text": "Celda australiana" },
+              { "text": "Parantes reforzados y chapas galvanizadas; desmontable y de rápido montaje." }
+            ],
+            [
+              { "header": true, "text": "Silo vertical" },
+              { "text": "Cilindro fijo de acero o cemento. Muy automatizado, aislado del clima y plagas, descarga por gravedad; costo inicial alto. De 100 a 15.000 t, con termometría y aireación." }
+            ],
+            [
+              { "header": true, "text": "Celdas y megaceldas" },
+              { "text": "Celdas de 30.000 a 60.000 t (40–60 m de ancho, 150–350 m de largo); megaceldas de 100.000 a 150.000 t en el Gran Rosario." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-3-8",
+      "number": "3.8",
+      "title": "Embarque y subproductos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Embarque: celdas o silos, balanza de embarque, muestreo en cinta, pescantes y bodega del buque."
+        },
+        {
+          "type": "paragraph",
+          "text": "Subproductos (crushing): harina proteica, pellets y expeller. Del aceite se obtienen lecitina (desgomado del crudo) y biodiésel (glicerina), por transesterificación: reacción de un aceite o grasa con un alcohol y un catalizador."
+        }
+      ]
+    }
+  ]
+}

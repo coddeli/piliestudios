@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-8",
+  "cards": [
+    {
+      "id": "lt-8-1-01",
+      "sectionId": "lt-8-1",
+      "question": "¿Qué participación tiene el transporte aéreo en el comercio mundial y por qué no compite por volumen?",
+      "answer": "Representa menos del 1% del volumen del comercio mundial, pero el 35% del valor. No compite en volumen sino en tiempo y en el resguardo de valor crítico."
+    },
+    {
+      "id": "lt-8-1-02",
+      "sectionId": "lt-8-1",
+      "question": "¿Cuáles son las ventajas y las limitaciones del transporte aéreo?",
+      "answer": "Ventajas: rapidez y puntualidad; menor siniestralidad, lo que reduce la prima de seguro y permite un embalaje más liviano; ahorro financiero por menos stock y capital inmovilizado. Limitaciones: alto costo por kg; capacidad limitada por peso, volumen y puertas de bodega; dependencia del clima y del precio del combustible."
+    },
+    {
+      "id": "lt-8-2-01",
+      "sectionId": "lt-8-2",
+      "question": "¿Qué cargas son críticas para el transporte aéreo y por qué?",
+      "answer": "Los perecederos (por ejemplo, salmón chileno), los farmacéuticos (que exigen cadena de frío), los electrónicos y los repuestos de urgencia AOG (Aircraft On Ground). Son cargas que valoran la velocidad y el resguardo del valor más que el costo del flete."
+    },
+    {
+      "id": "lt-8-2-02",
+      "sectionId": "lt-8-2",
+      "question": "¿Qué es la IATA, qué estandariza y cómo se dividen sus áreas de tráfico?",
+      "answer": "La IATA nace en La Haya en 1919 y se refunda en 1945; agrupa a las aerolíneas. Estandariza la guía aérea (AWB), las tarifas (TACT), las mercancías peligrosas (DGR) y la compensación de pagos. Sus áreas de tráfico son TC1 América, TC2 Europa, África y Medio Oriente, y TC3 Asia y Oceanía."
+    },
+    {
+      "id": "lt-8-2-03",
+      "sectionId": "lt-8-2",
+      "question": "¿De qué depende la OACI y qué normativa y regiones establece?",
+      "answer": "La OACI (ICAO) depende de la ONU y establece normativa técnica global, incluido el Anexo 18 sobre mercancías peligrosas. Tiene ocho regiones: AFI, ASIA/PAC, CAR, EUR, MID, NAM, NAT y SAM."
+    },
+    {
+      "id": "lt-8-3-01",
+      "sectionId": "lt-8-3",
+      "question": "¿Qué caracteriza a la línea regular, al chárter y a los integradores en el transporte aéreo?",
+      "answer": "La línea regular opera con itinerarios fijos en red Hub & Spoke y usa bodegas de aviones de pasajeros (belly cargo) y cargueros puros. El chárter usa el avión entero o parte de él, punto a punto, para cargas sobredimensionadas o urgencias; ofrece máxima flexibilidad con mayor costo. Los integradores ofrecen servicio puerta a puerta con flota, infraestructura y red propias (FedEx, UPS y DHL)."
+    },
+    {
+      "id": "lt-8-3-02",
+      "sectionId": "lt-8-3",
+      "question": "¿Qué papel cumple el agente de carga aéreo?",
+      "answer": "Interviene en cerca del 80% de los envíos y consolida cargas para negociar espacio a precio mayorista."
+    },
+    {
+      "id": "lt-8-4-01",
+      "sectionId": "lt-8-4",
+      "question": "¿Cómo se calcula el peso volumétrico aéreo y qué es el peso tasable?",
+      "answer": "El peso volumétrico se calcula como largo × ancho × alto en cm dividido por 6.000. Responde a la relación IATA 1:6 (1 m³ = 166,7 kg). El peso tasable es el mayor entre el peso real y el peso volumétrico, y es el que se cobra."
+    },
+    {
+      "id": "lt-8-4-02",
+      "sectionId": "lt-8-4",
+      "question": "Resuelva los dos casos de peso tasable del apunte: electrónica de 100 × 80 × 60 cm y 50 kg reales; repuesto de 40 × 30 × 30 cm y 35 kg reales.",
+      "answer": "Electrónica: 100 × 80 × 60 = 480.000 cm³; 480.000 ÷ 6.000 = 80 kg volumétricos, por lo que se facturan 80 kg (manda el volumen). Repuesto: 40 × 30 × 30 = 36.000 cm³; 36.000 ÷ 6.000 = 6 kg volumétricos, por lo que se facturan 35 kg (manda el peso real)."
+    },
+    {
+      "id": "lt-8-5-01",
+      "sectionId": "lt-8-5",
+      "question": "¿Cuál es la naturaleza jurídica de la guía aérea (AWB) y en qué se diferencia del B/L marítimo?",
+      "answer": "El AWB es contrato de transporte y recibo de la mercancía, pero no es negociable ni título de propiedad. El B/L marítimo, en cambio, sí es título de propiedad negociable y se transfiere por endoso."
+    },
+    {
+      "id": "lt-8-5-02",
+      "sectionId": "lt-8-5",
+      "question": "¿Cómo se compone el número de un AWB y qué color tiene cada original?",
+      "answer": "El número se compone del prefijo de aerolínea (3 dígitos), la serie (7 dígitos) y el dígito de control (el resto de dividir por 7). Los originales son: 1 verde para el transportista, 2 rosa para el consignatario y 3 azul para el expedidor."
+    },
+    {
+      "id": "lt-8-5-03",
+      "sectionId": "lt-8-5",
+      "question": "¿Qué diferencia hay entre MAWB y HAWB?",
+      "answer": "La MAWB la emite la aerolínea al forwarder. La HAWB la emite el forwarder a cada cliente."
+    },
+    {
+      "id": "lt-8-6-01",
+      "sectionId": "lt-8-6",
+      "question": "¿Cómo se clasifican las aeronaves y qué proporción de la flota mundial es mixta o carguera pura?",
+      "answer": "Se clasifican en aeróstatos (más livianos que el aire) y aerodinos (más pesados: aviones, helicópteros y drones). La flota mundial es 92% mixta y 8% cargueros puros."
+    },
+    {
+      "id": "lt-8-6-02",
+      "sectionId": "lt-8-6",
+      "question": "Distinga avión mixto, combi, convertible/quick change, carguero puro y super-transporte.",
+      "answer": "El mixto lleva pasajeros arriba y carga en la bodega inferior (A320, A330, B737 y B777). El combi lleva pasajeros y carga en la cubierta principal. El convertible o quick change pasa de pasaje a carga rápidamente. El carguero puro supera las 100 t (B747-400 ERF y B767-300F). El super-transporte traslada cargas indivisibles (Beluga, Antonov AN-124 y AN-225)."
+    },
+    {
+      "id": "lt-8-7-01",
+      "sectionId": "lt-8-7",
+      "question": "¿Qué es un ULD y cómo se interpreta su código de tres letras?",
+      "answer": "Un ULD (Unit Load Device) es un contenedor o pallet con red, certificado como parte estructural del avión. En el código de tres letras, la primera indica el tipo (A = contenedor, P = pallet), la segunda las dimensiones de la base y la tercera el contorno o la compatibilidad con el fuselaje."
+    },
+    {
+      "id": "lt-8-7-02",
+      "sectionId": "lt-8-7",
+      "question": "¿Qué exigencias tiene el embalaje aéreo y qué etiquetas se usan?",
+      "answer": "Debe resistir cambios de presión y temperatura y vibraciones; la madera debe cumplir la NIMF 15. Se usan etiquetas como “Este lado arriba”, “Frágil”, “Perecedero”, “Animales vivos”, “Material magnetizado” y CAO (Cargo Aircraft Only)."
+    },
+    {
+      "id": "lt-8-7-03",
+      "sectionId": "lt-8-7",
+      "question": "¿Cuáles son las nueve clases de mercancías peligrosas y qué documentos se exigen?",
+      "answer": "1) Explosivos; 2) gases; 3) líquidos inflamables; 4) sólidos inflamables; 5) comburentes y peróxidos; 6) tóxicas e infecciosas; 7) radiactivas; 8) corrosivos; 9) misceláneos (por ejemplo, baterías de litio). Se exigen la declaración del expedidor y el NOTOC al comandante."
+    },
+    {
+      "id": "lt-8-8-01",
+      "sectionId": "lt-8-8",
+      "question": "¿Qué establece el Convenio de Chicago de 1944 y cómo se agrupan las libertades del aire?",
+      "answer": "Establece que cada Estado tiene soberanía exclusiva y absoluta sobre su espacio aéreo. Las libertades son los derechos que los Estados se conceden para superar esas barreras. La 1.ª y la 2.ª son técnicas y tienen aceptación casi universal por el Acuerdo de Tránsito de 1944; de la 3.ª a la 5.ª son comerciales y se negocian en acuerdos bilaterales o regionales; de la 6.ª a la 9.ª son nuevas, no figuran en Chicago y surgen de la práctica y de los acuerdos de cielos abiertos."
+    },
+    {
+      "id": "lt-8-8-02",
+      "sectionId": "lt-8-8",
+      "question": "Explique las libertades 1.ª a 5.ª con un ejemplo de cada una.",
+      "answer": "1.ª (sobrevuelo): cruzar un país extranjero sin aterrizar; Iberia a Buenos Aires sobrevuela Brasil. 2.ª (escala técnica): aterrizar solo por combustible o emergencia, sin tráfico comercial; la misma aeronave carga combustible en São Paulo. 3.ª (salida): desembarcar en B lo embarcado en A; Iberia lleva pasajeros de Madrid a Ciudad de México. 4.ª (retorno): embarcar en B con destino a A; Iberia trae pasajeros de México a Madrid. 5.ª (más allá): tráfico entre B y C en una ruta que empieza o termina en A; Madrid–México–Miami, embarca en México y desembarca en EE.UU."
+    },
+    {
+      "id": "lt-8-8-03",
+      "sectionId": "lt-8-8",
+      "question": "Explique las libertades 6.ª a 9.ª.",
+      "answer": "6.ª (vía hub propio): transportar entre B y C con escala en A, como una 4.ª más una 3.ª; American Airlines Madrid–Miami–Toronto. 7.ª (base en el exterior): vuelos entre B y C sin tocar A; Air France Nueva York–Tokio. 8.ª (cabotaje consecutivo): cabotaje en B como extensión de un vuelo internacional de A; Air Canada Toronto–Londres–Edimburgo con pasajeros locales Londres–Edimburgo. 9.ª (cabotaje autónomo): vuelos domésticos en B sin conexión con A; Air Canada entre Manchester y Glasgow."
+    }
+  ]
+}

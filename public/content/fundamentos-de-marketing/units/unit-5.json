@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-5",
+  "sections": [
+    {
+      "id": "fm-5-1",
+      "number": "5.1",
+      "title": "Sistema de información de marketing (SIM)",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "SIM:",
+          "text": "elementos, instrumentos y procedimientos para obtener, registrar y analizar datos y transformarlos en información útil para decidir."
+        },
+        {
+          "type": "paragraph",
+          "text": "El circuito es datos, procesamiento e información. La investigación aporta métodos; los datos internos y externos se organizan en bases ágiles; el CRM permite segmentar y desarrollar marketing directo y relacional."
+        }
+      ]
+    },
+    {
+      "id": "fm-5-2",
+      "number": "5.2",
+      "title": "Investigación comercial: concepto, fines y aplicaciones",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Investigación comercial:",
+          "text": "investigación aplicada que usa métodos científicos para identificar y resolver problemas de marketing. Es más amplia que la investigación de mercados."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Fines", "text": "comprender el mercado y el entorno; identificar problemas y oportunidades; desarrollar y evaluar alternativas." },
+            { "term": "Función", "text": "apoya (no reemplaza) a la dirección: reduce incertidumbre, influye en la decisión y justifica su costo." }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Aplicaciones generales", "text": "mercado, potencial, segmentación y consumidor." },
+            { "term": "Producto", "text": "imagen, test de concepto, test de producto y de mercado." },
+            { "term": "Distribución", "text": "canales, localización y ambientación." },
+            { "term": "Precio", "text": "estructura, elasticidades y percepción." },
+            { "term": "Publicidad y RRPP", "text": "mensaje, medios, efectividad e imagen." },
+            { "term": "Ventas", "text": "rendimiento, motivación, territorios y cuotas." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-5-3",
+      "number": "5.3",
+      "title": "Fases de la investigación",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Fase", "Contenido", "Ante caída de ventas (ejemplo)"],
+          "rows": [
+            [
+              { "header": true, "text": "1. Diseño" },
+              { "text": "Problema, objetivos, tipo, hipótesis y variables." },
+              { "text": "¿Por qué cayeron las ventas? Hipótesis: el precio no es competitivo." }
+            ],
+            [
+              { "header": true, "text": "2. Obtención" },
+              { "text": "Fuentes, método, cuestionario, medio y muestra." },
+              { "text": "Ventas internas, INDEC; focus group y encuesta." }
+            ],
+            [
+              { "header": true, "text": "3. Tratamiento y análisis" },
+              { "text": "Edición (revisar), codificación (asignar números), grabación y análisis." },
+              { "text": "Cruzar ventas por zona, precio y cliente." }
+            ],
+            [
+              { "header": true, "text": "4. Interpretación e informe" },
+              { "text": "Confirmar o rechazar la hipótesis; informe escrito." },
+              { "text": "Concluir y proponer un plan." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-5-4",
+      "number": "5.4",
+      "title": "Tipos de investigación",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Tipo", "Fin", "Características"],
+          "rows": [
+            [
+              { "header": true, "text": "Exploratoria" },
+              { "text": "Descubrir ideas y precisar el problema." },
+              { "text": "Flexible; usa datos existentes, expertos y casos." }
+            ],
+            [
+              { "header": true, "text": "Descriptiva" },
+              { "text": "Describir, medir frecuencia, establecer relaciones y predecir." },
+              { "text": "La más usual; longitudinal (“película”: paneles o muestras distintas) o transversal (“foto”)." }
+            ],
+            [
+              { "header": true, "text": "Causal / experimental" },
+              { "text": "Establecer causa-efecto." },
+              { "text": "Hipótesis y tratamientos aplicados a unidades experimentales." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-5-5",
+      "number": "5.5",
+      "title": "Enfoques, datos, instrumentos y escalas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Criterio", "Cualitativa", "Cuantitativa"],
+          "rows": [
+            [{ "header": true, "text": "Muestra" }, { "text": "Pequeña." }, { "text": "Grande y representativa." }],
+            [{ "header": true, "text": "Instrumento" }, { "text": "Flexible: entrevista en profundidad, focus group, técnicas proyectivas." }, { "text": "Encuesta estructurada, preguntas cerradas." }],
+            [{ "header": true, "text": "Resultado" }, { "text": "Comprensión de motivaciones." }, { "text": "Mide y generaliza si respeta el muestreo." }]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Datos", "Primarios", "Secundarios"],
+          "rows": [
+            [{ "header": true, "text": "Origen" }, { "text": "Obtenidos para esta investigación." }, { "text": "Ya existen: internos o externos (INDEC, privados)." }],
+            [{ "header": true, "text": "Ventaja" }, { "text": "Pertinentes y específicos." }, { "text": "Baratos y rápidos." }],
+            [{ "header": true, "text": "Desventaja" }, { "text": "Tiempo y dinero." }, { "text": "Desactualizados o incompletos." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Observación:",
+          "text": "es objetiva y directa; lenta; no capta actitudes, intenciones ni el pasado."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Comunicación (encuesta, entrevista, focus group):",
+          "text": "es flexible y rápida, capta opiniones, pero puede sesgar."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Variables y escalas:",
+          "text": "se investigan comportamientos, atributos, actitudes u opiniones y motivaciones. Escalas: nominal (categorías), ordinal (orden), interválica (distancias iguales sin cero absoluto) y proporcional (cero absoluto)."
+        }
+      ]
+    },
+    {
+      "id": "fm-5-6",
+      "number": "5.6",
+      "title": "Diagnóstico: PEST y FODA",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lead": "PEST:",
+          "text": "análisis de factores políticos, económicos, sociales y tecnológicos."
+        },
+        {
+          "type": "table",
+          "columns": ["", "Positivo", "Negativo"],
+          "rows": [
+            [
+              { "header": true, "text": "Interno" },
+              { "text": "Fortalezas." },
+              { "text": "Debilidades." }
+            ],
+            [
+              { "header": true, "text": "Externo" },
+              { "text": "Oportunidades." },
+              { "text": "Amenazas." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fin del FODA: maximizar fortalezas y oportunidades, y minimizar debilidades y amenazas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el PDF marca como EXT el “plan de acción”; no se incorporó."
+        }
+      ]
+    }
+  ]
+}

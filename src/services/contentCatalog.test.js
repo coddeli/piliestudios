@@ -86,6 +86,7 @@ test("carga la materia completa desde el catálogo local", async () => {
 test("carga otra materia declarada sin requerir lógica específica por materia", async () => {
   const files = realContentFiles();
   const catalog = JSON.parse(files.get("content/catalog.json"));
+  const initialSubjectCount = catalog.subjects.length;
   catalog.subjects.push({
     id: "materia-prueba",
     title: "Materia de prueba",
@@ -150,7 +151,100 @@ test("carga otra materia declarada sin requerir lógica específica por materia"
   assert.equal(loaded.sections[0].section.plainText, "Contenido mínimo de una materia independiente.");
   assert.equal(loaded.flashcards[0].id, "demo-card-1");
   assert.deepEqual(loaded.practiceBySection["demo-1"], { open: [], multipleChoice: [] });
-  assert.equal(loaded.catalog.subjects.length, 2);
+  assert.equal(loaded.catalog.subjects.length, initialSubjectCount + 1);
+});
+
+test("carga las materias incorporadas con flashcards y prácticas completas", async () => {
+  const files = realContentFiles();
+  const { fetchImpl } = createFetch(files);
+  for (const subjectId of ["logistica-y-transporte", "fundamentos-de-marketing"]) {
+    const loaded = await loadSubjectContent({ subjectId, baseUrl: BASE_URL, fetchImpl });
+    assert.equal(loaded.subject.id, subjectId);
+    assert.ok(loaded.units.length > 0);
+    assert.ok(loaded.flashcards.length > 0);
+    assert.ok(loaded.flashcards.every((card) => card.id && card.sectionId && card.question && card.answer));
+    assert.equal(Object.keys(loaded.practiceBySection).length, loaded.sections.length);
+    assert.ok(loaded.sections.every(({ section }) => section.plainText.length > 0));
+    for (const practice of Object.values(loaded.practiceBySection)) {
+      assert.ok(Array.isArray(practice.open) && Array.isArray(practice.multipleChoice));
+      assert.ok(practice.open.length > 0 && practice.multipleChoice.length > 0);
+    }
+  }
+});
+
+test("detecta referencias rotas en las materias incorporadas", async () => {
+  const cases = [
+    {
+      label: "flashcard de Marketing a un apartado inexistente",
+      subjectId: "fundamentos-de-marketing",
+      file: "content/fundamentos-de-marketing/flashcards/unit-2.json",
+      mutate(data) {
+        data.cards[0].sectionId = "fm-99-99";
+      },
+      expected: /fm-99-99/,
+    },
+    {
+      label: "práctica de Logística con un apartado inexistente",
+      subjectId: "logistica-y-transporte",
+      file: "content/logistica-y-transporte/practice/unit-4.json",
+      mutate(data) {
+        const [firstSection] = Object.keys(data.sections);
+        data.sections["lt-99-99"] = data.sections[firstSection];
+      },
+      expected: /lt-99-99/,
+    },
+    {
+      label: "práctica de Marketing que no cubre un apartado",
+      subjectId: "fundamentos-de-marketing",
+      file: "content/fundamentos-de-marketing/practice/unit-9.json",
+      mutate(data) {
+        delete data.sections[Object.keys(data.sections)[0]];
+      },
+      expected: /no cubre el apartado/,
+    },
+    {
+      label: "contenido de Logística con unitId cruzado",
+      subjectId: "logistica-y-transporte",
+      file: "content/logistica-y-transporte/units/unit-7.json",
+      mutate(data) {
+        data.unitId = "unit-6";
+      },
+      expected: /no coincide con la unidad/,
+    },
+  ];
+
+  for (const { label, subjectId, file, mutate, expected } of cases) {
+    const files = realContentFiles();
+    const data = JSON.parse(files.get(file));
+    mutate(data);
+    files.set(file, data);
+    const { fetchImpl } = createFetch(files);
+    await assert.rejects(
+      loadSubjectContent({ subjectId, baseUrl: BASE_URL, fetchImpl }),
+      (error) => {
+        assert.ok(error instanceof ContentValidationError, label);
+        assert.match(error.message, expected, label);
+        return true;
+      },
+      label,
+    );
+  }
+});
+
+test("rechaza una fuente de materia vacía", async () => {
+  const files = realContentFiles();
+  const subject = JSON.parse(files.get("content/logistica-y-transporte/subject.json"));
+  subject.source = "   ";
+  files.set("content/logistica-y-transporte/subject.json", subject);
+  const { fetchImpl } = createFetch(files);
+  await assert.rejects(
+    loadSubjectContent({ subjectId: "logistica-y-transporte", baseUrl: BASE_URL, fetchImpl }),
+    (error) => {
+      assert.ok(error instanceof ContentValidationError);
+      assert.match(error.message, /source debe ser un texto no vacío/);
+      return true;
+    },
+  );
 });
 
 test("un archivo ausente produce un error de carga explícito", async () => {

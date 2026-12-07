@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-7",
+  "sections": {
+    "fm-7-1": {
+      "open": [
+        {
+          "id": "fm-p-7-1-o1",
+          "question": "Explique por qué se dice que el precio es el único instrumento del marketing que genera ingresos y qué efecto psicológico produce. Mencione otros nombres que recibe el precio.",
+          "reference": "El precio es el único instrumento que genera ingresos; los demás generan costos. Tiene efecto psicológico precio-calidad: el comprador asocia un precio alto con mayor calidad. Además es de corto plazo y flexible, es competitivo y una guerra de precios es peligrosa, y a veces es la única información disponible para el comprador. Otros nombres son honorarios, alquiler, cuota, sueldo, flete e incentivo."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-7-1-m1",
+          "question": "¿Qué característica distingue al precio del resto del marketing mix?",
+          "options": [
+            "Es el único instrumento que genera ingresos.",
+            "No influye en la percepción de calidad.",
+            "Es el único instrumento controlable.",
+            "Es el instrumento de más largo plazo."
+          ],
+          "correctIndex": 0,
+          "explanation": "El precio es el único instrumento que genera ingresos; además es de corto plazo y flexible, y tiene efecto psicológico precio-calidad."
+        }
+      ]
+    },
+    "fm-7-2": {
+      "open": [
+        {
+          "id": "fm-p-7-2-o1",
+          "question": "Ordene los condicionantes del precio y explique por qué la interacción con el resto del marketing mix y la dificultad de estimar la demanda son relevantes.",
+          "reference": "El orden es: 1) marco legal; 2) mercado y competencia; 3) objetivos de la empresa; 4) partes interesadas (intermediarios, proveedores, competidores, gobierno, sociedad, accionistas, trabajadores y acreedores); 5) interdependencia de demandas o elasticidad cruzada; 6) interacción con el resto del marketing mix; 7) dificultad de estimar la demanda; 8) costos y curva de experiencia; 9) ciclo de vida del producto. La interacción con el mix importa porque el precio debe ser coherente con el producto, la plaza y la promoción. La dificultad de estimar la demanda importa porque el precio se fija antes de conocer la respuesta del mercado."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-7-2-m1",
+          "question": "¿Cuál es el primer condicionante del precio en el orden del apunte?",
+          "options": [
+            "Los objetivos de la empresa.",
+            "El marco legal.",
+            "El ciclo de vida del producto.",
+            "Los costos y la curva de experiencia."
+          ],
+          "correctIndex": 1,
+          "explanation": "El orden comienza por el marco legal, seguido por mercado y competencia, objetivos de la empresa y las demás partes interesadas."
+        }
+      ]
+    },
+    "fm-7-3": {
+      "open": [
+        {
+          "id": "fm-p-7-3-o1",
+          "question": "Compare los métodos de fijación de precio basados en costos, competencia y demanda. ¿Dónde se ubica la zona de decisión del precio?",
+          "reference": "Los costos incluyen costo más margen, precio objetivo y punto muerto; son objetivos y fijan el límite inferior, pero ignoran el valor percibido. La competencia usa referencia al líder o seguidor y ajuste por calidad, distribución y servicios; el precio puede ser similar, mayor o menor. La demanda usa valor percibido, psicología y elasticidad por segmento; es subjetiva y fija el límite superior. La zona de decisión está entre el límite inferior de los costos y el límite superior de la demanda."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-7-3-m1",
+          "question": "¿Qué método fija el límite superior del precio?",
+          "options": [
+            "El método de costo más margen.",
+            "El método basado en la competencia.",
+            "El método basado en los costos.",
+            "El método basado en la demanda."
+          ],
+          "correctIndex": 3,
+          "explanation": "La demanda, con el valor percibido y la elasticidad, fija el límite superior. Los costos fijan el límite inferior y la competencia ubica el precio en relación con el mercado."
+        }
+      ]
+    },
+    "fm-7-4": {
+      "open": [
+        {
+          "id": "fm-p-7-4-o1",
+          "question": "Explique cómo se calcula la elasticidad precio y cuándo la demanda es elástica o inelástica. Luego explique el teorema del beneficio máximo de la teoría económica y por qué es insuficiente para el marketing.",
+          "reference": "La elasticidad precio es el cambio porcentual de la cantidad dividido por el cambio porcentual del precio; normalmente es negativa. En valor absoluto, si es mayor que 1 la demanda es elástica; si es menor que 1, inelástica. La teoría económica sostiene que el beneficio es máximo cuando el ingreso marginal iguala al costo marginal, en el corto plazo y con información perfecta. Es insuficiente para marketing porque ignora a las otras partes, el mix y la incertidumbre."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-7-4-m1",
+          "question": "Si el valor absoluto de la elasticidad precio es mayor que 1, ¿cómo es la demanda?",
+          "options": [
+            "Elástica.",
+            "Inelástica.",
+            "Independiente.",
+            "Complementaria."
+          ],
+          "correctIndex": 0,
+          "explanation": "En valor absoluto, una elasticidad mayor que 1 indica demanda elástica; menor que 1, inelástica."
+        }
+      ]
+    },
+    "fm-7-5": {
+      "open": [
+        {
+          "id": "fm-p-7-5-o1",
+          "question": "Resuelva un caso con CF 240.000, CVU 60, Q 8.000 y margen del 20%: calcule el costo total unitario y el precio costo más margen; con P = 100, calcule el punto muerto en unidades y en pesos; y calcule el precio necesario para un beneficio de 80.000 con Q = 8.000.",
+          "reference": "CTU = CVU + CF / Q = 60 + 240.000/8.000 = 60 + 30 = $90. PV = CTU × (1 + m) = 90 × 1,20 = $108. Con P = 100, Qe = CF / (P − CVU) = 240.000/(100 − 60) = 6.000 unidades; Ie = P × Qe = 100 × 6.000 = $600.000. Para B = 80.000 y Q = 8.000: P = CVU + (CF + B)/Q = 60 + (240.000 + 80.000)/8.000 = 60 + 40 = $100. A $100 y 8.000 unidades se supera el punto muerto en 2.000 unidades × 40 = $80.000."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-7-5-m1",
+          "question": "¿Cuál es la fórmula del punto muerto en unidades?",
+          "options": [
+            "Qe = CF / (P − CVU).",
+            "Qe = (CF + B) / P.",
+            "Qe = CTU × (1 + m).",
+            "Qe = P × Q − CF."
+          ],
+          "correctIndex": 0,
+          "explanation": "El punto muerto en unidades es CF / (P − CVU). (CF + B)/P no corresponde y CTU × (1 + m) es el precio costo más margen."
+        }
+      ]
+    }
+  }
+}

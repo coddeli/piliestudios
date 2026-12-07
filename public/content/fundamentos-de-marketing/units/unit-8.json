@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-8",
+  "sections": [
+    {
+      "id": "fm-8-1",
+      "number": "8.1",
+      "title": "Concepto y actividades de la distribución",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La distribución conecta producción y consumo: pone el producto a disposición del consumidor final cuando y donde lo necesita. Crea utilidad de tiempo, lugar y posesión. También implica información, promoción y presentación en el punto de venta."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "text": "Diseño y selección del canal." },
+            { "text": "Localización y dimensión de los puntos de venta." },
+            { "text": "Logística o distribución física: transporte, almacenamiento, pedidos, existencias, embalaje y entrega." },
+            { "text": "Dirección de las relaciones internas del canal: cooperación, armonía y conflictos." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-8-2",
+      "number": "8.2",
+      "title": "Canal e intermediarios",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Canal de distribución:",
+          "text": "ruta del producto del productor al consumidor; personas u organizaciones interdependientes. Se analiza con enfoque funcional (flujo de productos) e institucional (estructura)."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Intermediarios comerciales", "text": "mayoristas y minoristas; compran, adquieren la propiedad y revenden." },
+            { "term": "Agentes", "text": "buscan clientes y negocian en nombre del productor sin asumir la propiedad." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Puede no haber intermediarios o puede haber sucursales propias."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Funciones:",
+          "text": "reducir transacciones; adecuar oferta y demanda; crear surtido; mover el producto; realizar actividades de marketing (merchandising); transmitir la propiedad; financiar; prestar servicios adicionales y asumir riesgos."
+        }
+      ]
+    },
+    {
+      "id": "fm-8-3",
+      "number": "8.3",
+      "title": "Tipos de canal y cobertura",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Canal", "Estructura", "Típico"],
+          "rows": [
+            [{ "header": true, "text": "Directo" }, { "text": "Sin intermediarios." }, { "text": "Industrial y servicios." }],
+            [{ "header": true, "text": "Corto" }, { "text": "Un único intermediario." }, { "text": "Industriales." }],
+            [{ "header": true, "text": "Largo" }, { "text": "Fabricante, mayorista, minorista y consumidor (mínimo)." }, { "text": "Consumo de conveniencia o compra frecuente." }]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Cobertura", "Característica", "Adecuada para"],
+          "rows": [
+            [
+              { "header": true, "text": "Exclusiva" },
+              { "text": "Un solo punto por territorio; el minorista no vende competencia; el fabricante garantiza exclusividad; mucho control." },
+              { "text": "Imagen de marca; mucho esfuerzo de venta y servicio técnico." }
+            ],
+            [
+              { "header": true, "text": "Selectiva" },
+              { "text": "Pocos puntos elegidos por volumen, imagen o servicios; el minorista puede vender competencia." },
+              { "text": "Compra esporádica." }
+            ],
+            [
+              { "header": true, "text": "Intensiva" },
+              { "text": "La mayor cantidad de puntos posible." },
+              { "text": "Conveniencia, frecuencia, baja implicación." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-8-4",
+      "number": "8.4",
+      "title": "Factores que condicionan el canal",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "text": "Mercado: cantidad, dispersión y frecuencia de compra." },
+            { "text": "Producto: precio (caro, directa o exclusiva), estacionalidad, rotación, configuración y complejidad, moda y novedad, servicios posventa y prestigio, gama." },
+            { "text": "Intermediarios: disponibilidad, eficiencia y objetivos compatibles." },
+            { "text": "Competencia." },
+            { "text": "Estrategia comercial." },
+            { "text": "Recursos y costos: la venta directa tiene costos fijos altos; los intermediarios generan más costos variables." },
+            { "text": "Limitaciones legales." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Push:",
+          "text": "se incentiva al canal para que promueva el producto; requiere distribuidores capacitados."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Pull:",
+          "text": "se promueve directamente al consumidor; exige menos al canal y más promoción del fabricante."
+        }
+      ]
+    },
+    {
+      "id": "fm-8-5",
+      "number": "8.5",
+      "title": "Relaciones entre miembros del canal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lead": "Cooperación:",
+          "text": "el distribuidor actúa como socio comercial; objetivos y estrategias armónicos."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Conflicto vertical", "text": "entre miembros de distintos niveles." },
+            { "term": "Conflicto horizontal", "text": "entre miembros del mismo nivel." },
+            { "term": "Causas", "text": "objetivos contrapuestos, perjuicios, falta de colaboración y estímulos." }
+          ]
+        },
+        {
+          "type": "definition",
+          "term": "Poder:",
+          "text": "capacidad de controlar las variables de decisión de marketing de otro miembro de otro nivel."
+        },
+        {
+          "type": "table",
+          "columns": ["Poder", "Base"],
+          "rows": [
+            [{ "header": true, "text": "Coercitivo" }, { "text": "Amenaza de perjuicio económico." }],
+            [{ "header": true, "text": "No coercitivo: recompensa" }, { "text": "Beneficio o compensación económica." }],
+            [{ "header": true, "text": "No coercitivo: experto" }, { "text": "Experiencia y conocimiento." }],
+            [{ "header": true, "text": "No coercitivo: referencia" }, { "text": "Liderazgo y prestigio." }],
+            [{ "header": true, "text": "No coercitivo: legítimo" }, { "text": "Autoridad otorgada por contrato o acuerdo." }],
+            [{ "header": true, "text": "No coercitivo: persuasión" }, { "text": "Convencer a otros de una idea." }]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-8-6",
+      "number": "8.6",
+      "title": "Integración, mayoristas y minoristas",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Integración vertical", "text": "dos o más miembros de distinto nivel, dirigidos por uno de ellos; se da entre empresas no competidoras." },
+            { "term": "Integración horizontal", "text": "entre empresas competidoras del mismo nivel." }
+          ]
+        },
+        {
+          "type": "definition",
+          "term": "Mayorista:",
+          "text": "vende a minoristas, a otros mayoristas o a fabricantes, no al consumidor final. Actúa como agente de venta del proveedor y de compra del cliente; crea utilidad de tiempo, lugar y posesión."
+        },
+        {
+          "type": "definition",
+          "term": "Minorista:",
+          "text": "vende al consumidor final; es el último eslabón y el contacto con el mercado; puede potenciar o alterar las acciones del fabricante. Se clasifica por actividad, propiedad o vinculación, ubicación y estrategia."
+        }
+      ]
+    },
+    {
+      "id": "fm-8-7",
+      "number": "8.7",
+      "title": "Merchandising, franquicias y comercio electrónico",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lead": "Factores del merchandising:",
+          "text": "grandes superficies, autoservicio, grandes inversiones, aumento de la competencia y aumento del consumo."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Acciones:",
+          "text": "presentación, pruebas, degustaciones, ambientación y publicidad."
+        },
+        {
+          "type": "definition",
+          "term": "Franquicias:",
+          "text": "contrato de servicios, bienes y cesión de marca; el franquiciado paga una cuota inicial y un porcentaje de los ingresos, y cumple las condiciones."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Comercio electrónico:",
+          "text": "es útil para productos digitalizables, estandarizados e intangibles; reduce la dependencia de distribuidores, baja costos y amplía alcance y comodidad. Se desarrolla menos cuando el producto requiere prueba o inspección visual."
+        }
+      ]
+    }
+  ]
+}

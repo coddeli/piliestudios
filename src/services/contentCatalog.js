@@ -120,6 +120,7 @@ export function validateSubject(subject, catalogEntry = null, label = "Los metad
   }
   assertNonEmptyString(subject.title, `${label}.title`);
   assertNonEmptyString(subject.description, `${label}.description`);
+  if (subject.source !== undefined) assertNonEmptyString(subject.source, `${label}.source`);
   assertArray(subject.units, `${label}.units`);
   if (!subject.units.length) {
     throw new ContentValidationError(`${label} debe declarar al menos una unidad.`);
@@ -286,9 +287,6 @@ export function validateSubjectContent({ units, flashcards, practiceBySection, s
   for (const sectionId of sectionIdSet) {
     if (!Object.hasOwn(practiceBySection, sectionId)) {
       throw new ContentValidationError(`${label}: falta la práctica del apartado ${sectionId}.`);
-    }
-    if (!flashcards.some((card) => card.sectionId === sectionId)) {
-      throw new ContentValidationError(`${label}: el apartado ${sectionId} no tiene flashcards.`);
     }
   }
 

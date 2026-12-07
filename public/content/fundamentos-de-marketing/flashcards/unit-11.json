@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-11",
+  "cards": [
+    {
+      "id": "fm-11-1-01",
+      "sectionId": "fm-11-1",
+      "question": "Distinga necesidad, deseo y demanda; y consumidor de cliente.",
+      "answer": "Necesidad es carencia; deseo es la forma de satisfacerla; demanda es el deseo con poder de compra. Consumidor es quien usa el producto; cliente es quien lo compra."
+    },
+    {
+      "id": "fm-11-1-02",
+      "sectionId": "fm-11-1",
+      "question": "Distinga estratégico de táctico; y segmentar, diferenciar y posicionar.",
+      "answer": "Estratégico responde al qué (segmentación, diferenciación y posicionamiento); táctico, al cómo (4P). Segmentar es dividir el mercado; diferenciar es distinguir la oferta; posicionar es ocupar un lugar en la mente."
+    },
+    {
+      "id": "fm-11-1-03",
+      "sectionId": "fm-11-1",
+      "question": "Distinga microentorno de macroentorno; demanda primaria de derivada; y complementarios de sustitutos.",
+      "answer": "Micro es lo cercano; macro, lo general. Demanda primaria es la de consumo final; derivada, la de producción. Complementarios tienen elasticidad cruzada negativa; sustitutos, positiva."
+    },
+    {
+      "id": "fm-11-1-04",
+      "sectionId": "fm-11-1",
+      "question": "Distinga datos primarios de secundarios; e identidad de imagen.",
+      "answer": "Primarios son los obtenidos para esta investigación; secundarios, los que ya existen. Identidad es lo que la marca quiere ser; imagen es cómo la ven."
+    },
+    {
+      "id": "fm-11-1-05",
+      "sectionId": "fm-11-1",
+      "question": "Distinga amplitud, longitud y profundidad; y relleno de estiramiento.",
+      "answer": "Amplitud es el número de líneas; longitud, el total de artículos; profundidad, las variantes de cada producto. Relleno agrega productos dentro de los extremos; estiramiento, en los extremos."
+    },
+    {
+      "id": "fm-11-1-06",
+      "sectionId": "fm-11-1",
+      "question": "Distinga difusión de adopción; y publicidad, propaganda y RRPP.",
+      "answer": "Difusión es el proceso en el mercado (comunicación); adopción es la decisión individual. Publicidad es pagada y controlada; propaganda controla el medio; RRPP buscan confianza e imagen."
+    },
+    {
+      "id": "fm-11-1-07",
+      "sectionId": "fm-11-1",
+      "question": "Distinga integración vertical de horizontal; y canal directo, corto y largo.",
+      "answer": "Vertical: distinto nivel, empresas no competidoras. Horizontal: mismo nivel, competidoras. Canal directo: sin intermediarios; corto: uno; largo: fabricante, mayorista, minorista y consumidor."
+    },
+    {
+      "id": "fm-11-1-08",
+      "sectionId": "fm-11-1",
+      "question": "Distinga push de pull; e inseparabilidad, caducidad y heterogeneidad.",
+      "answer": "Push empuja hacia el canal; pull atrae al consumidor. Inseparabilidad es simultaneidad; caducidad, no poder almacenar; heterogeneidad, calidad variable."
+    },
+    {
+      "id": "fm-11-1-09",
+      "sectionId": "fm-11-1",
+      "question": "Distinga procesos, personas y evidencia física; y marketing social de marketing con causa.",
+      "answer": "Procesos es cómo se presta; personas, quién lo presta; evidencia, las señales tangibles. Marketing social promueve ideas y conductas; marketing con causa es una empresa que apoya una causa para vender."
+    }
+  ]
+}

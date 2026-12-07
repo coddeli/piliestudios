@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-2",
+  "sections": [
+    {
+      "id": "fm-2-1",
+      "number": "2.1",
+      "title": "Concepto y límites del mercado",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Mercado:",
+          "text": "personas u organizaciones que necesitan un producto, desean o pueden comprarlo y tienen capacidad económica y legal. Su comportamiento se mide por la demanda."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Actual", "text": "demanda hoy." },
+            { "term": "Potencial", "text": "máximo de compradores disponibles para el sector en un período; con estímulos pueden demandar." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Límites (no inamovibles):",
+          "text": "físicos (geográficos); características del consumidor (demográficas, socioeconómicas, étnicas, culturales); uso del producto (los más modificables: nuevas aplicaciones amplían el mercado)."
+        }
+      ]
+    },
+    {
+      "id": "fm-2-2",
+      "number": "2.2",
+      "title": "Clasificación del mercado",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Según el comprador: particulares", "text": "consumo propio." },
+            { "term": "Según el comprador: empresas", "text": "demanda derivada; se clasifican por tamaño, actividad y propiedad." },
+            { "term": "Según el comprador: organismos públicos", "text": "demanda derivada, sin fin económico; se clasifican por territorio y centralización." },
+            { "term": "Según el comprador: otras instituciones", "text": "organizaciones no incluidas en las anteriores." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Según el producto:",
+          "text": "agropecuarios y del mar, materias primas, manufacturados, servicios, activos financieros e ideas."
+        }
+      ]
+    },
+    {
+      "id": "fm-2-3",
+      "number": "2.3",
+      "title": "Competencia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Competencia", "Oferentes / demandantes", "Producto y barreras"],
+          "rows": [
+            [
+              { "header": true, "text": "Monopolio" },
+              { "text": "1 / muchos" },
+              { "text": "Muchas barreras de entrada." }
+            ],
+            [
+              { "header": true, "text": "Oligopolio" },
+              { "text": "Pocos / muchos" },
+              { "text": "No desarrollado en el apunte de cátedra." }
+            ],
+            [
+              { "header": true, "text": "Monopolística" },
+              { "text": "Muchos / muchos" },
+              { "text": "Diferenciado; la más frecuente." }
+            ],
+            [
+              { "header": true, "text": "Perfecta" },
+              { "text": "Muchos / muchos" },
+              { "text": "Homogéneo (cereales)." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La competencia es una restricción para la estrategia. Principios: quien sobrevive tiene una ventaja única; a mayor similitud, más competencia; si coexisten competidores distintos, cada uno tiene una ventaja distinta; coexisten en equilibrio. Preguntas de análisis: quiénes son, cuál es la intensidad, qué efecto tienen en la estructura, qué efecto tienen en las decisiones y cómo se logra ventaja."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Datos para analizarla:",
+          "text": "generales, de innovación, de fabricación, de marketing, financieros y de dirección. El benchmarking compara eficiencia y prácticas con referentes para corregir brechas, mejorar e innovar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el PDF marca como EXT las “barreras de entrada” desagregadas y las cinco fuerzas de Porter; no se incorporaron."
+        }
+      ]
+    },
+    {
+      "id": "fm-2-4",
+      "number": "2.4",
+      "title": "Consumo e instituciones",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lead": "Estructura del consumo:",
+          "text": "cuántos son, ingresos, nivel de vida, cómo gastan, dónde está el potencial y capacidad de compra."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Instituciones directas", "text": "proveedores e intermediarios; generan transacciones." },
+            { "term": "Instituciones indirectas", "text": "facilitan, promueven, informan, protegen al consumidor y controlan normas." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-2-5",
+      "number": "2.5",
+      "title": "Microentorno y macroentorno",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Criterio", "Microentorno", "Macroentorno"],
+          "rows": [
+            [
+              { "header": true, "text": "Cercanía" },
+              { "text": "Próximo; efecto inmediato." },
+              { "text": "General; efecto menos inmediato, afecta a toda la sociedad." }
+            ],
+            [
+              { "header": true, "text": "Factores" },
+              { "text": "Proveedores, intermediarios, competencia, mercado e instituciones." },
+              { "text": "Demográfico, económico, sociocultural, legal, político, tecnológico y medioambiental." }
+            ],
+            [
+              { "header": true, "text": "Control" },
+              { "text": "No controlable (influencia limitada)." },
+              { "text": "No controlable." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Factores del macroentorno:",
+          "text": "demográfico (natalidad, edad, familias, movimientos); económico (PBI, inflación, desempleo, tasas, políticas, tipo de cambio); sociocultural (valores, estilos de vida, educación); legal (leyes, jurisprudencia, tratados); político (sistema, libertades, grupos de poder); tecnológico (innovación, patentes, I+D)."
+        }
+      ]
+    },
+    {
+      "id": "fm-2-6",
+      "number": "2.6",
+      "title": "Aplicación a Argentina (ejemplo hipotético)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Macro", "Efecto micro", "Respuesta en el mix"],
+          "rows": [
+            [
+              { "header": true, "text": "Devaluación" },
+              { "text": "El proveedor encarece insumos importados." },
+              { "text": "Producto: sustituir insumos. Precio: ajustar. Plaza: negociar stock. Promoción: comunicar valor." }
+            ],
+            [
+              { "header": true, "text": "Inflación" },
+              { "text": "Los supermercados piden plazos; avanzan las marcas blancas." },
+              { "text": "Envases chicos, cuotas y descuentos." }
+            ],
+            [
+              { "header": true, "text": "Ley de etiquetado frontal" },
+              { "text": "Competidores y proveedores reformulan." },
+              { "text": "Cambiar fórmula, envase y mensaje." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-2-7",
+      "number": "2.7",
+      "title": "Demanda",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La demanda se define por: mercado total, segmento o individuo; clase de producto o marca; territorio; período; demanda primaria (consumo final) o derivada (procesos productivos)."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Medir", "text": "potencial = interesados alcanzables con marketing; se usan unidades físicas, valores monetarios (Q × P) y participación de mercado." },
+            { "term": "Explicar", "text": "variables controlables y no controlables, su influencia, interacción y cuantificación." },
+            { "term": "Pronosticar", "text": "prever a partir del pasado y del presente." }
+          ]
+        },
+        {
+          "type": "definition",
+          "term": "Elasticidad cruzada:",
+          "text": "Δ% cantidad de A / Δ% precio de B. Negativa: complementarios (baja el precio de B, sube la demanda de A). Positiva: sustitutos (sube el precio de B, sube la demanda de A). Cero: independientes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-5",
+  "sections": {
+    "fm-5-1": {
+      "open": [
+        {
+          "id": "fm-p-5-1-o1",
+          "question": "Una empresa recibe datos de ventas, encuestas y reclamos. Explique cómo el SIM los convierte en decisiones y qué papel cumple el CRM.",
+          "reference": "El SIM obtiene, registra y analiza esos datos y los transforma en información útil para decidir; su circuito es datos, procesamiento e información. La investigación aporta métodos, los datos internos y externos se organizan en bases ágiles, y el CRM permite segmentar y desarrollar marketing directo y relacional."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-5-1-m1",
+          "question": "¿Qué componente del SIM permite segmentar y desarrollar marketing directo y relacional?",
+          "options": [
+            "El PEST.",
+            "El CRM.",
+            "La investigación comercial.",
+            "El FODA."
+          ],
+          "correctIndex": 1,
+          "explanation": "El CRM permite segmentar y desarrollar marketing directo y relacional dentro del SIM. El PEST y el FODA son herramientas de diagnóstico y la investigación comercial aporta métodos."
+        }
+      ]
+    },
+    "fm-5-2": {
+      "open": [
+        {
+          "id": "fm-p-5-2-o1",
+          "question": "Distinga la investigación comercial de la investigación de mercados y explique sus fines y su función respecto de la dirección.",
+          "reference": "La investigación comercial es una investigación aplicada que usa métodos científicos para identificar y resolver problemas de marketing; es más amplia que la investigación de mercados. Sus fines son comprender el mercado y el entorno, identificar problemas y oportunidades, y desarrollar y evaluar alternativas. Su función es apoyar, no reemplazar, a la dirección: reduce incertidumbre, influye en la decisión y justifica su costo."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-5-2-m1",
+          "question": "¿Qué relación tiene la investigación comercial con la dirección de la empresa?",
+          "options": [
+            "La reemplaza en la toma de decisiones.",
+            "Es independiente de los objetivos de marketing.",
+            "Solo sirve para justificar decisiones ya tomadas.",
+            "La apoya y reduce incertidumbre, pero no la reemplaza."
+          ],
+          "correctIndex": 3,
+          "explanation": "La investigación comercial apoya a la dirección: reduce incertidumbre, influye en la decisión y justifica su costo, pero no reemplaza la función directiva."
+        }
+      ]
+    },
+    "fm-5-3": {
+      "open": [
+        {
+          "id": "fm-p-5-3-o1",
+          "question": "Ordene las cuatro fases de la investigación comercial y explique en qué consisten la edición y la codificación.",
+          "reference": "Las fases son: 1) diseño (problema, objetivos, tipo, hipótesis y variables); 2) obtención (fuentes, método, cuestionario, medio y muestra); 3) tratamiento y análisis; 4) interpretación e informe. La edición consiste en revisar los datos y la codificación en asignar números a las respuestas para poder analizarlas. En la última fase se confirma o rechaza la hipótesis y se presenta el informe escrito."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-5-3-m1",
+          "question": "¿En qué fase se confirma o rechaza la hipótesis y se elabora el informe escrito?",
+          "options": [
+            "En la obtención.",
+            "En el tratamiento y análisis.",
+            "En la interpretación e informe.",
+            "En el diseño."
+          ],
+          "correctIndex": 2,
+          "explanation": "La interpretación e informe cierra la investigación: confirma o rechaza la hipótesis y presenta el informe escrito. El diseño define el problema y las hipótesis."
+        }
+      ]
+    },
+    "fm-5-4": {
+      "open": [
+        {
+          "id": "fm-p-5-4-o1",
+          "question": "El gerente pide una “foto” del mercado en un momento y luego una “película” de su evolución. ¿Qué diseño corresponde a cada caso y en qué tipo de investigación se ubican?",
+          "reference": "La “foto” es un diseño transversal y la “película” un diseño longitudinal, con paneles o muestras distintas a lo largo del tiempo. Ambos pertenecen a la investigación descriptiva, que describe, mide frecuencia, establece relaciones y predice. La exploratoria busca ideas y la causal establece causa-efecto."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-5-4-m1",
+          "question": "¿Qué tipo de investigación busca establecer una relación de causa-efecto?",
+          "options": [
+            "La causal o experimental.",
+            "La exploratoria.",
+            "La descriptiva.",
+            "La transversal."
+          ],
+          "correctIndex": 0,
+          "explanation": "La causal o experimental aplica tratamientos a unidades experimentales para establecer causa-efecto. La exploratoria precisa el problema y la descriptiva describe y mide."
+        }
+      ]
+    },
+    "fm-5-5": {
+      "open": [
+        {
+          "id": "fm-p-5-5-o1",
+          "question": "Distinga la investigación cualitativa de la cuantitativa y los datos primarios de los secundarios. Luego explique las escalas nominal, ordinal, interválica y proporcional.",
+          "reference": "La cualitativa usa muestra pequeña e instrumentos flexibles (entrevista en profundidad, focus group y técnicas proyectivas) y busca comprender motivaciones. La cuantitativa usa muestra grande y representativa, encuesta estructurada y preguntas cerradas, y mide y generaliza si respeta el muestreo. Los datos primarios se obtienen para esta investigación y son pertinentes y específicos, pero cuestan tiempo y dinero; los secundarios ya existen (internos o externos como INDEC) y son baratos y rápidos, pero pueden estar desactualizados o incompletos. Las escalas son: nominal (categorías), ordinal (orden), interválica (distancias iguales sin cero absoluto) y proporcional (con cero absoluto)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-5-5-m1",
+          "question": "¿Qué escala tiene distancias iguales y un cero absoluto?",
+          "options": [
+            "La proporcional.",
+            "La nominal.",
+            "La ordinal.",
+            "La interválica."
+          ],
+          "correctIndex": 0,
+          "explanation": "La escala proporcional tiene cero absoluto. La nominal solo usa categorías, la ordinal orden y la interválica distancias iguales sin cero absoluto."
+        }
+      ]
+    },
+    "fm-5-6": {
+      "open": [
+        {
+          "id": "fm-p-5-6-o1",
+          "question": "Clasifique en la matriz FODA: buena reputación, aparición de un competidor nuevo, ley favorable y planta obsoleta.",
+          "reference": "La buena reputación es una fortaleza (interno positivo); el competidor nuevo, una amenaza (externo negativo); la ley favorable, una oportunidad (externo positivo); y la planta obsoleta, una debilidad (interno negativo). El fin del FODA es maximizar fortalezas y oportunidades y minimizar debilidades y amenazas. El PEST analiza los factores políticos, económicos, sociales y tecnológicos."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-5-6-m1",
+          "question": "En el FODA, ¿qué son las fortalezas?",
+          "options": [
+            "Factores internos positivos.",
+            "Factores externos positivos.",
+            "Factores internos negativos.",
+            "Factores externos negativos."
+          ],
+          "correctIndex": 0,
+          "explanation": "Las fortalezas son internas y positivas; las debilidades internas y negativas; las oportunidades externas y positivas; las amenazas externas y negativas."
+        }
+      ]
+    }
+  }
+}

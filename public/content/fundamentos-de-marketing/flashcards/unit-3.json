@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-3",
+  "cards": [
+    {
+      "id": "fm-3-1-01",
+      "sectionId": "fm-3-1",
+      "question": "¿Qué es el comportamiento del consumidor y cómo lo define Schiffman y Kanuk?",
+      "answer": "Son las actividades que realiza una persona u organización desde que tiene una necesidad hasta que compra y usa el producto. Schiffman y Kanuk lo definen como la conducta que el consumidor manifiesta al buscar, comprar, utilizar, evaluar y desechar los productos que satisfarán sus necesidades."
+    },
+    {
+      "id": "fm-3-1-02",
+      "sectionId": "fm-3-1",
+      "question": "¿Qué aspectos, finalidades y dificultades presenta el estudio del comportamiento del consumidor?",
+      "answer": "Aspectos: compra o adquisición (incluye el pago), uso o consumo final (propio o de terceros) y factores internos y externos; el consumidor puede ser final u organizacional. Finalidad: identificar necesidades actuales y futuras, mejorar la comunicación, obtener confianza y fidelidad y planificar mejor la acción comercial; al consumidor le facilita la compra y a la empresa le sube demanda, participación y rentabilidad. Dificultades: es complejo por la cantidad de factores, cambia con el ciclo de vida del producto y varía según el tipo de producto (interés y riesgo)."
+    },
+    {
+      "id": "fm-3-2-01",
+      "sectionId": "fm-3-2",
+      "question": "¿Qué plantea el enfoque económico del comportamiento del consumidor y cuáles son sus límites?",
+      "answer": "Plantea una elección racional: el consumidor conoce sus deseos y su única motivación es maximizar la utilidad. No contempla el proceso de decisión."
+    },
+    {
+      "id": "fm-3-2-02",
+      "sectionId": "fm-3-2",
+      "question": "¿Qué aportan el enfoque psicológico y el motivacional?",
+      "answer": "El psicológico suma variables económicas, psicológicas (internas) y sociales (externas). El motivacional explica el comportamiento por las causas: el ser humano actúa por necesidades."
+    },
+    {
+      "id": "fm-3-3-01",
+      "sectionId": "fm-3-3",
+      "question": "¿Qué analizan las preguntas qué, quién y por qué en el comportamiento del consumidor?",
+      "answer": "Qué: distribución de la demanda, productos con demanda creciente o decreciente y jerarquía entre productos deseados. Quién: consumidor (usa), cliente (compra), influenciador (informa o induce) y decisor (elige producto o marca). Por qué: beneficios buscados; desear es necesario pero no suficiente porque puede quedar latente o inhibirse; distingue preferencias intrínsecas (subjetivas) y extrínsecas (criterios objetivos)."
+    },
+    {
+      "id": "fm-3-3-02",
+      "sectionId": "fm-3-3",
+      "question": "¿Qué analizan las preguntas cómo, cuándo, dónde y cuánto?",
+      "answer": "Cómo: compra razonada o emocional, rutinaria, canal para pedir y si se compra solo o acompañado. Cuándo: ocasiones, estacionalidad, frecuencia de visita y momento, con influencia de internet y los móviles. Dónde: puntos de venta y motivos de elección o abandono; servicio (subjetivo y multidimensional: rapidez, eficacia y amabilidad) e imagen. Cuánto: compras repetitivas, que definen tamaños de envase y presentación."
+    },
+    {
+      "id": "fm-3-4-01",
+      "sectionId": "fm-3-4",
+      "question": "¿Cuáles son las cinco etapas del proceso de decisión de compra?",
+      "answer": "1) Reconocimiento del problema: influyen la motivación y el entorno, y el marketing orienta la necesidad hacia sus productos. 2) Búsqueda de información: interna (memoria) y externa (amigos, familia y anuncios). 3) Evaluación de alternativas: el posicionamiento ayuda. 4) Decisión de compra o no compra: definitiva o temporal. 5) Sensaciones posteriores: satisfacción o insatisfacción."
+    },
+    {
+      "id": "fm-3-4-02",
+      "sectionId": "fm-3-4",
+      "question": "¿Qué ocurre en la poscompra y qué es la disonancia?",
+      "answer": "La satisfacción lleva a la recompra y lealtad; la insatisfacción, al cambio de marca. La disonancia son dudas sobre si la compra fue acertada; puede ser cognitiva (compra por impulso, arrepentimiento) o emocional (no vale lo pensado, pérdida de dinero)."
+    },
+    {
+      "id": "fm-3-4-03",
+      "sectionId": "fm-3-4",
+      "question": "¿Cómo se diferencian las compras de baja y alta complejidad, y qué pasa en el hábito o el impulso?",
+      "answer": "La compra de baja complejidad es repetitiva, frecuente, por impulso, de baja implicación y precio bajo. La de alta complejidad es de primera compra, esporádica, razonada, de alta implicación y precio alto. En el hábito o la inercia se simplifican las etapas; en la compra por impulso puede invertirse el orden."
+    },
+    {
+      "id": "fm-3-5-01",
+      "sectionId": "fm-3-5",
+      "question": "¿Qué es la motivación y cuál es su secuencia?",
+      "answer": "Es la predisposición que dirige la conducta a obtener lo que se desea. Su secuencia es necesidad (carencia), deseo (satisfactor concreto) y motivación (impulso)."
+    },
+    {
+      "id": "fm-3-5-02",
+      "sectionId": "fm-3-5",
+      "question": "¿Cómo se clasifican los motivos de compra?",
+      "answer": "Fisiológicos o psicológicos: necesidades corporales o anímicas. Primarios o selectivos: producto genérico o marca, modelo o establecimiento. Racionales o emocionales: atributos objetivos (tamaño, precio) o sensaciones (placer, prestigio). Conscientes o inconscientes: el comprador los reconoce o no se da cuenta. Positivos o negativos: logran el objetivo o apartan de consecuencias no deseadas."
+    },
+    {
+      "id": "fm-3-5-03",
+      "sectionId": "fm-3-5",
+      "question": "¿Qué es la percepción y cómo funciona la percepción selectiva?",
+      "answer": "Es la interpretación de estímulos; su secuencia es exposición, atención, comprensión y retención. Es selectiva: se atiende a lo conforme con las creencias y se evita lo contrario."
+    },
+    {
+      "id": "fm-3-5-04",
+      "sectionId": "fm-3-5",
+      "question": "Distinga experiencia y aprendizaje, y explique las tres teorías del aprendizaje con su autor y clave.",
+      "answer": "El aprendizaje es el proceso (cambio de conducta); la experiencia es el resultado. Ambos generan hábito y lealtad y se refuerzan con programas de fidelización. Condicionamiento clásico (Pavlov): asocia estímulos, clave la repetición. Condicionamiento instrumental (Skinner): recompensas, clave el refuerzo. Cognoscitiva: solución de problemas y reflexión, clave la implicación."
+    },
+    {
+      "id": "fm-3-5-05",
+      "sectionId": "fm-3-5",
+      "question": "¿Qué diferencia hay entre variables demográficas, socioeconómicas y psicográficas?",
+      "answer": "Las demográficas son edad, sexo, estado civil, posición y tamaño familiar y residencia. Las socioeconómicas son ocupación, ingresos, patrimonio y estudios. Ambas son objetivas. Las psicográficas son subjetivas."
+    },
+    {
+      "id": "fm-3-5-06",
+      "sectionId": "fm-3-5",
+      "question": "¿Cómo se estudian la personalidad, el estilo de vida y las actitudes?",
+      "answer": "La personalidad se estudia por rasgos (Edwards), por la teoría psicoanalítica (Freud: id, ego y superego), por lo social y por el autoconcepto (yo real e ideal). El estilo de vida se describe por actividades, intereses y opiniones. Las actitudes (Allport) son una predisposición aprendida a responder de modo favorable o desfavorable, con componentes cognoscitivo (creencias), afectivo (valoración) y activo (tendencia a actuar)."
+    },
+    {
+      "id": "fm-3-6-01",
+      "sectionId": "fm-3-6",
+      "question": "¿Qué son la cultura y la clase social y qué niveles socioeconómicos se usan en Argentina?",
+      "answer": "La cultura son normas aprendidas, relativamente permanentes, y existen subculturas. La clase social se define por ingresos, ocupación, educación, vivienda, barrio, propiedad o alquiler, bienes y servicio doméstico; simplifica dimensiones. Los NSE en Argentina son AB, C1, C2, C3, D1, D2 y E."
+    },
+    {
+      "id": "fm-3-6-02",
+      "sectionId": "fm-3-6",
+      "question": "¿Cómo se clasifican los grupos de pertenencia y qué tipos de influencia ejercen?",
+      "answer": "Los grupos a los que se pertenece pueden ser informales o formales y, a la vez, primarios o secundarios. Primarios informales: familia y amigos; primarios formales: trabajo y alumnos de un curso. Secundarios informales: deportivos y antiguos alumnos; secundarios formales: partidos, sindicatos y colegios profesionales. Los grupos de aspiración pueden tener contacto directo (directivos de una organización) o no (famosos, artistas y deportistas). La influencia puede ser informativa, comparativa o normativa."
+    },
+    {
+      "id": "fm-3-6-03",
+      "sectionId": "fm-3-6",
+      "question": "¿Qué rol cumple cada miembro de la familia en el proceso de compra y cuándo es más probable la compra conjunta?",
+      "answer": "Iniciador: reconocimiento del problema. Obtiene información: búsqueda. Influyente: evaluación de la marca. Decisor: intención de compra. Agente de compras: compra. Consumidor: evaluación posterior. La compra conjunta es más probable si la decisión es importante o el riesgo es alto, si hay tiempo, si la familia es joven y si no hay hijos; con hijos tiende a delegarse."
+    },
+    {
+      "id": "fm-3-6-04",
+      "sectionId": "fm-3-6",
+      "question": "¿Qué peso tienen las influencias personales y situacionales?",
+      "answer": "Las influencias personales son más creíbles que los medios; intervienen líderes de opinión, prescriptores y expertos. Hay situaciones de compra (regalo, oferta) y de consumo (quién y en qué contexto); pesan menos cuando hay lealtad o interés."
+    },
+    {
+      "id": "fm-3-7-01",
+      "sectionId": "fm-3-7",
+      "question": "¿Qué ventajas y límites tienen los modelos de comportamiento del consumidor?",
+      "answer": "Ventajas: dan una visión global, identifican información, cuantifican, segmentan y apoyan estrategias. Límites: solo recogen elementos comunes, no todos pesan igual y no sirven igual para compras complejas o por hábito."
+    },
+    {
+      "id": "fm-3-7-02",
+      "sectionId": "fm-3-7",
+      "question": "¿Cómo funciona el modelo de Kotler y qué otros modelos se mencionan?",
+      "answer": "En el modelo de Kotler, los estímulos de marketing (4P) y otros (económicos, tecnológicos, políticos y culturales) entran al proceso del comprador (reconocimiento, búsqueda, evaluación, decisión y conducta poscompra) y producen decisiones sobre producto, marca, distribuidor, tiempo y monto. Otros modelos son Howard-Sheth, Engel-Kollat-Blackwell y Markov (cambio de marca)."
+    },
+    {
+      "id": "fm-3-8-01",
+      "sectionId": "fm-3-8",
+      "question": "¿Qué es una organización como comprador y en qué se parece al consumidor final?",
+      "answer": "Es una empresa o institución que compra bienes y servicios para producir, consumir en sus operaciones o revender; su compra no es final sino intermedia. También se habla de compra industrial y de compradores industriales. Se parece al consumidor en que el resultado es una compra y la decisión es un proceso."
+    },
+    {
+      "id": "fm-3-8-02",
+      "sectionId": "fm-3-8",
+      "question": "¿Qué diferencias presenta la compra industrial frente a la del consumidor?",
+      "answer": "Demanda derivada: depende de la demanda final de otros productos. Mayor fluctuación: una pequeña baja de la demanda final causa grandes caídas. Demanda inelástica: el precio afecta poco el volumen. Concentración: pocos compradores concentran gran parte de la demanda. Volumen mayor: compras más grandes en cantidad y valor. Decisión colectiva: decide un grupo. Proceso complejo: más etapas y análisis técnico. Criterios distintos: asistencia técnica, costos, calidad, plazos y financiación. Análisis del valor: reducir costos rediseñando o estandarizando componentes. Los productos son técnicos y se compran por especificaciones; la publicidad es más técnica."
+    },
+    {
+      "id": "fm-3-8-03",
+      "sectionId": "fm-3-8",
+      "question": "¿Qué tipos de compradores industriales existen y qué caracteriza a cada uno?",
+      "answer": "Compradores agrícolas, ganaderos y pesqueros: volumen menor. Industrias: compran materias primas y maquinaria. Revendedores: mayoristas y minoristas, por ejemplo Walmart. Administraciones públicas: el Estado es un gran comprador. Empresas de servicios: hospitales, escuelas, bancos y hoteles."
+    },
+    {
+      "id": "fm-3-8-04",
+      "sectionId": "fm-3-8",
+      "question": "¿Qué situaciones de compra industrial existen y cuál es su rasgo principal?",
+      "answer": "Primera compra: decisión nueva, mucha información y muchas alternativas. Recompra: rutinaria, poca información y pocas alternativas. Modificación de recompra: novedad intermedia e información moderada."
+    },
+    {
+      "id": "fm-3-8-05",
+      "sectionId": "fm-3-8",
+      "question": "¿Cuáles son las seis etapas del proceso de compra industrial y qué papel cumplen los gatekeepers?",
+      "answer": "1) Reconocimiento del problema. 2) Especificaciones y solicitud de compra; los gatekeepers filtran información. 3) Identificación de alternativas. 4) Evaluación. 5) Selección de producto y proveedor (pedido). 6) Evaluación del desempeño. El proceso es más largo en la primera compra."
+    },
+    {
+      "id": "fm-3-8-06",
+      "sectionId": "fm-3-8",
+      "question": "¿Qué modelos parciales y globales explican la compra industrial?",
+      "answer": "Modelos parciales: Lehmann y O’Shaughnessy (selección de proveedores con 17 atributos ponderados) y Wind (lealtad como proporción de compras al proveedor). Modelos globales: Sheth (expectativas de agentes de compra, técnicos y usuarios; decisión conjunta y conflicto); Webster y Wind (centro de compras; cuatro variables: entorno, organización, centro de compras e individuales); y Cardozo (siete etapas con probabilidad conjunta de cada una)."
+    }
+  ]
+}

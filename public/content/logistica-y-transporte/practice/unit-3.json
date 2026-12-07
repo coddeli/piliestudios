@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-3",
+  "sections": {
+    "lt-3-1": {
+      "open": [
+        {
+          "id": "lt-p-3-1-o1",
+          "question": "Explique la posición de Argentina en el comercio mundial de soja y subproductos, el lugar del Gran Rosario en 2019 y la composición del grano.",
+          "reference": "Argentina es 1.° exportador mundial de harina y aceite de soja y de biodiésel; 2.° en sorgo y girasol; 3.° en poroto de soja y maíz. En 2019 el Gran Rosario lideró los embarques mundiales de soja (41,4 Mt) y maíz (29,0 Mt), por encima de New Orleans y Santos. El grano tiene 40% de proteína y 20% de aceite."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-3-1-m1",
+          "question": "¿Qué posición ocupa Argentina como exportador de poroto de soja y de maíz?",
+          "options": [
+            "2.°.",
+            "4.°.",
+            "3.°.",
+            "1.°."
+          ],
+          "correctIndex": 2,
+          "explanation": "Argentina es 3.° en poroto de soja y maíz. Es 1.° en harina y aceite de soja y biodiésel, y 2.° en sorgo y girasol."
+        }
+      ]
+    },
+    "lt-3-2": {
+      "open": [
+        {
+          "id": "lt-p-3-2-o1",
+          "question": "Describa los eslabones de la cadena de valor de la soja y compare el arrendamiento con monto fijo con el arrendamiento por porcentaje de la cosecha.",
+          "reference": "La cadena comprende insumos, producción, cosecha, almacenamiento, acopio, transporte, industrialización (harina, pellets y aceite), terminal portuaria y exportación. En el arrendamiento con monto fijo, pactado en quintales por hectárea, el riesgo lo asume el productor; en el arrendamiento por porcentaje de la cosecha, el riesgo se comparte."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-3-2-m1",
+          "question": "¿Cuál es el rango óptimo de humedad del grano al momento de la cosecha?",
+          "options": [
+            "10% a 12%.",
+            "13,5% a 15%.",
+            "18% a 20%.",
+            "15% a 18%."
+          ],
+          "correctIndex": 1,
+          "explanation": "El punto óptimo de cosecha es el estadio R8, con 13,5% a 15% de humedad. En el silo se busca 13%; si no se alcanza, se hace secado posterior."
+        }
+      ]
+    },
+    "lt-3-3": {
+      "open": [
+        {
+          "id": "lt-p-3-3-o1",
+          "question": "Un productor está a 250 km del puerto y otro a 600 km. Justifique qué modo de transporte conviene a cada uno y qué ahorro relativo ofrece el ferrocarril.",
+          "reference": "Para menos de 300 km conviene el camión por su servicio puerta a puerta, aunque genera estacionalidad y congestión en cosecha. Para más de 300 km conviene el ferrocarril, que ahorra 30% a 50% en fletes y consume 8 veces menos combustible. La trocha ancha ofrece más capacidad y velocidad que la angosta."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-3-3-m1",
+          "question": "¿Cuánto menos combustible consume el ferrocarril que el camión, según el apunte?",
+          "options": [
+            "4 veces menos.",
+            "2 veces menos.",
+            "10 veces menos.",
+            "8 veces menos."
+          ],
+          "correctIndex": 3,
+          "explanation": "El ferrocarril consume 8 veces menos combustible y, a más de 300 km, ahorra 30% a 50% en fletes frente al camión."
+        }
+      ]
+    },
+    "lt-3-4": {
+      "open": [
+        {
+          "id": "lt-p-3-4-o1",
+          "question": "Explique el esquema de exportación que combina puertos del Paraná con Bahía Blanca o Quequén y las funciones del broker, el perito clasificador y los recibidores.",
+          "reference": "La carga se embarca masivamente en los puertos del Paraná (Up River) y se completa (top-off) en Bahía Blanca o Quequén por el límite de calado. El broker consigue el mejor precio y define volúmenes, fechas y condiciones. El perito clasificador determina la calidad mediante la calada y calcula mermas o rechazos. Los recibidores representan al comprador o vendedor en la descarga."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-3-4-m1",
+          "question": "¿Quién determina la calidad del grano mediante la calada?",
+          "options": [
+            "El agente marítimo.",
+            "El perito clasificador.",
+            "El recibidor.",
+            "El broker."
+          ],
+          "correctIndex": 1,
+          "explanation": "El perito clasificador es el experto imparcial que determina la calidad con la calada (humedad, olor, granos dañados y peso hectolítrico) y calcula mermas o rechazos."
+        }
+      ]
+    },
+    "lt-3-5": {
+      "open": [
+        {
+          "id": "lt-p-3-5-o1",
+          "question": "Describa las tres áreas de una terminal granelera y explique qué problema resuelven el sistema STOP y la aplicación Muving.",
+          "reference": "La terminal granelera tiene recepción (playa, balanza de ingreso y plataformas volcadoras), almacenamiento (celdas, silos, circuitos y balanza) y embarque (circuitos, balanzas y pescantes). STOP es el Sistema de Turnos Obligatorio para Puertos, una plataforma estatal que ordena el tránsito fuera del puerto, reduce la congestión, evita robos y optimiza los tiempos de descarga. Muving App, de la Bolsa de Comercio de Rosario, organiza la documentación comercial y coordina los camiones dentro del puerto con cupos, bandas horarias, turnos digitales, prioridad de ingreso y calada y monitoreo en tiempo real."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-3-5-m1",
+          "question": "¿Qué es STOP?",
+          "options": [
+            "El Sistema de Turnos Obligatorio para Puertos.",
+            "Una aplicación de la Bolsa de Comercio de Rosario.",
+            "Un sistema de pesaje de camiones.",
+            "Una certificación internacional de calidad de granos."
+          ],
+          "correctIndex": 0,
+          "explanation": "STOP es el Sistema de Turnos Obligatorio para Puertos, una plataforma estatal obligatoria. Muving App es la plataforma de la Bolsa de Comercio de Rosario."
+        }
+      ]
+    },
+    "lt-3-6": {
+      "open": [
+        {
+          "id": "lt-p-3-6-o1",
+          "question": "Explique por qué el camión se pesa a la entrada y a la salida de la terminal, y qué controla el calado entre ambos pesajes.",
+          "reference": "El pesaje de ingreso registra el peso bruto con el camión cargado. Entre ambos pesajes, el calado extrae 3 muestras del chasis y 5 del acoplado para que el perito acepte o rechace el lote, y el camión se eleva hasta 35° en la plataforma para volcar la mercadería. El pesaje de salida registra la tara. El peso neto entregado es el peso bruto menos la tara."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-3-6-m1",
+          "question": "¿Cuántas muestras se extraen del chasis y del acoplado durante el calado?",
+          "options": [
+            "3 del chasis y 3 del acoplado.",
+            "5 del chasis y 3 del acoplado.",
+            "5 del chasis y 5 del acoplado.",
+            "3 del chasis y 5 del acoplado."
+          ],
+          "correctIndex": 3,
+          "explanation": "En el calado se extraen 3 muestras del chasis y 5 del acoplado; el perito acepta o rechaza el lote."
+        }
+      ]
+    },
+    "lt-3-7": {
+      "open": [
+        {
+          "id": "lt-p-3-7-o1",
+          "question": "Compare el silo bolsa con el silo vertical en costo, conservación y automatización.",
+          "reference": "El silo bolsa es un tubo de polietileno con filtro UV que genera un ambiente anaeróbico, inhibe hongos e insectos, tiene bajo costo, independencia logística y conserva hasta 12 meses; un silo de 60 m × 2 m contiene unas 200 t. El silo vertical es un cilindro fijo de acero o cemento, muy automatizado, aislado del clima y plagas, con descarga por gravedad, termometría y aireación, pero de costo inicial alto; va de 100 a 15.000 t."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-3-7-m1",
+          "question": "¿Cuánto tiempo puede conservar el grano un silo bolsa, según el apunte?",
+          "options": [
+            "Hasta 12 meses.",
+            "Hasta 6 meses.",
+            "Hasta 24 meses.",
+            "Hasta 3 meses."
+          ],
+          "correctIndex": 0,
+          "explanation": "El silo bolsa conserva hasta 12 meses gracias al ambiente anaeróbico que inhibe hongos e insectos."
+        }
+      ]
+    },
+    "lt-3-8": {
+      "open": [
+        {
+          "id": "lt-p-3-8-o1",
+          "question": "Distinga el crushing de la transesterificación e indique qué productos se obtienen en cada proceso.",
+          "reference": "Del crushing se obtienen harina proteica, pellets y expeller. Del aceite se obtiene lecitina por desgomado del crudo. La transesterificación es la reacción de un aceite o grasa con un alcohol y un catalizador, y produce biodiésel con glicerina."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-3-8-m1",
+          "question": "¿Qué subproducto se obtiene del desgomado del aceite crudo de soja?",
+          "options": [
+            "Lecitina.",
+            "Harina proteica.",
+            "Pellets.",
+            "Expeller."
+          ],
+          "correctIndex": 0,
+          "explanation": "Del aceite se obtiene lecitina mediante el desgomado del crudo. La harina proteica, los pellets y el expeller son subproductos del crushing."
+        }
+      ]
+    }
+  }
+}

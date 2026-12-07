@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-7",
+  "sections": [
+    {
+      "id": "fm-7-1",
+      "number": "7.1",
+      "title": "Concepto e importancia del precio",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Precio:",
+          "text": "dinero cobrado o suma de valores que se entregan por los beneficios de poseer o usar el producto. Para el comprador incluye esfuerzos, molestias y tiempo."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Otros nombres:",
+          "text": "honorarios, alquiler, cuota, sueldo, flete e incentivo."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "text": "Es un instrumento de corto plazo y flexible." },
+            { "text": "Es competitivo; una guerra de precios es peligrosa." },
+            { "text": "Es el único instrumento que genera ingresos." },
+            { "text": "Tiene efecto psicológico (precio-calidad)." },
+            { "text": "A veces es la única información disponible para el comprador." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-7-2",
+      "number": "7.2",
+      "title": "Condicionantes del precio",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "text": "Marco legal." },
+            { "text": "Mercado y competencia." },
+            { "text": "Objetivos de la empresa." },
+            { "text": "Partes interesadas: intermediarios, proveedores, competidores, gobierno, sociedad, accionistas, trabajadores y acreedores." },
+            { "text": "Interdependencia de demandas (elasticidad cruzada)." },
+            { "text": "Interacción con el resto del marketing mix." },
+            { "text": "Dificultad de estimar la demanda." },
+            { "text": "Costos y curva de experiencia." },
+            { "text": "Ciclo de vida del producto." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-7-3",
+      "number": "7.3",
+      "title": "Métodos y límites",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Base", "Cómo", "Clave"],
+          "rows": [
+            [
+              { "header": true, "text": "Costos" },
+              { "text": "Costo más margen; precio objetivo; punto muerto." },
+              { "text": "Es objetivo y fija el límite inferior; ignora el valor percibido." }
+            ],
+            [
+              { "header": true, "text": "Competencia" },
+              { "text": "Referencia al líder o seguidor; ajuste por calidad, distribución y servicios." },
+              { "text": "Precio similar, mayor o menor." }
+            ],
+            [
+              { "header": true, "text": "Demanda" },
+              { "text": "Valor percibido, psicología y elasticidad por segmento." },
+              { "text": "Es subjetivo y fija el límite superior." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre el límite inferior (costos) y el superior (demanda) está la zona de decisión del precio."
+        }
+      ]
+    },
+    {
+      "id": "fm-7-4",
+      "number": "7.4",
+      "title": "Elasticidad y teoría económica",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Elasticidad precio:",
+          "text": "Δ% Q / Δ% P; normalmente es negativa. En valor absoluto, si es mayor que 1 la demanda es elástica; si es menor que 1, inelástica."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Teoría económica:",
+          "text": "el beneficio es máximo cuando el ingreso marginal iguala al costo marginal (corto plazo, información perfecta). Es insuficiente para marketing porque ignora a las otras partes, el mix y la incertidumbre."
+        }
+      ]
+    },
+    {
+      "id": "fm-7-5",
+      "number": "7.5",
+      "title": "Formulario y ejercicios de precio",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Concepto", "Fórmula"],
+          "rows": [
+            [{ "header": true, "text": "Costo total" }, { "text": "CT = CF + CVU × Q" }],
+            [{ "header": true, "text": "Ingreso" }, { "text": "I = P × Q" }],
+            [{ "header": true, "text": "Costo total unitario" }, { "text": "CTU = CVU + CF / Q" }],
+            [{ "header": true, "text": "Precio costo más margen (sobre costo)" }, { "text": "PV = CTU × (1 + m)" }],
+            [{ "header": true, "text": "Punto muerto (unidades)" }, { "text": "Qe = CF / (P − CVU)" }],
+            [{ "header": true, "text": "Punto muerto ($)" }, { "text": "Ie = P × Qe" }],
+            [{ "header": true, "text": "Beneficio" }, { "text": "B = P×Q − CF − CVU×Q = (P − CVU) × (Q − Qe)" }],
+            [{ "header": true, "text": "Precio por beneficio objetivo" }, { "text": "P = CVU + (CF + B) / Q" }],
+            [{ "header": true, "text": "Cantidad para beneficio objetivo" }, { "text": "Q = (CF + B) / (P − CVU)" }],
+            [{ "header": true, "text": "Elasticidad precio / cruzada" }, { "text": "Δ%Qa / Δ%Pa ; Δ%Qa / Δ%Pb" }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "CF: costos que no varían con la cantidad (alquiler, seguros, sueldos administrativos). CV: costos que varían (materias primas, mano de obra directa). Margen de contribución = P − CVU."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Ejercicio FJ (cafetera: CF 300.000; CVU 80; Q 10.000):",
+          "text": "A) CTU = 80 + 300.000/10.000 = 80 + 30 = $110; PV = 110 × 1,25 = $137,50. B) Con P = 120, Qe = 300.000/(120 − 80) = 7.500 unidades; ingreso = $900.000. C) Con B = 100.000, P = 80 + (300.000 + 100.000)/10.000 = $120. Interpretación: a $120 y 10.000 unidades se supera el punto muerto en 2.500 unidades × 40 = $100.000. El precio objetivo coincide con la competencia; $137,50 queda 14,6% arriba."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Ejercicio FL (purificador: CF 450.000; CVU 120; Q 15.000; margen 30%):",
+          "text": "A) CTU = 120 + 450.000/15.000 = $150; PV = 150 × 1,30 = $195. Nota de fuente: los incisos B y C no se ven en las fotos y la práctica que el PDF agrega para completarlos está declarada como inventada por el autor; no se incorporó."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Ejemplos de los apuntes:",
+          "text": "CV 10, CF 300.000, Q 50.000, margen 25%: CTU 16; PV 20. CF 30.000, P 15, CVU 6: Qe ≈ 3.333 (3.334 para cubrir); con 5.000 unidades, B = 45.000 − 30.000 = 15.000."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-4",
+  "sections": [
+    {
+      "id": "fm-4-1",
+      "number": "4.1",
+      "title": "Concepto, dimensiones y contrasegmentación",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Segmentación:",
+          "text": "dividir el mercado en subgrupos homogéneos entre sí y heterogéneos respecto de otros, para ofrecer propuestas diferenciadas."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Dimensión de concepto", "text": "el mercado no es homogéneo." },
+            { "term": "Dimensión de técnica", "text": "es un proceso de división." },
+            { "term": "Dimensión estratégica", "text": "es la más relevante." }
+          ]
+        },
+        {
+          "type": "definition",
+          "term": "Contrasegmentación:",
+          "text": "agrupar, simplificar y abaratar, especialmente en una crisis."
+        }
+      ]
+    },
+    {
+      "id": "fm-4-2",
+      "number": "4.2",
+      "title": "Ventajas y requisitos",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "text": "Detecta oportunidades." },
+            { "text": "Fija prioridades." },
+            { "text": "Facilita analizar la competencia." },
+            { "text": "Ajusta la oferta." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Requisitos: los segmentos deben ser identificables y medibles, accesibles y defendibles, sustanciales, diferenciados y servibles."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el PDF marca como EXT las desventajas de la segmentación; no se incorporaron."
+        }
+      ]
+    },
+    {
+      "id": "fm-4-3",
+      "number": "4.3",
+      "title": "Criterios de segmentación",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["", "Objetivos", "Subjetivos"],
+          "rows": [
+            [
+              { "header": true, "text": "Generales (cualquier población)" },
+              { "text": "Demográficos, socioeconómicos, geográficos." },
+              { "text": "Personalidad, estilos de vida." }
+            ],
+            [
+              { "header": true, "text": "Específicos (producto o compra)" },
+              { "text": "Uso, consumo, fidelidad, tipo, situación y lugar de compra." },
+              { "text": "Beneficio buscado, actitudes, percepciones, preferencias." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Los criterios demográficos son fáciles de aplicar, pero no siempre discriminan. Los geográficos combinados con bases de datos dan lugar al geomarketing. Los psicográficos marcan diferencias, pero cuesta medirlos y acceder a ellos. Por uso se distingue entre grandes, medianos y ocasionales."
+        }
+      ]
+    },
+    {
+      "id": "fm-4-4",
+      "number": "4.4",
+      "title": "Mercados industriales y métodos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "En los mercados industriales predominan los criterios objetivos y los de beneficio o uso. Variables: organización compradora, centro de compra, producto y organización vendedora."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Segmentación a priori", "text": "criterios fijados de antemano; describe diferencias entre grupos dados." },
+            { "term": "Segmentación óptima", "text": "busca los grupos que mejor expliquen un comportamiento; usa estadística multivariable." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La segmentación propiamente dicha está vinculada a comportamientos; la tipología agrupa por similitud interna sin vincular a un comportamiento."
+        }
+      ]
+    },
+    {
+      "id": "fm-4-5",
+      "number": "4.5",
+      "title": "Segmentación, diferenciación y posicionamiento",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Concepto", "Acción", "Pregunta"],
+          "rows": [
+            [
+              { "header": true, "text": "Segmentación" },
+              { "text": "Divide el mercado y se elige a quién servir." },
+              { "text": "¿A quién?" }
+            ],
+            [
+              { "header": true, "text": "Diferenciación" },
+              { "text": "Hace la oferta distinta y valiosa (real o intangible)." },
+              { "text": "¿En qué soy distinto?" }
+            ],
+            [
+              { "header": true, "text": "Posicionamiento" },
+              { "text": "Fija el lugar en la mente frente a los competidores." },
+              { "text": "¿Cómo quiero que me perciban?" }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La secuencia es segmentar, diferenciar y posicionar. Diferenciar no es segmentar; la diferenciación no es solo física; segmentar no elimina la necesidad de posicionar."
+        }
+      ]
+    }
+  ]
+}

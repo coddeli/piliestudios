@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-8",
+  "sections": {
+    "lt-8-1": {
+      "open": [
+        {
+          "id": "lt-p-8-1-o1",
+          "question": "Explique la importancia del transporte aéreo en el comercio mundial y compare sus ventajas con sus limitaciones.",
+          "reference": "Representa menos del 1% del volumen del comercio mundial, pero el 35% del valor: no compite en volumen sino en tiempo y resguardo de valor crítico. Ventajas: rapidez y puntualidad; menor siniestralidad, que reduce la prima de seguro y permite embalaje más liviano; ahorro financiero por menos stock y capital inmovilizado. Limitaciones: alto costo por kg; capacidad limitada por peso, volumen y puertas de bodega; dependencia del clima y del precio del combustible."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-8-1-m1",
+          "question": "¿Qué porcentaje del valor del comercio mundial representa el transporte aéreo?",
+          "options": [
+            "35%.",
+            "1%.",
+            "50%.",
+            "10%."
+          ],
+          "correctIndex": 0,
+          "explanation": "El transporte aéreo representa menos del 1% del volumen, pero el 35% del valor del comercio mundial."
+        }
+      ]
+    },
+    "lt-8-2": {
+      "open": [
+        {
+          "id": "lt-p-8-2-o1",
+          "question": "Explique qué cargas son críticas para el transporte aéreo y qué estandariza la IATA, además de las regiones de la OACI.",
+          "reference": "Las cargas críticas son perecederos (salmón chileno), farmacéuticos con cadena de frío, electrónicos y repuestos de urgencia AOG (Aircraft On Ground). La IATA nace en La Haya en 1919 y se refunda en 1945; agrupa a las aerolíneas y estandariza la guía aérea (AWB), las tarifas (TACT), las mercancías peligrosas (DGR) y la compensación de pagos. Sus áreas son TC1 América, TC2 Europa, África y Medio Oriente, y TC3 Asia y Oceanía. La OACI depende de la ONU, establece normativa técnica global (Anexo 18) y tiene ocho regiones: AFI, ASIA/PAC, CAR, EUR, MID, NAM, NAT y SAM."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-8-2-m1",
+          "question": "¿Qué estandariza la IATA?",
+          "options": [
+            "Los límites de peso de los camiones.",
+            "La guía aérea, las tarifas, las mercancías peligrosas y la compensación de pagos.",
+            "Las regiones políticas de la ONU.",
+            "Las normas de construcción naval."
+          ],
+          "correctIndex": 1,
+          "explanation": "La IATA estandariza la guía aérea (AWB), las tarifas (TACT), las mercancías peligrosas (DGR) y la compensación de pagos. La OACI establece la normativa técnica global."
+        }
+      ]
+    },
+    "lt-8-3": {
+      "open": [
+        {
+          "id": "lt-p-8-3-o1",
+          "question": "Una empresa necesita un servicio puerta a puerta con flota, infraestructura y red propias. ¿Qué operador elige y por qué? Distinga su papel del agente de carga.",
+          "reference": "Elige un integrador: ofrece puerta a puerta con flota, infraestructura y red propias, como FedEx, UPS o DHL. El agente de carga no opera necesariamente esa red: interviene en cerca del 80% de los envíos y consolida cargas para negociar espacio a precio mayorista."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-8-3-m1",
+          "question": "¿Qué modelo ofrece servicio puerta a puerta con flota, infraestructura y red propias?",
+          "options": [
+            "Los integradores.",
+            "La línea regular.",
+            "El chárter.",
+            "El agente de carga."
+          ],
+          "correctIndex": 0,
+          "explanation": "Los integradores (FedEx, UPS y DHL) ofrecen puerta a puerta con flota, infraestructura y red propias. El agente de carga consolida y negocia espacio, pero no necesariamente opera su propia red."
+        }
+      ]
+    },
+    "lt-8-4": {
+      "open": [
+        {
+          "id": "lt-p-8-4-o1",
+          "question": "Calcule el peso tasable de una electrónica de 100 × 80 × 60 cm y 50 kg reales, y de un repuesto de 40 × 30 × 30 cm y 35 kg reales. Explique qué peso se cobra en cada caso.",
+          "reference": "Electrónica: 100 × 80 × 60 = 480.000 cm³; 480.000 ÷ 6.000 = 80 kg volumétricos; se cobran 80 kg porque manda el volumen. Repuesto: 40 × 30 × 30 = 36.000 cm³; 36.000 ÷ 6.000 = 6 kg volumétricos; se cobran 35 kg porque manda el peso real. El peso tasable es el mayor entre el peso real y el volumétrico."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-8-4-m1",
+          "question": "Una caja mide 120 × 50 × 40 cm y pesa 20 kg reales. ¿Qué peso se cobra en transporte aéreo?",
+          "options": [
+            "24 kg, porque se suma un 20%.",
+            "20 kg, porque manda el peso real.",
+            "80 kg, porque se duplica el volumen.",
+            "40 kg, porque manda el peso volumétrico."
+          ],
+          "correctIndex": 3,
+          "explanation": "El peso volumétrico es 120 × 50 × 40 ÷ 6.000 = 240.000 ÷ 6.000 = 40 kg. Como el peso tasable es el mayor entre el real y el volumétrico, se cobran 40 kg."
+        }
+      ]
+    },
+    "lt-8-5": {
+      "open": [
+        {
+          "id": "lt-p-8-5-o1",
+          "question": "Explique la naturaleza jurídica de la guía aérea, cómo se compone su número, qué color tiene cada original y qué diferencia hay entre MAWB y HAWB.",
+          "reference": "El AWB es contrato de transporte y recibo de la mercancía, pero no es negociable ni título de propiedad. Su número se compone de prefijo de aerolínea (3 dígitos), serie (7 dígitos) y dígito de control (resto de dividir por 7). Los originales son 1 verde para el transportista, 2 rosa para el consignatario y 3 azul para el expedidor. La MAWB la emite la aerolínea al forwarder; la HAWB, el forwarder a cada cliente."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-8-5-m1",
+          "question": "¿Qué color tiene el original del AWB destinado al consignatario?",
+          "options": [
+            "Rosa.",
+            "Verde.",
+            "Azul.",
+            "Blanco."
+          ],
+          "correctIndex": 0,
+          "explanation": "El original rosa es para el consignatario; el verde para el transportista y el azul para el expedidor."
+        }
+      ]
+    },
+    "lt-8-6": {
+      "open": [
+        {
+          "id": "lt-p-8-6-o1",
+          "question": "Una carga indivisible de 120 t debe trasladarse por aire. ¿Qué tipo de aeronave se usa y qué ejemplos hay? Distinga del carguero puro.",
+          "reference": "Se usa un super-transporte, que traslada cargas indivisibles: Beluga, Antonov AN-124 y AN-225. El carguero puro supera las 100 t pero está destinado a carga general, con ejemplos como el B747-400 ERF y el B767-300F."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-8-6-m1",
+          "question": "¿Cuál de las siguientes aeronaves se usa como super-transporte para cargas indivisibles?",
+          "options": [
+            "Antonov AN-124.",
+            "Boeing 737.",
+            "Airbus A320.",
+            "Boeing 777."
+          ],
+          "correctIndex": 0,
+          "explanation": "El Antonov AN-124, junto con el Beluga y el AN-225, se usa como super-transporte para cargas indivisibles. El B737, A320 y B777 son aeronaves mixtas."
+        }
+      ]
+    },
+    "lt-8-7": {
+      "open": [
+        {
+          "id": "lt-p-8-7-o1",
+          "question": "Explique qué es un ULD y cómo se interpreta su código. Luego indique las nueve clases de mercancías peligrosas y los documentos que se exigen.",
+          "reference": "Un ULD es un contenedor o pallet con red, certificado como parte estructural del avión. Su código de tres letras indica: primera, tipo (A = contenedor, P = pallet); segunda, dimensiones de la base; tercera, contorno o compatibilidad con el fuselaje. Las nueve clases de mercancías peligrosas son: 1 explosivos, 2 gases, 3 líquidos inflamables, 4 sólidos inflamables, 5 comburentes y peróxidos, 6 tóxicas e infecciosas, 7 radiactivas, 8 corrosivos y 9 misceláneos (por ejemplo, baterías de litio). Se exigen la declaración del expedidor y el NOTOC al comandante."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-8-7-m1",
+          "question": "En el código de un ULD, ¿qué indican la primera letra A y la primera letra P?",
+          "options": [
+            "A = contenedor; P = pallet.",
+            "A = pallet; P = contenedor.",
+            "A = bodega inferior; P = cubierta principal.",
+            "A = carga peligrosa; P = perecedero."
+          ],
+          "correctIndex": 0,
+          "explanation": "La primera letra indica el tipo: A = contenedor y P = pallet. La segunda indica las dimensiones de la base y la tercera el contorno o compatibilidad con el fuselaje."
+        }
+      ]
+    },
+    "lt-8-8": {
+      "open": [
+        {
+          "id": "lt-p-8-8-o1",
+          "question": "Clasifique estos derechos: sobrevuelo, escala técnica, desembarcar tráfico embarcado en origen y operar tráfico entre dos países en una ruta que empieza o termina en el país de origen. ¿Cuáles son técnicos y cuáles comerciales?",
+          "reference": "El sobrevuelo es la 1.ª libertad y la escala técnica la 2.ª; ambas son técnicas y tienen aceptación casi universal por el Acuerdo de Tránsito de 1944. Desembarcar tráfico embarcado en origen es la 3.ª y operar tráfico entre dos países en una ruta que empieza o termina en el país de origen es la 5.ª; de la 3.ª a la 5.ª son comerciales y se negocian en acuerdos bilaterales o regionales. La 4.ª completa el grupo comercial."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-8-8-m1",
+          "question": "¿Qué libertad permite cruzar un país extranjero sin aterrizar?",
+          "options": [
+            "La 1.ª libertad, de sobrevuelo.",
+            "La 2.ª libertad, de escala técnica.",
+            "La 3.ª libertad, de salida.",
+            "La 5.ª libertad, de más allá."
+          ],
+          "correctIndex": 0,
+          "explanation": "La 1.ª libertad es la de sobrevuelo: cruzar un país extranjero sin aterrizar. La 2.ª permite una escala técnica, la 3.ª desembarcar tráfico embarcado en origen y la 5.ª operar tráfico entre dos países en una ruta que empieza o termina en el país de origen."
+        }
+      ]
+    }
+  }
+}

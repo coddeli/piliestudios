@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-10",
+  "cards": [
+    {
+      "id": "lt-10-1-01",
+      "sectionId": "lt-10-1",
+      "question": "¿Cuál es la diferencia entre envase primario, envase secundario y embalaje terciario?",
+      "answer": "El envase primario contiene el producto y está en contacto directo; lo conserva y protege y es la primera presentación ante el consumidor. El envase secundario agrupa uno o varios primarios para presentación o manejo. El embalaje terciario protege los bienes en la Distribución Física Internacional (DFI): manejo, carga, transporte, descarga, almacenamiento y estiba."
+    },
+    {
+      "id": "lt-10-2-01",
+      "sectionId": "lt-10-2",
+      "question": "¿Qué funciones técnicas cumple el packaging?",
+      "answer": "Contención y protección física, mecánica, química y biológica; unitarización y logística. Protege de impactos, compresión, vibraciones, humedad, temperatura, polvo, plagas y hurtos."
+    },
+    {
+      "id": "lt-10-2-02",
+      "sectionId": "lt-10-2",
+      "question": "¿Qué funciones mercadológicas cumple el packaging y por qué se lo llama “vendedor silencioso”?",
+      "answer": "Cumple identificación, localización en góndola, información (etiquetado y datos legales) y seducción y servicio. Se lo llama “vendedor silencioso” porque, sin vendedor presente, el envase comunica y persuade en el punto de venta."
+    },
+    {
+      "id": "lt-10-3-01",
+      "sectionId": "lt-10-3",
+      "question": "¿Qué diferencia hay entre Food Safety, Food Defense, Food Fraud y Food Quality en el enfoque del siglo XXI?",
+      "answer": "Food Safety protege de contaminaciones accidentales. Food Defense protege de adulteraciones intencionadas. Food Fraud previene el adulterado con fines económicos. Food Quality maximiza la vida útil sin defectos."
+    },
+    {
+      "id": "lt-10-4-01",
+      "sectionId": "lt-10-4",
+      "question": "¿Qué es el packaging óptimo según el trade-off o curva de Soras?",
+      "answer": "Es la cantidad justa de material. De menos provoca pérdidas de alimento; de más genera sobre-packaging y residuos."
+    },
+    {
+      "id": "lt-10-5-01",
+      "sectionId": "lt-10-5",
+      "question": "Distinga permeabilidad, migración y sorción en la interacción envase-contenido.",
+      "answer": "La permeabilidad es el paso de gases (oxígeno, nitrógeno), vapor de agua, radiaciones o aromas a través del material. La migración es la transferencia de sustancias del envase al alimento (monómeros, solventes, aditivos) y se evalúa con simulantes (agua destilada, ácido acético 3% y n-heptano) bajo normas Mercosur GMC. La sorción es la absorción, por parte del material, de componentes del alimento (grasas, aromas, vitaminas)."
+    },
+    {
+      "id": "lt-10-6-01",
+      "sectionId": "lt-10-6",
+      "question": "¿Qué características tienen los materiales flexibles, rígidos y metálicos para envases?",
+      "answer": "Los flexibles incluyen celofán, polietileno, polipropileno (BOPP) y papel. Los rígidos incluyen PVC, polietileno denso y metales. Los metales son hojalata y aluminio: ofrecen resistencia mecánica, opacidad y hermeticidad, pero ocupan volumen y peso en vacío."
+    },
+    {
+      "id": "lt-10-6-02",
+      "sectionId": "lt-10-6",
+      "question": "¿Qué ventajas y desventajas presentan el papel y cartón, el vidrio, los plásticos y la madera o textiles?",
+      "answer": "Papel y cartón: bajo costo, reciclable, buena impresión y se almacena plegado. Vidrio: inerte, aséptico, transparente, hermético y reciclable, pero frágil y pesado. Plásticos (PET, PE, PP, PVC, poliestireno y policarbonato): versátiles y livianos. Madera y textiles: se usan en cajas, pallets y sacos, y requieren tratamiento fitosanitario."
+    },
+    {
+      "id": "lt-10-6-03",
+      "sectionId": "lt-10-6",
+      "question": "¿Qué accesorios se usan para amortiguar, fijar y compactar la carga?",
+      "answer": "Para amortiguamiento: poliestireno expandido, espuma de polietileno o poliuretano, viruta o papel. Para fijación y compactación: zunchos, cantoneras y film retráctil o stretch."
+    },
+    {
+      "id": "lt-10-7-01",
+      "sectionId": "lt-10-7",
+      "question": "¿Qué diferencia hay entre packaging activo y packaging inteligente?",
+      "answer": "El packaging activo interactúa con el producto: absorbedores de oxígeno (hierro) y de humedad, liberadores de antioxidantes o antimicrobianos, autocalentables o autoenfriantes. El packaging inteligente monitorea y comunica el estado: indicadores de tiempo-temperatura, frescura o hermeticidad; de integridad (Shockwatch, sensores de volcado); y comunicadores (etiquetas Thinfilm, NFC, códigos interactivos)."
+    },
+    {
+      "id": "lt-10-7-02",
+      "sectionId": "lt-10-7",
+      "question": "¿Qué innovaciones se mencionan en bioplásticos y comercio electrónico?",
+      "answer": "Materiales biodegradables y envases primarios aptos para delivery."
+    },
+    {
+      "id": "lt-10-8-01",
+      "sectionId": "lt-10-8",
+      "question": "¿Qué diferencia hay entre el marcado de expedición, el de información y el de manipulación?",
+      "answer": "El de expedición lleva iniciales del comprador, referencia, destino y número de caja, con letras de al menos 2 cm. El de información contiene datos del producto y va separado del de expedición, discreto para evitar hurtos. El de manipulación (ISO 780) usa pictogramas negros en la esquina superior izquierda, de al menos 10 cm, como “este lado arriba” o “frágil”."
+    },
+    {
+      "id": "lt-10-8-02",
+      "sectionId": "lt-10-8",
+      "question": "¿Qué exigen la NIMF 15, la Directiva 94/62/CE y las normas FDA/HACCP?",
+      "answer": "La NIMF 15 es obligatoria para embalajes y maderas de estiba: exige tratamiento térmico (HT) o fumigación con bromuro de metilo (MB) y sello IPPC visible en dos lados opuestos. La Directiva 94/62/CE de la UE regula los residuos con la regla de las 4 R (reducir, reciclar, revalorizar y reutilizar) y el marcado de Punto Verde. Las normas FDA y HACCP de EE.UU. prohíben importar alimentos con envase contaminado, adulterado o antihigiénico."
+    },
+    {
+      "id": "lt-10-9-01",
+      "sectionId": "lt-10-9",
+      "question": "¿Cuáles son las cinco áreas de evaluación del envase y qué evalúa cada una?",
+      "answer": "1) Física o material: aislamiento y protección. 2) Económica: costos de material, almacenamiento, transporte y reutilización. 3) Mercadológica: formatos, rentabilidad y diferenciación. 4) Ergonómica: comodidad de uso, apertura y peso seguro. 5) Comunicacional: impacto visual e información legal."
+    },
+    {
+      "id": "lt-10-9-02",
+      "sectionId": "lt-10-9",
+      "question": "¿Qué es la paletización y con qué materiales se fabrican los pallets?",
+      "answer": "Es una plataforma que forma cargas unitarias para manipular con autoelevadores. Se fabrica en madera (por ejemplo, pino radiata), plástico, cartón o metal."
+    }
+  ]
+}

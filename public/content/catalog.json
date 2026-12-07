@@ -6,6 +6,18 @@
       "title": "Administración",
       "description": "Materia de estudio para preparar el examen final.",
       "metadata": "administracion/subject.json"
+    },
+    {
+      "id": "logistica-y-transporte",
+      "title": "Logística y Transporte",
+      "description": "Sujeción de cargas, cubicaje, cadena granaria, logística internacional y modos de transporte.",
+      "metadata": "logistica-y-transporte/subject.json"
+    },
+    {
+      "id": "fundamentos-de-marketing",
+      "title": "Fundamentos de Marketing",
+      "description": "Introducción al marketing, mercado, consumidor, segmentación, investigación, producto, precio, distribución, comunicación y servicios.",
+      "metadata": "fundamentos-de-marketing/subject.json"
     }
   ]
 }

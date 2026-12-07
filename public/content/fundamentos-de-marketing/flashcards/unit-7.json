@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-7",
+  "cards": [
+    {
+      "id": "fm-7-1-01",
+      "sectionId": "fm-7-1",
+      "question": "¿Qué es el precio y qué otros nombres recibe?",
+      "answer": "Es el dinero cobrado o la suma de valores que se entregan por los beneficios de poseer o usar el producto. Para el comprador incluye esfuerzos, molestias y tiempo. Otros nombres son honorarios, alquiler, cuota, sueldo, flete e incentivo."
+    },
+    {
+      "id": "fm-7-1-02",
+      "sectionId": "fm-7-1",
+      "question": "¿Qué características hacen del precio un instrumento particular dentro del marketing?",
+      "answer": "Es un instrumento de corto plazo y flexible; es competitivo y una guerra de precios es peligrosa; es el único instrumento que genera ingresos; tiene efecto psicológico (precio-calidad); y a veces es la única información disponible para el comprador."
+    },
+    {
+      "id": "fm-7-2-01",
+      "sectionId": "fm-7-2",
+      "question": "¿Cuáles son los condicionantes del precio, en orden?",
+      "answer": "1) Marco legal. 2) Mercado y competencia. 3) Objetivos de la empresa. 4) Partes interesadas: intermediarios, proveedores, competidores, gobierno, sociedad, accionistas, trabajadores y acreedores. 5) Interdependencia de demandas (elasticidad cruzada). 6) Interacción con el resto del marketing mix. 7) Dificultad de estimar la demanda. 8) Costos y curva de experiencia. 9) Ciclo de vida del producto."
+    },
+    {
+      "id": "fm-7-3-01",
+      "sectionId": "fm-7-3",
+      "question": "¿Qué métodos de fijación de precio existen según los costos, la competencia y la demanda?",
+      "answer": "Costos: costo más margen, precio objetivo y punto muerto; es objetivo y fija el límite inferior, pero ignora el valor percibido. Competencia: referencia al líder o seguidor y ajuste por calidad, distribución y servicios; el precio puede ser similar, mayor o menor. Demanda: valor percibido, psicología y elasticidad por segmento; es subjetivo y fija el límite superior."
+    },
+    {
+      "id": "fm-7-3-02",
+      "sectionId": "fm-7-3",
+      "question": "¿Dónde se ubica la zona de decisión del precio?",
+      "answer": "Entre el límite inferior que fijan los costos y el límite superior que fija la demanda."
+    },
+    {
+      "id": "fm-7-4-01",
+      "sectionId": "fm-7-4",
+      "question": "¿Cómo se calcula la elasticidad precio y cuándo la demanda es elástica o inelástica?",
+      "answer": "Es el cambio porcentual de la cantidad dividido por el cambio porcentual del precio; normalmente es negativa. En valor absoluto, si es mayor que 1 la demanda es elástica; si es menor que 1, inelástica."
+    },
+    {
+      "id": "fm-7-4-02",
+      "sectionId": "fm-7-4",
+      "question": "¿Qué dice la teoría económica sobre el beneficio máximo y por qué es insuficiente para marketing?",
+      "answer": "El beneficio es máximo cuando el ingreso marginal iguala al costo marginal, en el corto plazo y con información perfecta. Es insuficiente para marketing porque ignora a las otras partes, el mix y la incertidumbre."
+    },
+    {
+      "id": "fm-7-5-01",
+      "sectionId": "fm-7-5",
+      "question": "Escriba las fórmulas de costo total, ingreso, costo total unitario, precio costo más margen y punto muerto en unidades y en pesos.",
+      "answer": "Costo total: CT = CF + CVU × Q. Ingreso: I = P × Q. Costo total unitario: CTU = CVU + CF / Q. Precio costo más margen: PV = CTU × (1 + m). Punto muerto en unidades: Qe = CF / (P − CVU). Punto muerto en pesos: Ie = P × Qe."
+    },
+    {
+      "id": "fm-7-5-02",
+      "sectionId": "fm-7-5",
+      "question": "Escriba las fórmulas de beneficio, precio por beneficio objetivo, cantidad para beneficio objetivo y elasticidad.",
+      "answer": "Beneficio: B = P × Q − CF − CVU × Q = (P − CVU) × (Q − Qe). Precio por beneficio objetivo: P = CVU + (CF + B) / Q. Cantidad para beneficio objetivo: Q = (CF + B) / (P − CVU). Elasticidad precio: Δ%Qa / Δ%Pa. Elasticidad cruzada: Δ%Qa / Δ%Pb."
+    },
+    {
+      "id": "fm-7-5-03",
+      "sectionId": "fm-7-5",
+      "question": "¿Qué son los costos fijos, los costos variables y el margen de contribución?",
+      "answer": "Los costos fijos no varían con la cantidad (alquiler, seguros y sueldos administrativos). Los variables cambian con la cantidad (materias primas y mano de obra directa). El margen de contribución es P − CVU."
+    },
+    {
+      "id": "fm-7-5-04",
+      "sectionId": "fm-7-5",
+      "question": "Resuelva el ejercicio FJ de la cafetera: CF 300.000, CVU 80 y Q 10.000. Calcule el costo total unitario con margen del 25%, el punto muerto con P = 120 y el precio para un beneficio de 100.000.",
+      "answer": "A) CTU = 80 + 300.000/10.000 = 80 + 30 = $110; PV = 110 × 1,25 = $137,50. B) Con P = 120, Qe = 300.000/(120 − 80) = 7.500 unidades; ingreso = $900.000. C) Con B = 100.000, P = 80 + (300.000 + 100.000)/10.000 = $120. A $120 y 10.000 unidades se supera el punto muerto en 2.500 unidades × 40 = $100.000; el precio objetivo coincide con la competencia y $137,50 queda 14,6% arriba."
+    },
+    {
+      "id": "fm-7-5-05",
+      "sectionId": "fm-7-5",
+      "question": "Resuelva el ejercicio FL del purificador con los datos disponibles: CF 450.000, CVU 120, Q 15.000 y margen del 30%.",
+      "answer": "CTU = 120 + 450.000/15.000 = 120 + 30 = $150. PV = 150 × 1,30 = $195. Los incisos B y C no figuran en la fuente, por lo que no se completan."
+    },
+    {
+      "id": "fm-7-5-06",
+      "sectionId": "fm-7-5",
+      "question": "Resuelva los ejemplos de los apuntes: (a) CV 10, CF 300.000, Q 50.000 y margen 25%; (b) CF 30.000, P 15 y CVU 6, con 5.000 unidades.",
+      "answer": "a) CTU = 10 + 300.000/50.000 = 16; PV = 16 × 1,25 = 20. b) Qe = 30.000/(15 − 6) ≈ 3.333 unidades (3.334 para cubrir); con 5.000 unidades, B = 45.000 − 30.000 = 15.000."
+    }
+  ]
+}

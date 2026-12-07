@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-9",
+  "sections": [
+    {
+      "id": "lt-9-1",
+      "number": "9.1",
+      "title": "Normativa argentina de pesos y dimensiones",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Norma", "Aporte"],
+          "rows": [
+            [
+              { "header": true, "text": "Ley 24.449 y Dto. 779/95" },
+              { "text": "Ley de Tránsito; su Anexo R fijó los límites de pesos y dimensiones." }
+            ],
+            [
+              { "header": true, "text": "Dtos. 27/2018 y 32/2018" },
+              { "text": "Introducen la escalabilidad y habilitan los bitrenes: el peso total es la suma de la capacidad de los ejes, hasta 75 t." }
+            ],
+            [
+              { "header": true, "text": "Dto. 196/2025 y Res. 1196/25" },
+              { "text": "Reforma del Anexo R y tramos restringidos para bitrenes." }
+            ],
+            [
+              { "header": true, "text": "Dto. 689/2026" },
+              { "text": "Sustituye el Anexo R. La Secretaría de Transporte puede modificarlo y fijar cronogramas sin nuevo decreto." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-9-2",
+      "number": "9.2",
+      "title": "Conceptos para leer el peso",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Peso por eje", "text": "lo que cada eje o conjunto transmite a la calzada. El deterioro del pavimento depende del peso por eje, no del total." },
+            { "term": "PBTC", "text": "peso bruto total combinado = tara (tractor + remolques) + carga útil." },
+            { "term": "Relación potencia-peso", "text": "CV por tonelada de PBTC; más es mejor para sobrepaso y fluidez." },
+            { "term": "Nomenclatura", "text": "S = ruedas simples, D = ruedas dobles. Ejemplo: S1-D2-D3 = eje delantero simple, tándem doble en el tractor y trídem en el semirremolque." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-9-3",
+      "number": "9.3",
+      "title": "Nuevo Anexo R (Dto. 689/2026): 7 cambios",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "term": "Dimensiones y tolerancias", "text": "tractor con semirremolque de 18,60 a 19,30 m; automovilera (cigüeña) de 22 a 23 m; primera tolerancia dimensional del 1,5%." },
+            { "term": "Combustibles alternativos (GNC, eléctricos, híbridos)", "text": "semirremolque hasta 19,60 m y bitrén hasta 31,25 m; +1.000 kg en rígidos y +2.000 kg en tractores con eje delantero homologado de más de 8 t y suspensión neumática trasera." },
+            { "term": "Pesos por eje según suspensión", "text": "la neumática admite más (ver tabla de configuración de ejes)." },
+            { "term": "Relación potencia-peso", "text": "5,00 CV/t hasta 42 t; 6,00 de 45 a 55,5 t; 6,75 de 56,5 a 58 t y bitrenes. Transición: tractores de 45 a 52,5 t con 5,00 hasta el 31/12/2026; desde 2027, 6,00." },
+            { "term": "Seguridad activa", "text": "ABS obligatorio en acoplados y semirremolques; EBS + ESC progresivos en 0 km (O3 y O4 exceptuadas del EBS, salvo bitrenes)." },
+            { "term": "Tolerancia de pesaje", "text": "hasta 500 kg sobre el peso máximo de la combinación." },
+            { "term": "Nuevas configuraciones", "text": "rígido S1-S1-D1 (22,5 t); carretón S1-D2-D3 (49,5 t); semirremolque S1-D2-D1-D3 (57,2 t, neumática); acoplado S1-D2-D2-D2 (58 t, neumática en todos los tándems). En D1-D1-D1 se exige neumática y no se reconvierten usados." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-9-4",
+      "number": "9.4",
+      "title": "Configuración de ejes: mecánica vs. neumática",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Configuración de ejes", "Mecánica", "Neumática"],
+          "rows": [
+            [{ "header": true, "text": "Simple, ruedas individuales" }, { "text": "6,0 t" }, { "text": "6,3 t" }],
+            [{ "header": true, "text": "Simple, neumático superancho" }, { "text": "6,0 t (8,0 maq. esp.)" }, { "text": "8,0 t" }],
+            [{ "header": true, "text": "Simple, ruedas dobles" }, { "text": "10,5 t" }, { "text": "11,0 t" }],
+            [{ "header": true, "text": "Tándem doble, ruedas individuales" }, { "text": "10,0 t" }, { "text": "10,5 t" }],
+            [{ "header": true, "text": "Tándem doble, ruedas dobles" }, { "text": "18,0 t" }, { "text": "18,9 t" }],
+            [{ "header": true, "text": "Tándem doble, superancho + dobles" }, { "text": "15,0 t" }, { "text": "16,5 t" }],
+            [{ "header": true, "text": "Trídem, ruedas dobles" }, { "text": "25,5 t" }, { "text": "26,8 t" }]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-9-5",
+      "number": "9.5",
+      "title": "Bitrenes",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Bitrén:",
+          "text": "vehículo articulado de un camión tractor y dos semirremolques unidos por una quinta rueda en el primero."
+        },
+        {
+          "type": "table",
+          "columns": ["Clase", "Ejes", "Largo", "PBTC", "Potencia"],
+          "rows": [
+            [{ "header": true, "text": "B0" }, { "text": "S1-D2-D2-D2" }, { "text": "20,50 m (21,50 alt.)" }, { "text": "60 t" }, { "text": "6,75 CV/t" }],
+            [{ "header": true, "text": "B1" }, { "text": "S1-D2-D2-D2" }, { "text": "22,40 m (23,40 alt.)" }, { "text": "60 t" }, { "text": "6,75 CV/t" }],
+            [{ "header": true, "text": "B2" }, { "text": "S1-D2-D3-D3" }, { "text": "22,40 a 25,50 m (26,50 alt.)" }, { "text": "75 t" }, { "text": "6,75 CV/t" }],
+            [{ "header": true, "text": "B3" }, { "text": "S1-D2-D3-D3" }, { "text": "25,50 a 30,25 m (31,25 alt.)" }, { "text": "75 t" }, { "text": "6,75 CV/t" }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Circulación: libre por la Red Vial Nacional, salvo tramos restringidos (geometría riesgosa o curvas cerradas, Res. 1196/25), que requieren permiso previo. Un puente con límite de carga no es tramo restringido si el bitrén no supera su capacidad."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eficiencia: camión de 30 t: 0,0117 l/t·km; bitrén de 52 t: 0,0077 l/t·km (más de un tercio menos). El bitrén de 75 t mejora un 20% la carga útil por litro frente al semirremolque de 45 t."
+        }
+      ]
+    },
+    {
+      "id": "lt-9-6",
+      "number": "9.6",
+      "title": "Equipos",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Camión con acoplado", "text": "largo máximo 20,50 m; plataforma de 9,60 m (10,50 m solo en acoplados de 4 ejes)." },
+            { "term": "Furgón", "text": "carrocería cerrada." },
+            { "term": "Sider", "text": "lona deslizable para carga lateral rápida." },
+            { "term": "Playo", "text": "con o sin barandas; paletizada o contenedores." },
+            { "term": "Cisterna", "text": "graneles líquidos; las de aluminio llevan hasta 36,7 t por menor tara (+7%)." },
+            { "term": "Tolva", "text": "graneles agrícolas o minerales." },
+            { "term": "Carretón / cama baja", "text": "maquinaria pesada (hasta 22,40 m)." },
+            { "term": "Automovilera (cigüeña)", "text": "vehículos (hasta 23,00 m)." },
+            { "term": "Cañero", "text": "caña de azúcar (NOA)." },
+            { "term": "Portacontenedor", "text": "twist-locks para 20' y 40' o isotanques." },
+            { "term": "Refrigerado", "text": "unidad de frío hasta −20 °C con monitoreo satelital." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-9-7",
+      "number": "9.7",
+      "title": "Sujeción de la carga",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Regla de oro: el método de trincaje se elige según la carga, no al revés."
+        },
+        {
+          "type": "table",
+          "columns": ["Carga", "Sujeción"],
+          "rows": [
+            [{ "header": true, "text": "Paletizada" }, { "text": "Cintas, cinchas o barras de bloqueo." }],
+            [{ "header": true, "text": "Contenedores / furgones" }, { "text": "Cintas con sacos de estiba." }],
+            [{ "header": true, "text": "Flat rack / maquinaria" }, { "text": "Cadenas pesadas, correas de alta tensión y barras de bloqueo." }],
+            [{ "header": true, "text": "Tuberías" }, { "text": "Cuñas de madera en la base y cintas." }],
+            [{ "header": true, "text": "Vehículos en RO-RO" }, { "text": "Cintas fijadas a las ruedas y calzos." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Materiales: cintas de poliéster (las más usadas), cadenas con cantoneras, cables (estrobos), pilares y barras de carga, y bolsas de aire (dunnage bags)."
+        }
+      ]
+    },
+    {
+      "id": "lt-9-8",
+      "number": "9.8",
+      "title": "Transporte internacional terrestre y documentos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ventajas: puerta a puerta, flexibilidad de ruta y rapidez a corta y mediana distancia (hasta 500 km en 2 a 3 días). Desventajas: menos capacidad que barco o tren, mayor costo por tonelada en largas distancias y congestión urbana."
+        },
+        {
+          "type": "paragraph",
+          "text": "Convenio ATIT (ALADI): Argentina, Bolivia, Brasil, Chile, Paraguay, Perú y Uruguay. Exige seguro de responsabilidad civil y de contrato, representante legal en destino, inspección técnica vehicular y cumplir la norma de pesos del país (en Argentina, Anexo R)."
+        },
+        {
+          "type": "table",
+          "columns": ["Documento", "Qué es"],
+          "rows": [
+            [
+              { "header": true, "text": "CRT (Carta de Porte Internacional)" },
+              { "text": "Contrato de transporte entre cargador y transportista; prueba que recibió la mercadería; funciona como factura del flete; puede ser nominativa, a la orden o al portador. Lleva datos de cargador, transportista y consignatario, origen, destino, fecha, patente, naturaleza, peso y bultos." }
+            ],
+            [
+              { "header": true, "text": "MIC/DTA (Manifiesto / Declaración de Tránsito Aduanero)" },
+              { "text": "Documento aduanero único, bilingüe (español y portugués); reúne los datos de todas las CRT de la unidad. 5 vías: 1) partida, 2) salida del país exportador, 3) entrada al importador, 4) destino final, 5) transportista. Permite tránsito simplificado sin abrir precintos." }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

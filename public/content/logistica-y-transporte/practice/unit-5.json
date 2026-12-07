@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-5",
+  "sections": {
+    "lt-5-1": {
+      "open": [
+        {
+          "id": "lt-p-5-1-o1",
+          "question": "Compare el transporte marítimo y el fluvial en ámbito, alcance, tamaño de buques y restricciones. Explique por qué el buque es un eslabón de la cadena logística.",
+          "reference": "El marítimo opera en mares y océanos, tiene alcance internacional, usa buques de gran tamaño y se restringe por el calado y los canales de acceso portuarios. El fluvial opera en ríos y vías navegables, tiene alcance regional, usa buques o barcazas menores y se restringe por el calado, la profundidad y los puentes. El buque no es una entidad aislada: integra una cadena con proveedor, transporte terrestre, terminal portuaria, buque, puerto de destino y cliente."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-5-1-m1",
+          "question": "¿Qué restricción es propia del transporte fluvial y no del marítimo según el apunte?",
+          "options": [
+            "Los puentes.",
+            "Los canales de acceso portuarios.",
+            "El calado.",
+            "La navegación por mares y océanos."
+          ],
+          "correctIndex": 0,
+          "explanation": "El fluvial se restringe por calado, profundidad y puentes. El marítimo se restringe por calado y canales de acceso portuarios."
+        }
+      ]
+    },
+    "lt-5-2": {
+      "open": [
+        {
+          "id": "lt-p-5-2-o1",
+          "question": "Clasifique los buques según la carga que transportan y explique qué miden TEU y DWT. Luego defina el régimen tramp.",
+          "reference": "Portacontenedores: contenedores normalizados, medidos en TEU. Graneleros: sólidos a granel sin empaque, medidos en DWT. También hay tanques para líquidos a granel (Aframax y Suezmax), gaseros LNG/LPG, Ro-Ro y car carrier, reefer, carga general, heavy lift y tramp. TEU es la unidad equivalente a un contenedor de 20 pies; DWT es el peso muerto o capacidad de peso total que el buque puede transportar con seguridad. El tramp navega libremente, sin itinerarios ni puertos fijos, busca cargas a demanda y alquila el buque completo, frecuentemente para graneles."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-5-2-m1",
+          "question": "¿Qué mide el TEU?",
+          "options": [
+            "La capacidad de contenedores normalizados, equivalente a un contenedor de 20 pies.",
+            "El peso muerto total del buque.",
+            "La profundidad sumergida bajo la línea de flotación.",
+            "El ancho máximo del buque."
+          ],
+          "correctIndex": 0,
+          "explanation": "TEU (Twenty-foot Equivalent Units) mide contenedores normalizados. El peso muerto es DWT, el calado es la profundidad sumergida y la manga es el ancho máximo."
+        }
+      ]
+    },
+    "lt-5-3": {
+      "open": [
+        {
+          "id": "lt-p-5-3-o1",
+          "question": "Defina eslora, calado, manga, DWT y hinterland y explique para qué sirve cada concepto en la operación portuaria.",
+          "reference": "Eslora: longitud total del buque. Calado: profundidad que alcanza la parte sumergida bajo la línea de flotación. Manga: ancho máximo del buque. DWT: capacidad de peso total que el buque puede transportar de manera segura. Hinterland: área terrestre vinculada económica y logísticamente con un puerto. Estos conceptos permiten dimensionar atraques, canales, equipos y el área de influencia del puerto."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-5-3-m1",
+          "question": "¿Qué mide la manga de un buque?",
+          "options": [
+            "La longitud total del buque.",
+            "La profundidad sumergida bajo la línea de flotación.",
+            "El ancho máximo del buque.",
+            "El peso total que puede transportar con seguridad."
+          ],
+          "correctIndex": 2,
+          "explanation": "La manga es el ancho máximo. La eslora es la longitud total, el calado es la profundidad sumergida y el DWT es la capacidad de peso."
+        }
+      ]
+    },
+    "lt-5-4": {
+      "open": [
+        {
+          "id": "lt-p-5-4-o1",
+          "question": "Defina puerto y explique por qué además de permitir carga y descarga actúa como nodo de control aduanero y fiscal.",
+          "reference": "El puerto es un recinto marítimo, fluvial o lacustre, natural o creado, cuyas instalaciones permiten operaciones de carga y descarga y servicios al transporte, y que además actúa como nodo de control aduanero y fiscal."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-5-4-m1",
+          "question": "Además de permitir carga y descarga, ¿qué función de control cumple el puerto?",
+          "options": [
+            "Centro de fijación de fletes marítimos.",
+            "Certificadora de resistencia de contenedores.",
+            "Nodo de control aduanero y fiscal.",
+            "Registro de sociedades de clasificación."
+          ],
+          "correctIndex": 2,
+          "explanation": "El puerto es un recinto marítimo, fluvial o lacustre con instalaciones para carga, descarga y servicios al transporte, y además actúa como nodo de control aduanero y fiscal."
+        }
+      ]
+    },
+    "lt-5-5": {
+      "open": [
+        {
+          "id": "lt-p-5-5-o1",
+          "question": "Distinga infraestructura de superestructura portuaria y explique la función de las grúas STS, RTG y RMG/RMI y del Focal Point.",
+          "reference": "La infraestructura son las obras físicas fijas (muelles, canales de acceso y diques). La superestructura es el equipamiento sobre la infraestructura (grúas pórtico, depósitos y terminales). La STS es la grúa de muelle al borde del muelle; la RTG es un pórtico sobre neumáticos que se desplaza por el patio; la RMG/RMI es un pórtico sobre rieles fijos, a lo largo del patio o de la zona de transferencia ferroviaria. El Focal Point es la entidad, centro de control o sistema de información centralizado que coordina y comunica a todos los actores del nodo portuario y de la cadena."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-5-5-m1",
+          "question": "¿Qué grúa se desplaza sobre neumáticos dentro del patio de contenedores?",
+          "options": [
+            "El Focal Point.",
+            "La STS (Ship to Shore).",
+            "La RTG (Rubber Tyred Gantry).",
+            "La RMG/RMI (Rail Mounted Gantry)."
+          ],
+          "correctIndex": 2,
+          "explanation": "La RTG es un pórtico sobre neumáticos que se desplaza por el patio. La STS está al borde del muelle, la RMG/RMI sobre rieles fijos y el Focal Point es un centro de coordinación."
+        }
+      ]
+    },
+    "lt-5-6": {
+      "open": [
+        {
+          "id": "lt-p-5-6-o1",
+          "question": "Una carga pierde el cut-off y luego se transborda en un puerto intermedio. Explique ambos conceptos y qué costo de manipulación cobra la naviera.",
+          "reference": "El cut-off es la fecha y hora límite para entregar la carga o la documentación en la terminal. El transshipment es el trasbordo de carga de un buque a otro en un puerto intermedio. La naviera cobra el THC (Terminal Handling Charge) por la manipulación física y los movimientos del contenedor dentro del puerto."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-5-6-m1",
+          "question": "¿Qué sigla identifica el puerto de descarga?",
+          "options": [
+            "POL.",
+            "THC.",
+            "POD.",
+            "ETA."
+          ],
+          "correctIndex": 2,
+          "explanation": "POD es Port of Discharge, el puerto de descarga. POL es el puerto de carga, ETA la hora estimada de llegada y THC el costo de manipulación en terminal."
+        }
+      ]
+    }
+  }
+}

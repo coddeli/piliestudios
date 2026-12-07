@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-1",
+  "sections": {
+    "fm-1-1": {
+      "open": [
+        {
+          "id": "fm-p-1-1-o1",
+          "question": "Una organización sin fines de lucro afirma que “hace marketing” porque pega afiches. Explique qué significa concebir el marketing como filosofía, técnica, actividad y disciplina, y qué le faltaría a esa organización.",
+          "reference": "Como filosofía es una actitud: concebir el intercambio partiendo de las necesidades y deseos del consumidor. Como técnica es el modo de ejecutar el intercambio: identificar, crear, desarrollar y servir la demanda. Como actividad es gestión: análisis de situación, estrategias, ejecución y control. Como disciplina es un campo joven, académico y profesional, aplicable también a entidades sin fines de lucro. Pegar afiches es solo una acción de promoción: faltaría partir de necesidades, investigar, definir estrategias, ejecutar el intercambio y controlar resultados."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-1-1-m1",
+          "question": "¿Qué dimensión del marketing corresponde a “concebir el intercambio partiendo de las necesidades y deseos del consumidor”?",
+          "options": [
+            "Filosofía.",
+            "Técnica.",
+            "Actividad.",
+            "Disciplina."
+          ],
+          "correctIndex": 0,
+          "explanation": "La filosofía es la actitud de partir de las necesidades y deseos del consumidor. La técnica ejecuta el intercambio, la actividad es la gestión y la disciplina es el campo de estudio."
+        }
+      ]
+    },
+    "fm-1-2": {
+      "open": [
+        {
+          "id": "fm-p-1-2-o1",
+          "question": "Un comprador esperaba pagar menos y recibir más de lo que finalmente obtuvo. Explique cómo se forma el valor y la satisfacción, y qué condiciones harían válido el intercambio.",
+          "reference": "El valor son los beneficios funcionales y emocionales divididos por los costos (dinero, tiempo, energía y costos psíquicos); si esperaba más beneficios o menos costos, el valor percibido cae. La satisfacción son las percepciones menos las expectativas; si las expectativas superan las percepciones, hay insatisfacción. El intercambio sería válido si hay al menos dos partes, cada una tiene algo de valor, cada una puede comunicar y entregar, cada una es libre de aceptar o rechazar y cada una considera apropiado tratar con la otra."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-1-2-m1",
+          "question": "¿Cómo se forma la satisfacción del consumidor según el apunte?",
+          "options": [
+            "Percepciones menos expectativas.",
+            "Precio pagado más el costo de uso.",
+            "Beneficios divididos por costos.",
+            "Deseo condicionado por el poder de compra."
+          ],
+          "correctIndex": 0,
+          "explanation": "La satisfacción es la diferencia entre percepciones y expectativas. Beneficios sobre costos es el valor, y deseo con poder de compra es la demanda."
+        }
+      ]
+    },
+    "fm-1-3": {
+      "open": [
+        {
+          "id": "fm-p-1-3-o1",
+          "question": "Explique las críticas habituales al marketing y por qué muchas veces se lo confunde con la venta. ¿Quiénes suelen criticar más la publicidad?",
+          "reference": "Se critica que el marketing crea necesidades y manipula, y a menudo se lo confunde con vender, aunque el marketing es más amplio que la venta. La publicidad es el instrumento más criticado. Suelen molestarse más quienes no son usuarios potenciales del producto."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-1-3-m1",
+          "question": "¿Cuál es el instrumento del marketing que recibe más críticas según el apunte?",
+          "options": [
+            "La publicidad.",
+            "El precio.",
+            "La investigación de mercados.",
+            "La distribución."
+          ],
+          "correctIndex": 0,
+          "explanation": "La publicidad es lo más criticado, y suelen molestarse más quienes no son usuarios potenciales."
+        }
+      ]
+    },
+    "fm-1-4": {
+      "open": [
+        {
+          "id": "fm-p-1-4-o1",
+          "question": "Una empresa pasa de una competencia nula a una competencia fuerte y luego busca retener clientes. Explique la secuencia de orientaciones que atraviesa y qué es la miopía del marketing de Levitt.",
+          "reference": "La secuencia es: con competencia nula o mínima y demanda mayor que oferta, orientación a la producción (producir y distribuir, porque todo se vende); con competencia creciente y equilibrio, orientación al producto (calidad, sin promoción); con competencia fuerte y oferta mayor que demanda, orientación a las ventas (promover lo producido aunque no satisfaga una necesidad); luego orientación al marketing (identificar y satisfacer necesidades obteniendo beneficio); y finalmente orientación a la relación (vínculo personalizado y cuota de cliente). La miopía del marketing es centrarse en el producto y no en la necesidad que satisface."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-1-4-m1",
+          "question": "Con competencia fuerte y oferta mayor que demanda, ¿qué orientación busca identificar y satisfacer necesidades obteniendo beneficio?",
+          "options": [
+            "La orientación al marketing.",
+            "La orientación a la producción.",
+            "La orientación al producto.",
+            "La orientación a las ventas."
+          ],
+          "correctIndex": 0,
+          "explanation": "La orientación al marketing identifica y satisface necesidades obteniendo beneficio. La orientación a las ventas solo busca vender lo producido, y las orientaciones a la producción y al producto corresponden a etapas anteriores."
+        }
+      ]
+    },
+    "fm-1-5": {
+      "open": [
+        {
+          "id": "fm-p-1-5-o1",
+          "question": "Clasifique los enfoques del marketing en económicos y no económicos, interactivos y no interactivos, con un ejemplo de cada grupo.",
+          "reference": "Económicos no interactivos: del producto, funcional (actividades) y regional (dónde se compra). Económicos interactivos: institucionalista (instituciones comerciales), funcionalista (intercambio y heterogeneidad) y decisionista o gerencial (decisiones y modelos normativos). No económicos no interactivos: del comportamiento del consumidor y activista (crítico, a favor del consumidor). No económicos interactivos: macromarketing (impacto marketing-sociedad), dinámica organizativa, sistemas (el todo supera la suma) e intercambio social. También se clasifican por micro/macro, positivo/normativo y con/sin fines de lucro."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-1-5-m1",
+          "question": "¿Qué estudia el macromarketing?",
+          "options": [
+            "El marketing en sentido amplio y su impacto social.",
+            "Las acciones de una empresa para su beneficio propio.",
+            "Solamente la fijación de precios.",
+            "La logística interna de una empresa."
+          ],
+          "correctIndex": 0,
+          "explanation": "El macromarketing es el marketing en sentido amplio y su impacto social; el micromarketing son las acciones de una empresa para beneficio propio."
+        }
+      ]
+    },
+    "fm-1-6": {
+      "open": [
+        {
+          "id": "fm-p-1-6-o1",
+          "question": "Una empresa puede cambiar su marketing mix pero no la competencia ni el entorno. Explique la función comercial y clasifique esas variables dentro del sistema comercial.",
+          "reference": "La función comercial realiza el intercambio empresa-mercado: identifica necesidades, informa para adaptar la producción y comunica la oferta. El marketing mix (producto, precio, plaza y promoción) es controlable; el entorno, la competencia, los proveedores y el mercado son no controlables. El sistema comercial es el conjunto de elementos y variables interrelacionados donde se desarrolla esa función."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-1-6-m1",
+          "question": "¿Cuál de los siguientes elementos es NO controlable por la empresa en el sistema comercial?",
+          "options": [
+            "La promoción.",
+            "El precio.",
+            "El producto.",
+            "La competencia."
+          ],
+          "correctIndex": 3,
+          "explanation": "La competencia, el entorno, los proveedores y el mercado son no controlables. El producto, el precio, la plaza y la promoción forman el marketing mix controlable."
+        }
+      ]
+    },
+    "fm-1-7": {
+      "open": [
+        {
+          "id": "fm-p-1-7-o1",
+          "question": "Distinga la dimensión estratégica de la táctica del marketing usando el ejemplo de una zapatilla, y explique en qué consiste la secuencia de entrega de valor.",
+          "reference": "Lo estratégico responde “qué hacer”: segmentación, diferenciación y posicionamiento. Por ejemplo, apuntar a jóvenes deportistas con una imagen de “rendimiento”. Lo táctico u operativo responde “cómo hacerlo”: las 4P, es decir, la zapatilla, el precio, las tiendas y la campaña. La visión tradicional consistía en fabricar y luego vender; la visión actual es una secuencia de entrega de valor."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-1-7-m1",
+          "question": "¿Cuál de las siguientes decisiones es táctica u operativa?",
+          "options": [
+            "Definir el segmento de jóvenes deportistas.",
+            "Elegir el precio, las tiendas y la campaña de la zapatilla.",
+            "Decidir la diferenciación frente a los competidores.",
+            "Elegir el posicionamiento de “rendimiento”."
+          ],
+          "correctIndex": 1,
+          "explanation": "Las 4P (producto, precio, plaza y promoción) son tácticas. La segmentación, la diferenciación y el posicionamiento son decisiones estratégicas."
+        }
+      ]
+    },
+    "fm-1-8": {
+      "open": [
+        {
+          "id": "fm-p-1-8-o1",
+          "question": "Distinga marketing industrial, internacional, no empresarial y social. Luego aclare por qué el marketing social no es lo mismo que la responsabilidad social ni que el marketing con causa.",
+          "reference": "El marketing industrial (B2B) son intercambios de bienes y servicios para organizaciones; el mismo bien es industrial o de consumo según quién lo compra y para qué. El internacional se impulsa por la globalización, los tratados y las comunicaciones, con enfoques internacional (extensión del nacional), multinacional (adaptación por país) y global (integración). El no empresarial es el de instituciones no lucrativas e incluye el marketing público, social y político. El marketing social (Kotler) son programas para promover ideas o conductas beneficiosas. No es responsabilidad social, que es la ética de cualquier organización, ni marketing con causa, donde una empresa lucrativa apoya una causa para mejorar imagen y ventas y exige coherencia."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-1-8-m1",
+          "question": "¿Qué caracteriza al marketing con causa?",
+          "options": [
+            "Una empresa lucrativa apoya una causa para mejorar su imagen y sus ventas.",
+            "Una institución pública promueve una idea sin fines comerciales.",
+            "Una organización sin fines de lucro cambia una conducta nociva.",
+            "Una empresa cumple obligaciones legales de etiquetado."
+          ],
+          "correctIndex": 0,
+          "explanation": "El marketing con causa es una empresa lucrativa que apoya una causa para mejorar imagen y ventas. El marketing social promueve ideas o conductas beneficiosas y la responsabilidad social es la ética de cualquier organización."
+        }
+      ]
+    }
+  }
+}

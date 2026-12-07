@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-10",
+  "sections": {
+    "fm-10-1": {
+      "open": [
+        {
+          "id": "fm-p-10-1-o1",
+          "question": "Defina servicio y explique por qué no se posee, no se transporta ni se almacena. Luego indique qué elementos se agregaron a las 4P en este sector.",
+          "reference": "Los servicios son actividades intangibles y perecederas, fruto de esfuerzos humanos o mecánicos, generalmente con participación del cliente; no se poseen físicamente, no se transportan ni se almacenan, y se venden o se rentan. A las 4P, con foco en los bienes, se agregaron los participantes (luego personas), las pruebas físicas y los procesos."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-10-1-m1",
+          "question": "¿Qué elementos se agregaron a las 4P en el marketing de servicios?",
+          "options": [
+            "Producto, precio y plaza.",
+            "Necesidad, deseo y demanda.",
+            "Segmentación, diferenciación y posicionamiento.",
+            "Personas, procesos y evidencia física."
+          ],
+          "correctIndex": 3,
+          "explanation": "A las 4P se agregaron personas (antes participantes), procesos y evidencia o pruebas físicas, formando las 7P de servicios."
+        }
+      ]
+    },
+    "fm-10-2": {
+      "open": [
+        {
+          "id": "fm-p-10-2-o1",
+          "question": "Explique las cuatro características de los servicios: intangibilidad, inseparabilidad, heterogeneidad y carácter perecedero.",
+          "reference": "La intangibilidad implica que el servicio no se percibe antes de comprar. La inseparabilidad implica que producción y consumo son simultáneos y están ligados al prestador. La heterogeneidad o variabilidad implica que el servicio cambia según quién, cuándo y dónde se presta. El carácter perecedero o caducidad implica que no se almacena ni se inventaría."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-10-2-m1",
+          "question": "¿Qué característica implica que producción y consumo son simultáneos y están ligados al prestador?",
+          "options": [
+            "La heterogeneidad.",
+            "La intangibilidad.",
+            "El carácter perecedero.",
+            "La inseparabilidad."
+          ],
+          "correctIndex": 3,
+          "explanation": "La inseparabilidad implica simultaneidad entre producción y consumo y dependencia del prestador. La intangibilidad es no poder percibirlo antes de comprar y la caducidad es no poder almacenarlo."
+        }
+      ]
+    },
+    "fm-10-3": {
+      "open": [
+        {
+          "id": "fm-p-10-3-o1",
+          "question": "Clasifique un cajero automático, un taxi y una consulta jurídica según el grado de mecanización. Luego indique la clasificación según el prestador.",
+          "reference": "El cajero es un servicio mecanizado; el taxi, parcial; y la consulta jurídica, de conocimiento humano. Según el prestador, los servicios pueden ser públicos o privados. Según la participación, pueden ser de tarea instrumental, con participación del cliente o mixtos."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-10-3-m1",
+          "question": "¿Cómo se clasifica el servicio de un abogado según el grado de mecanización?",
+          "options": [
+            "Mecanizado.",
+            "De conocimiento humano.",
+            "Instrumental.",
+            "Parcial."
+          ],
+          "correctIndex": 1,
+          "explanation": "El abogado es un servicio de conocimiento humano. El cajero es mecanizado y el taxi parcial."
+        }
+      ]
+    },
+    "fm-10-4": {
+      "open": [
+        {
+          "id": "fm-p-10-4-o1",
+          "question": "Una clínica quiere mejorar la experiencia del paciente. ¿Qué debe revisar en personas, procesos y evidencia física? ¿Cómo se forman las 7P?",
+          "reference": "En personas debe revisar a los empleados y su desempeño, con capacitación y motivación. En procesos, los elementos y rutinas que afectan cómo se maneja el servicio, buscando flujos eficientes. En evidencia física, los indicadores tangibles como local, uniformes, envase y recibo. Las 7P son las 4P (Producto, Precio, Plaza y Promoción) más Personas, Procesos y Evidencia física."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-10-4-m1",
+          "question": "¿Qué comprende la evidencia física en las 7P?",
+          "options": [
+            "Los empleados y su desempeño.",
+            "El valor por unidad de servicio.",
+            "Los flujos y rutinas del servicio.",
+            "Indicadores tangibles como el local, los uniformes, el envase y el recibo."
+          ],
+          "correctIndex": 3,
+          "explanation": "La evidencia física son los indicadores tangibles: local, uniformes, envase y recibo. Personas son los empleados y procesos son las rutinas."
+        }
+      ]
+    }
+  }
+}

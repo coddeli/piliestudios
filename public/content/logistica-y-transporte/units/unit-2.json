@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-2",
+  "sections": [
+    {
+      "id": "lt-2-1",
+      "number": "2.1",
+      "title": "Concepto, objetivos y causas de un mal cubicaje",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Cubicaje:",
+          "text": "acomodar y organizar mercancías en pallets o medios de transporte aprovechando al máximo la capacidad del equipo sin dañar la carga. Impacta en la competitividad y rentabilidad de transportista, exportador e importador (\"ganar-ganar\")."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Objetivos", "text": "minimizar costos operativos, maximizar el uso de la capacidad y reducir los tiempos de entrega." },
+            { "term": "Causas de un mal cubicaje", "text": "embalajes inadecuados o de tamaño variable, desconocimiento de las medidas del contenedor y llenado empírico sin software." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-2-2",
+      "number": "2.2",
+      "title": "Pesos y unitarización",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Peso neto", "text": "mercadería sin embalaje." },
+            { "term": "Peso bruto", "text": "mercadería con todos sus embalajes." },
+            { "term": "Volumen", "text": "espacio que ocupa la carga, en m³." }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "text": "La caja: embalaje terciario, modular respecto al pallet." },
+            { "text": "La unidad de carga: cajas + pallet + film esquinero; se mueve con autoelevador." },
+            { "text": "El contenedor: equipo ISO que actúa como \"envase\" consolidado." },
+            { "text": "La decisión: elegir el pallet y contenedor óptimos para el pedido." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-2-3",
+      "number": "2.3",
+      "title": "Triple restricción",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Volumen", "text": "medidas internas reales, nunca las externas." },
+            { "term": "Peso", "text": "carga útil (payload) del contenedor y carga dinámica del pallet." },
+            { "term": "Altura y apilamiento", "text": "capas que resiste el embalaje, altura de la unidad y de la puerta." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Regla de limitación: manda la restricción que se agota primero. Una carga liviana y voluminosa llena por volumen; una carga densa llena por peso."
+        }
+      ]
+    },
+    {
+      "id": "lt-2-4",
+      "number": "2.4",
+      "title": "Pallet europeo vs. americano",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Característica", "Europeo (EUR / EPAL)", "Americano / universal"],
+          "rows": [
+            [
+              { "header": true, "text": "Base" },
+              { "text": "1200 × 800 mm" },
+              { "text": "1200 × 1000 mm" }
+            ],
+            [
+              { "header": true, "text": "Superficie" },
+              { "text": "0,96 m²" },
+              { "text": "1,20 m²" }
+            ],
+            [
+              { "header": true, "text": "Altura / tara" },
+              { "text": "144 mm / unos 25 kg" },
+              { "text": "unos 150 mm / unos 30 kg" }
+            ],
+            [
+              { "header": true, "text": "Carga dinámica" },
+              { "text": "Hasta 1.500 kg" },
+              { "text": "Hasta 1.500 kg" }
+            ],
+            [
+              { "header": true, "text": "Entradas" },
+              { "text": "4 entradas (9 tacos)" },
+              { "text": "2 o 4 entradas" }
+            ],
+            [
+              { "header": true, "text": "Estándar" },
+              { "text": "Sistema de intercambio en Europa" },
+              { "text": "América y Asia (ARLOG en Argentina; GMA en EE.UU. 1219 × 1016 mm)" }
+            ],
+            [
+              { "header": true, "text": "En contenedor 20'" },
+              { "text": "11 pallets (10,6 m², 76% del piso)" },
+              { "text": "9 pallets (10,8 m², 78%)" }
+            ],
+            [
+              { "header": true, "text": "En contenedor 40'" },
+              { "text": "25 teóricos, 24 en la práctica (24,0 m², 85%)" },
+              { "text": "22 pallets (26,4 m², 93%)" }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-2-5",
+      "number": "2.5",
+      "title": "Pallets especiales y software de optimización",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pallets especiales: de cartón (aéreo, tara menor a 7 kg) y metálicos (líquidos o cargas muy pesadas)."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Más pallets no siempre es más carga\": el europeo entra en mayor cantidad, pero el americano cubre más superficie de piso. Decide cuántas cajas entran por mosaico."
+        },
+        {
+          "type": "paragraph",
+          "text": "Software de optimización: EasyCargo y Cube-IQ simulan la carga en 3D, optimizan el espacio y el peso por eje, y reducen los tiempos de carga."
+        }
+      ]
+    }
+  ]
+}

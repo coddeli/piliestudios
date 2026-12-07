@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-4",
+  "sections": {
+    "fm-4-1": {
+      "open": [
+        {
+          "id": "fm-p-4-1-o1",
+          "question": "Defina segmentación y explique sus dimensiones de concepto, técnica y estrategia. Luego defina contrasegmentación e indique cuándo se aplica.",
+          "reference": "La segmentación es dividir el mercado en subgrupos homogéneos entre sí y heterogéneos respecto de otros, para ofrecer propuestas diferenciadas. Como concepto, el mercado no es homogéneo; como técnica, es un proceso de división; como estrategia, es la dimensión más relevante. La contrasegmentación es agrupar, simplificar y abaratar, y se aplica especialmente en una crisis."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-4-1-m1",
+          "question": "¿Cuál es la dimensión más relevante de la segmentación según el apunte?",
+          "options": [
+            "La dimensión estratégica.",
+            "La dimensión de concepto.",
+            "La dimensión de técnica.",
+            "La dimensión geográfica."
+          ],
+          "correctIndex": 0,
+          "explanation": "La dimensión estratégica es la más relevante; la de concepto indica que el mercado no es homogéneo y la de técnica que es un proceso de división."
+        }
+      ]
+    },
+    "fm-4-2": {
+      "open": [
+        {
+          "id": "fm-p-4-2-o1",
+          "question": "Enumere las ventajas de la segmentación y los requisitos que debe cumplir un segmento para ser útil.",
+          "reference": "Ventajas: detecta oportunidades, fija prioridades, facilita analizar la competencia y ajusta la oferta. Los segmentos deben ser identificables y medibles, accesibles y defendibles, sustanciales, diferenciados y servibles."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-4-2-m1",
+          "question": "¿Cuál de las siguientes es un requisito de un segmento de mercado?",
+          "options": [
+            "Ser sustancial, identificable, medible, accesible y defendible.",
+            "Ser homogéneo con todos los demás segmentos.",
+            "No cambiar nunca en el tiempo.",
+            "Ser lo más grande posible, sin importar su acceso."
+          ],
+          "correctIndex": 0,
+          "explanation": "Los segmentos deben ser identificables y medibles, accesibles y defendibles, sustanciales, diferenciados y servibles."
+        }
+      ]
+    },
+    "fm-4-3": {
+      "open": [
+        {
+          "id": "fm-p-4-3-o1",
+          "question": "Clasifique los criterios de segmentación según sean generales o específicos y objetivos o subjetivos. Explique qué es el geomarketing y qué distingue a los criterios por uso.",
+          "reference": "Los generales sirven para cualquier población: objetivos (demográficos, socioeconómicos y geográficos) y subjetivos (personalidad y estilos de vida). Los específicos se vinculan al producto o a la compra: objetivos (uso, consumo, fidelidad, tipo, situación y lugar de compra) y subjetivos (beneficio buscado, actitudes, percepciones y preferencias). El geomarketing combina criterios geográficos con bases de datos. Por uso se distingue entre grandes, medianos y ocasionales."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-4-3-m1",
+          "question": "¿Qué par de criterios corresponde a la fidelidad y a los estilos de vida, respectivamente?",
+          "options": [
+            "Específico subjetivo y general objetivo.",
+            "General objetivo y específico subjetivo.",
+            "General subjetivo y específico objetivo.",
+            "Específico objetivo y general subjetivo."
+          ],
+          "correctIndex": 3,
+          "explanation": "La fidelidad es un criterio específico objetivo, vinculado a la compra. Los estilos de vida son un criterio general subjetivo, aplicable a cualquier población."
+        }
+      ]
+    },
+    "fm-4-4": {
+      "open": [
+        {
+          "id": "fm-p-4-4-o1",
+          "question": "Una empresa tiene datos históricos y quiere los grupos que mejor expliquen un comportamiento; otra fija criterios de antemano. Identifique el método en cada caso y distíngalos de la tipología.",
+          "reference": "El primer caso es segmentación óptima: busca los grupos que mejor expliquen un comportamiento y usa estadística multivariable. El segundo es segmentación a priori: fija criterios de antemano y describe diferencias entre grupos dados. La tipología agrupa por similitud interna sin vincular a un comportamiento."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-4-4-m1",
+          "question": "¿Qué método de segmentación fija los criterios de antemano y describe diferencias entre grupos ya dados?",
+          "options": [
+            "La segmentación a priori.",
+            "La segmentación óptima.",
+            "La tipología.",
+            "El geomarketing."
+          ],
+          "correctIndex": 0,
+          "explanation": "La segmentación a priori fija criterios de antemano. La óptima busca grupos que expliquen un comportamiento y la tipología agrupa por similitud sin vincular al comportamiento."
+        }
+      ]
+    },
+    "fm-4-5": {
+      "open": [
+        {
+          "id": "fm-p-4-5-o1",
+          "question": "Explique la secuencia segmentar, diferenciar y posicionar, y aclare por qué diferenciar no es segmentar ni alcanza con una diferencia física.",
+          "reference": "La secuencia es segmentar, diferenciar y posicionar. Segmentar divide el mercado y elige a quién servir (“¿a quién?”). Diferenciar hace la oferta distinta y valiosa, real o intangible (“¿en qué soy distinto?”). Posicionar fija el lugar en la mente frente a los competidores (“¿cómo quiero que me perciban?”). Diferenciar no es segmentar: la diferenciación es sobre la oferta y la segmentación sobre el mercado. La diferenciación no es solo física, porque también puede ser intangible. Segmentar no elimina la necesidad de posicionar."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-4-5-m1",
+          "question": "Una marca quiere responder “¿a quién voy a servir?”. ¿Qué concepto debe aplicar?",
+          "options": [
+            "El posicionamiento.",
+            "La segmentación.",
+            "La diferenciación.",
+            "La contrasegmentación."
+          ],
+          "correctIndex": 1,
+          "explanation": "La segmentación divide el mercado y elige a quién servir. La diferenciación responde “¿en qué soy distinto?” y el posicionamiento “¿cómo quiero que me perciban?”."
+        }
+      ]
+    }
+  }
+}

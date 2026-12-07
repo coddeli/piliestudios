@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-9",
+  "sections": [
+    {
+      "id": "fm-9-1",
+      "number": "9.1",
+      "title": "Promoción y comunicación",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Promoción es comunicación: transmitir información del vendedor al comprador sobre el producto o la empresa. El fin último es estimular la demanda. Los fines son informar, persuadir y recordar. Los medios pueden ser personales o impersonales."
+        }
+      ]
+    },
+    {
+      "id": "fm-9-2",
+      "number": "9.2",
+      "title": "Instrumentos de comunicación",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Instrumento", "Definición y rasgo"],
+          "rows": [
+            [
+              { "header": true, "text": "Venta personal" },
+              { "text": "Oral e interactiva; informa, persuade, desarrolla actitudes y sirve; incluye prospección." }
+            ],
+            [
+              { "header": true, "text": "Marketing directo" },
+              { "text": "Correo, telemarketing, cupones y bases de datos; se dirige a segmentos específicos." }
+            ],
+            [
+              { "header": true, "text": "Publicidad" },
+              { "text": "Anuncios pagados, masiva, impersonal, con anunciante identificado y control del mensaje; puede ser comparativa." }
+            ],
+            [
+              { "header": true, "text": "Relaciones públicas" },
+              { "text": "Prensa, imagen y patrocinio; buscan confianza y opinión favorable." }
+            ],
+            [
+              { "header": true, "text": "Propaganda" },
+              { "text": "Difusión por medios cuyo mensaje controla el medio; surge de las relaciones públicas con los medios." }
+            ],
+            [
+              { "header": true, "text": "Promoción de ventas" },
+              { "text": "Incentivos de corta duración a consumidores, vendedores o intermediarios; producen efecto inmediato." }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["", "Venta personal", "Marketing directo", "Publicidad", "RRPP", "Promoción de ventas"],
+          "rows": [
+            [
+              { "header": true, "text": "Comunicación" },
+              { "text": "Directa, personal." },
+              { "text": "Directa o indirecta." },
+              { "text": "Indirecta, impersonal." },
+              { "text": "Indirecta." },
+              { "text": "Indirecta." }
+            ],
+            [
+              { "header": true, "text": "Regular" },
+              { "text": "Sí." },
+              { "text": "Sí." },
+              { "text": "Sí." },
+              { "text": "No." },
+              { "text": "No." }
+            ],
+            [
+              { "header": true, "text": "Respuesta directa" },
+              { "text": "Sí." },
+              { "text": "Sí." },
+              { "text": "No." },
+              { "text": "No." },
+              { "text": "No." }
+            ],
+            [
+              { "header": true, "text": "Control del mensaje" },
+              { "text": "Sí." },
+              { "text": "Sí." },
+              { "text": "Sí." },
+              { "text": "No." },
+              { "text": "Sí." }
+            ],
+            [
+              { "header": true, "text": "Costo por contacto" },
+              { "text": "Alto." },
+              { "text": "Medio." },
+              { "text": "Bajo a moderado." },
+              { "text": "Variable." },
+              { "text": "Variable." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el PDF advierte que la tabla original se desordena al extraerse y que los costos por contacto deben verificarse en el módulo."
+        }
+      ]
+    },
+    {
+      "id": "fm-9-3",
+      "number": "9.3",
+      "title": "Comunicaciones eficaces",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "text": "Público meta: imagen de familiaridad y preferencia." },
+            { "text": "Objetivos: cognoscitivo, afectivo y conductual." },
+            { "text": "Mensaje AIDA: Atención, Interés, Deseo y Acción; definir qué (contenido), formato, estructura y fuente." },
+            { "text": "Canales personales o no personales." },
+            { "text": "Presupuesto: costeable o porcentaje de ventas (crítica: sin enfoque estratégico)." },
+            { "text": "Mezcla de instrumentos." },
+            { "text": "Medición: recuerdo, frecuencia, opinión, actitud, compra y recomendación." },
+            { "text": "CMI: integrar las comunicaciones para lograr claridad, coherencia e impacto." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el PDF marca como EXT la jerarquía de respuestas (Lavidge-Steiner / Kotler) y el desarrollo de escalas y matriz de imagen; no se incorporaron."
+        }
+      ]
+    }
+  ]
+}

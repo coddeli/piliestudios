@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-9",
+  "cards": [
+    {
+      "id": "lt-9-1-01",
+      "sectionId": "lt-9-1",
+      "question": "¿Qué normas fijaron y reformaron los límites de pesos y dimensiones del transporte carretero argentino?",
+      "answer": "La Ley 24.449 y el Dto. 779/95 (Ley de Tránsito) fijaron los límites en su Anexo R. Los Dtos. 27/2018 y 32/2018 introdujeron la escalabilidad y habilitaron los bitrenes, con peso total igual a la suma de la capacidad de los ejes hasta 75 t. El Dto. 196/2025 y la Res. 1196/25 reformaron el Anexo R y los tramos restringidos para bitrenes. El Dto. 689/2026 sustituyó el Anexo R y permite que la Secretaría de Transporte lo modifique y fije cronogramas sin nuevo decreto."
+    },
+    {
+      "id": "lt-9-2-01",
+      "sectionId": "lt-9-2",
+      "question": "¿Qué es el peso por eje y por qué es más importante que el peso total para el pavimento?",
+      "answer": "Es lo que cada eje o conjunto transmite a la calzada. El deterioro del pavimento depende del peso por eje, no del peso total del vehículo."
+    },
+    {
+      "id": "lt-9-2-02",
+      "sectionId": "lt-9-2",
+      "question": "¿Qué es el PBTC y cómo se lee la nomenclatura S1-D2-D3?",
+      "answer": "El PBTC es el peso bruto total combinado: tara (tractor + remolques) más carga útil. En la nomenclatura, S = ruedas simples y D = ruedas dobles. S1-D2-D3 significa eje delantero simple, tándem doble en el tractor y trídem en el semirremolque."
+    },
+    {
+      "id": "lt-9-3-01",
+      "sectionId": "lt-9-3",
+      "question": "¿Qué cambios introduce el nuevo Anexo R (Dto. 689/2026) en dimensiones y en combustibles alternativos?",
+      "answer": "En dimensiones, el tractor con semirremolque pasa de 18,60 a 19,30 m; la automovilera (cigüeña) de 22 a 23 m; y se incorpora una primera tolerancia dimensional del 1,5%. Para combustibles alternativos (GNC, eléctricos e híbridos), el semirremolque llega hasta 19,60 m y el bitrén hasta 31,25 m, con +1.000 kg en rígidos y +2.000 kg en tractores con eje delantero homologado de más de 8 t y suspensión neumática trasera."
+    },
+    {
+      "id": "lt-9-3-02",
+      "sectionId": "lt-9-3",
+      "question": "¿Qué exigencias de relación potencia-peso, seguridad activa y tolerancia de pesaje fija el nuevo Anexo R?",
+      "answer": "Relación potencia-peso: 5,00 CV/t hasta 42 t; 6,00 CV/t de 45 a 55,5 t; 6,75 CV/t de 56,5 a 58 t y en bitrenes. Transición: los tractores de 45 a 52,5 t pueden usar 5,00 CV/t hasta el 31/12/2026; desde 2027, 6,00 CV/t. Seguridad activa: ABS obligatorio en acoplados y semirremolques; EBS + ESC progresivos en 0 km (O3 y O4 exceptuadas del EBS, salvo bitrenes). Tolerancia de pesaje: hasta 500 kg sobre el peso máximo de la combinación."
+    },
+    {
+      "id": "lt-9-3-03",
+      "sectionId": "lt-9-3",
+      "question": "¿Cuáles son las nuevas configuraciones de ejes y sus pesos máximos?",
+      "answer": "Rígido S1-S1-D1: 22,5 t. Carretón S1-D2-D3: 49,5 t. Semirremolque S1-D2-D1-D3: 57,2 t con neumática. Acoplado S1-D2-D2-D2: 58 t con neumática en todos los tándems. En D1-D1-D1 se exige neumática y no se reconvierten usados."
+    },
+    {
+      "id": "lt-9-4-01",
+      "sectionId": "lt-9-4",
+      "question": "¿Cómo varía el peso admitido por eje según la suspensión mecánica o neumática en las configuraciones principales?",
+      "answer": "Simple con ruedas individuales: 6,0 t mecánica y 6,3 t neumática. Simple con neumático superancho: 6,0 t mecánica (8,0 t en maquinaria especial) y 8,0 t neumática. Simple con ruedas dobles: 10,5 t y 11,0 t. Tándem doble con ruedas individuales: 10,0 t y 10,5 t. Tándem doble con ruedas dobles: 18,0 t y 18,9 t. Tándem doble con superancho + dobles: 15,0 t y 16,5 t. Trídem con ruedas dobles: 25,5 t y 26,8 t."
+    },
+    {
+      "id": "lt-9-5-01",
+      "sectionId": "lt-9-5",
+      "question": "¿Qué es un bitrén y qué diferencia a las clases B0, B1, B2 y B3?",
+      "answer": "Es un vehículo articulado formado por un camión tractor y dos semirremolques unidos por una quinta rueda en el primero. B0: S1-D2-D2-D2, 20,50 m (21,50 m alternativo), 60 t y 6,75 CV/t. B1: S1-D2-D2-D2, 22,40 m (23,40 m alternativo), 60 t y 6,75 CV/t. B2: S1-D2-D3-D3, 22,40 a 25,50 m (26,50 m alternativo), 75 t y 6,75 CV/t. B3: S1-D2-D3-D3, 25,50 a 30,25 m (31,25 m alternativo), 75 t y 6,75 CV/t."
+    },
+    {
+      "id": "lt-9-5-02",
+      "sectionId": "lt-9-5",
+      "question": "¿Dónde pueden circular los bitrenes y qué eficiencia energética aportan?",
+      "answer": "Circulan libremente por la Red Vial Nacional, salvo los tramos restringidos por geometría riesgosa o curvas cerradas (Res. 1196/25), que requieren permiso previo. Un puente con límite de carga no es tramo restringido si el bitrén no supera su capacidad. En eficiencia, un camión de 30 t consume 0,0117 l/t·km y un bitrén de 52 t consume 0,0077 l/t·km, más de un tercio menos. El bitrén de 75 t mejora un 20% la carga útil por litro frente al semirremolque de 45 t."
+    },
+    {
+      "id": "lt-9-6-01",
+      "sectionId": "lt-9-6",
+      "question": "¿Qué equipos carreteros existen y para qué se usa cada uno?",
+      "answer": "Camión con acoplado: largo máximo 20,50 m y plataforma de 9,60 m (10,50 m solo en acoplados de 4 ejes). Furgón: carrocería cerrada. Sider: lona deslizable para carga lateral rápida. Playo: con o sin barandas, para paletizada o contenedores. Cisterna: graneles líquidos; las de aluminio llevan hasta 36,7 t por menor tara (+7%). Tolva: graneles agrícolas o minerales. Carretón o cama baja: maquinaria pesada (hasta 22,40 m). Automovilera (cigüeña): vehículos (hasta 23,00 m). Cañero: caña de azúcar en el NOA. Portacontenedor: twist-locks para 20' y 40' o isotanques. Refrigerado: unidad de frío hasta −20 °C con monitoreo satelital."
+    },
+    {
+      "id": "lt-9-7-01",
+      "sectionId": "lt-9-7",
+      "question": "¿Cuál es la regla de oro de la sujeción de carga y qué método corresponde a cada tipo de carga?",
+      "answer": "El método de trincaje se elige según la carga, no al revés. Paletizada: cintas, cinchas o barras de bloqueo. Contenedores o furgones: cintas con sacos de estiba. Flat rack o maquinaria: cadenas pesadas, correas de alta tensión y barras de bloqueo. Tuberías: cuñas de madera en la base y cintas. Vehículos en RO-RO: cintas fijadas a las ruedas y calzos."
+    },
+    {
+      "id": "lt-9-7-02",
+      "sectionId": "lt-9-7",
+      "question": "¿Qué materiales de sujeción se utilizan en el transporte carretero?",
+      "answer": "Cintas de poliéster (las más usadas), cadenas con cantoneras, cables (estrobos), pilares y barras de carga, y bolsas de aire (dunnage bags)."
+    },
+    {
+      "id": "lt-9-8-01",
+      "sectionId": "lt-9-8",
+      "question": "¿Qué ventajas y desventajas tiene el transporte carretero internacional?",
+      "answer": "Ventajas: servicio puerta a puerta, flexibilidad de ruta y rapidez en distancias cortas y medianas (hasta 500 km en 2 a 3 días). Desventajas: menor capacidad que el barco o el tren, mayor costo por tonelada en largas distancias y congestión urbana."
+    },
+    {
+      "id": "lt-9-8-02",
+      "sectionId": "lt-9-8",
+      "question": "¿Qué es el Convenio ATIT de la ALADI, qué países integra y qué exige?",
+      "answer": "Es un convenio de transporte internacional terrestre de la ALADI que integran Argentina, Bolivia, Brasil, Chile, Paraguay, Perú y Uruguay. Exige seguro de responsabilidad civil y de contrato, representante legal en destino, inspección técnica vehicular y cumplimiento de la norma de pesos del país (en Argentina, el Anexo R)."
+    },
+    {
+      "id": "lt-9-8-03",
+      "sectionId": "lt-9-8",
+      "question": "¿Qué es la CRT y qué datos contiene?",
+      "answer": "La Carta de Porte Internacional (CRT) es el contrato de transporte entre cargador y transportista; prueba que este recibió la mercadería, funciona como factura del flete y puede ser nominativa, a la orden o al portador. Lleva datos del cargador, transportista y consignatario, origen, destino, fecha, patente, naturaleza, peso y bultos."
+    },
+    {
+      "id": "lt-9-8-04",
+      "sectionId": "lt-9-8",
+      "question": "¿Qué es el MIC/DTA y cuáles son sus cinco vías?",
+      "answer": "El MIC/DTA (Manifiesto/Declaración de Tránsito Aduanero) es el documento aduanero único y bilingüe (español y portugués) que reúne los datos de todas las CRT de la unidad. Sus cinco vías son: 1) partida, 2) salida del país exportador, 3) entrada al país importador, 4) destino final y 5) transportista. Permite el tránsito simplificado sin abrir precintos."
+    }
+  ]
+}

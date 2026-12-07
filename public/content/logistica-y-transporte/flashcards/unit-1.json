@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-1",
+  "cards": [
+    {
+      "id": "lt-1-1-01",
+      "sectionId": "lt-1-1",
+      "question": "¿Qué es el Código CTU y qué organismos lo emiten?",
+      "answer": "No es un manual burocrático, sino un tratado de física logística aplicada: calcula las fuerzas que actúan sobre la mercancía en el transporte multimodal (marítimo, carretero y ferroviario) para prevenir fallas. Lo emiten la OMI, la OIT y la CEPE."
+    },
+    {
+      "id": "lt-1-1-02",
+      "sectionId": "lt-1-1",
+      "question": "¿Qué responsabilidades tienen el shipper, el packer y el carrier en la cadena de debida diligencia del Código CTU?",
+      "answer": "El shipper (cargador) describe la carga con exactitud —masa bruta real y CoG— y asume la responsabilidad final. El packer (empaque/estiba) verifica la aptitud de la CTU, distribuye la masa, asegura la carga y emite el certificado de empaque. El carrier (transportista) asegura la CTU en el medio (buque, tren o camión) y monitorea el tránsito."
+    },
+    {
+      "id": "lt-1-1-03",
+      "sectionId": "lt-1-1",
+      "question": "¿Qué dos condiciones convierten una operación de carga en un riesgo letal según el Código CTU?",
+      "answer": "El exceso de masa y la excentricidad del centro de gravedad (CoG). Ambas alteran las fuerzas que soporta la carga y pueden provocar fallas en la sujeción o el vuelco."
+    },
+    {
+      "id": "lt-1-2-01",
+      "sectionId": "lt-1-2",
+      "question": "¿Cómo se expresan las aceleraciones que soporta la carga y qué ejemplo cuantifica el apunte?",
+      "answer": "Se expresan en fracciones de g, con 1g = 9,81 m/s². Un módulo de 40 t ejerce 32 t de empuje hacia adelante en una frenada de emergencia de 0,8g."
+    },
+    {
+      "id": "lt-1-2-02",
+      "sectionId": "lt-1-2",
+      "question": "¿Cuál es el criterio de vuelco de una carga y por qué la fricción no alcanza para evitarlo?",
+      "answer": "Ocurre en cargas altas de base estrecha. Si b es la mitad del ancho de la base y d la altura del CoG, cuando d es mayor que b la carga vuelca antes de deslizarse. La fricción no previene el vuelco, por lo que la sujeción contra vuelco es obligatoria."
+    },
+    {
+      "id": "lt-1-3-01",
+      "sectionId": "lt-1-3",
+      "question": "¿Cuánta presión resiste el piso de un contenedor ISO y cómo se protege ante una pieza pesada de huella pequeña?",
+      "answer": "Resiste 0,5 kN/cm², equivalente a la presión de una rueda de autoelevador. Una pieza pesada con huella pequeña puede perforarlo, salvo que se use reparto de carga (load spreading) con cunas o vigas hacia las vigas inferiores de la CTU."
+    },
+    {
+      "id": "lt-1-4-01",
+      "sectionId": "lt-1-4",
+      "question": "Compare los tres métodos de sujeción —fricción/tie-down, bloqueo y trincado— según su eficacia para carga pesada y su fundamento.",
+      "answer": "La fricción o tie-down aumenta el peso aparente con tensión (top-over), pero es DEFICIENTE para carga pesada porque las aceleraciones verticales de 1g anulan la fricción y harían falta demasiadas eslingas. El bloqueo (shoring/bracing) usa barreras rígidas y maderas que transfieren la fuerza al marco y es EXCELENTE por su máxima resistencia a las fuerzas longitudinales de frenado (0,8g). El trincado (lashing) usa cadenas o cables en dirección opuesta al movimiento y es EXCELENTE porque evita el vuelco y sirve para cargas fuera de gálibo."
+    },
+    {
+      "id": "lt-1-4-02",
+      "sectionId": "lt-1-4",
+      "question": "¿Cómo funciona el bloqueo y por qué la fuerza debe dirigirse al marco rígido de la CTU?",
+      "answer": "Transfiere las fuerzas a postes esquineros y rieles por compresión pura; las maderas diagonales evitan el estallido. Las paredes laterales de una CTU son débiles, por eso la fuerza debe ir al marco rígido y no a las paredes."
+    },
+    {
+      "id": "lt-1-4-03",
+      "sectionId": "lt-1-4",
+      "question": "¿Qué método se prefiere para evitar el deslizamiento y cuál para evitar el vuelco?",
+      "answer": "Para el deslizamiento se prefiere el bloqueo y apuntalamiento. Para el vuelco, el trincaje y amarre."
+    },
+    {
+      "id": "lt-1-5-01",
+      "sectionId": "lt-1-5",
+      "question": "¿Qué significan MSL, LC y STF en la anatomía del trincaje?",
+      "answer": "MSL (Maximum Securing Load): carga máxima de sujeción certificada del elemento. LC (Lashing Capacity): capacidad de amarre garantizada, de más de 1.000 kg por argolla ISO. STF (Standard Tension Force): tensión previa necesaria en el sistema."
+    },
+    {
+      "id": "lt-1-5-02",
+      "sectionId": "lt-1-5",
+      "question": "¿Qué ángulos debe tener el trincado por tensión directa y cómo varía la fricción según la superficie?",
+      "answer": "El trincado por tensión directa requiere entre 75° y 90° respecto del piso; por debajo de 30° pierde capacidad de retención. La fricción es µ = 0,3 en madera sobre madera y µ = 0,6 con alfombras antideslizantes."
+    },
+    {
+      "id": "lt-1-6-01",
+      "sectionId": "lt-1-6",
+      "question": "¿Qué materiales de trincaje se usan según el tipo de carga y qué precauciones exigen?",
+      "answer": "Cintas de poliéster para carga paletizada, contenedores y cajas: flexibles, livianas y no se oxidan. Cadenas y cables para maquinaria pesada, con cantoneras obligatorias en aristas vivas. Sacos de estiba (dunnage bags) para rellenar espacios vacíos. Barras y pilares de bloqueo para el desplazamiento interior. Calzos o cuñas de madera obligatorios en cargas rodantes, con altura mínima de 1/3 del radio de la rueda. En RO-RO, cintas de 2 a 2,4 t para vehículos de pasajeros y de 6 a 16 t para pesados."
+    },
+    {
+      "id": "lt-1-6-02",
+      "sectionId": "lt-1-6",
+      "question": "¿Por qué todo espacio vacío es un problema en la estiba y qué tres reglas de arquitectura de estiba lo evitan?",
+      "answer": "Todo espacio vacío (void) permite que la carga acumule energía cinética y se desplace. Las reglas son repartir el peso en todo el piso, usar dunnage para ocluir los vacíos y armar muros de estiba contiguos."
+    },
+    {
+      "id": "lt-1-7-01",
+      "sectionId": "lt-1-7",
+      "question": "¿Qué verifica cada uno de los cuatro paneles del protocolo de debida diligencia?",
+      "answer": "A. Proveedor (Packer): certificación ISO 9000 u OEA y personal con entrenamiento documentado en el Código CTU. B. Idoneidad de la CTU: placa CSC válida, travesaños del piso, postes y rieles sin daños, e inspección de luz sin agujeros ni humedad. C. Distribución y sujeción: validación LDD del CoG real, vigas de reparto con límite de 0,5 kN/cm² y ángulos de trincas optimizados para 0,8g frontal y 0,5g lateral. D. Cierre y custodia: VGM documentada y sello mecánico de alta seguridad ISO 17712 en tráfico internacional."
+    },
+    {
+      "id": "lt-1-7-02",
+      "sectionId": "lt-1-7",
+      "question": "¿Qué es la VGM y qué sello se exige en el tráfico internacional?",
+      "answer": "La VGM es la masa bruta verificada del contenedor y debe quedar documentada. En tráfico internacional se exige un sello mecánico de alta seguridad ISO 17712."
+    },
+    {
+      "id": "lt-1-8-01",
+      "sectionId": "lt-1-8",
+      "question": "¿Cuáles son los tres pilares de la sujeción de la carga según el apunte?",
+      "answer": "1) Dinámica física (la ciencia): CoG, aceleraciones, vuelco y masa. 2) Ingeniería de sujeción (la técnica). 3) Debida diligencia (el protocolo): checklist Circ. 1531, auditoría del proveedor y cadena legal."
+    }
+  ]
+}

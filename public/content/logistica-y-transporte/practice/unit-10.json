@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-10",
+  "sections": {
+    "lt-10-1": {
+      "open": [
+        {
+          "id": "lt-p-10-1-o1",
+          "question": "Distinga envase primario, envase secundario y embalaje terciario, y explique qué protege cada nivel en la distribución física internacional.",
+          "reference": "El envase primario contiene el producto y está en contacto directo; lo conserva y protege y es la primera presentación ante el consumidor. El envase secundario agrupa uno o varios primarios para presentación o manejo. El embalaje terciario protege los bienes en la Distribución Física Internacional: manejo, carga, transporte, descarga, almacenamiento y estiba."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-10-1-m1",
+          "question": "¿Qué nivel de envase está en contacto directo con el producto?",
+          "options": [
+            "El embalaje terciario.",
+            "El envase secundario.",
+            "El pallet.",
+            "El envase primario."
+          ],
+          "correctIndex": 3,
+          "explanation": "El envase primario contiene el producto y está en contacto directo. El secundario agrupa primarios y el terciario protege en la distribución física internacional."
+        }
+      ]
+    },
+    "lt-10-2": {
+      "open": [
+        {
+          "id": "lt-p-10-2-o1",
+          "question": "Clasifique como función técnica o mercadológica: protección contra vibraciones, identificación en góndola, zuncho de unitarización y etiquetado legal.",
+          "reference": "Protección contra vibraciones y zuncho de unitarización son funciones técnicas: protección física y unitarización logística. Identificación en góndola y etiquetado legal son mercadológicas: localización, información y seducción. El envase se llama “vendedor silencioso” porque comunica y persuade sin vendedor presente."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-10-2-m1",
+          "question": "¿Cuál de las siguientes es una función mercadológica del packaging?",
+          "options": [
+            "La protección contra vibraciones.",
+            "La localización en góndola y la seducción del consumidor.",
+            "La resistencia a la compresión.",
+            "La contención física del producto."
+          ],
+          "correctIndex": 1,
+          "explanation": "Las funciones mercadológicas son identificación, localización en góndola, información y seducción y servicio. La protección, contención y resistencia son funciones técnicas."
+        }
+      ]
+    },
+    "lt-10-3": {
+      "open": [
+        {
+          "id": "lt-p-10-3-o1",
+          "question": "Una partida sufre contaminación accidental y otra, adulteración intencionada. ¿Qué enfoque previene cada caso y cómo se diferencian de Food Fraud y Food Quality?",
+          "reference": "La contaminación accidental se previene con Food Safety. La adulteración intencionada se previene con Food Defense. Food Fraud previene el adulterado con fines económicos. Food Quality maximiza la vida útil sin defectos."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-10-3-m1",
+          "question": "¿Qué enfoque protege de adulteraciones intencionadas?",
+          "options": [
+            "Food Quality.",
+            "Food Defense.",
+            "Food Fraud.",
+            "Food Safety."
+          ],
+          "correctIndex": 1,
+          "explanation": "Food Defense protege de adulteraciones intencionadas. Food Safety se ocupa de contaminaciones accidentales, Food Fraud del adulterado con fines económicos y Food Quality de maximizar la vida útil sin defectos."
+        }
+      ]
+    },
+    "lt-10-4": {
+      "open": [
+        {
+          "id": "lt-p-10-4-o1",
+          "question": "Una empresa reduce material del envase y aumentan las pérdidas de alimento; otra usa un envase excesivo. Explique el trade-off y qué sería un packaging óptimo.",
+          "reference": "El packaging óptimo es la cantidad justa de material. De menos provoca pérdidas de alimento; de más genera sobre-packaging y residuos. Por eso el trade-off o curva de Soras busca el punto de equilibrio entre protección y material."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-10-4-m1",
+          "question": "¿Qué consecuencia tiene usar más material de envase que el necesario?",
+          "options": [
+            "Provoca pérdidas de alimento por falta de protección.",
+            "Reduce el costo total del envase.",
+            "Genera sobre-packaging y residuos.",
+            "Aumenta la vida útil sin ningún costo."
+          ],
+          "correctIndex": 2,
+          "explanation": "El exceso de material genera sobre-packaging y residuos; la falta de material provoca pérdidas de alimento."
+        }
+      ]
+    },
+    "lt-10-5": {
+      "open": [
+        {
+          "id": "lt-p-10-5-o1",
+          "question": "Distinga permeabilidad, migración y sorción, y explique con qué simulantes se evalúa la migración.",
+          "reference": "La permeabilidad es el paso de gases (oxígeno, nitrógeno), vapor de agua, radiaciones o aromas a través del material. La migración es la transferencia de sustancias del envase al alimento (monómeros, solventes, aditivos) y se evalúa con simulantes (agua destilada, ácido acético 3% y n-heptano) bajo normas Mercosur GMC. La sorción es la absorción, por parte del material, de componentes del alimento (grasas, aromas, vitaminas)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-10-5-m1",
+          "question": "Un envase plástico cede monómeros al alimento. ¿Qué fenómeno ocurre y con qué simulantes se evalúa?",
+          "options": [
+            "Migración; se evalúa con agua destilada, ácido acético 3% y n-heptano.",
+            "Compresión; se evalúa con una prensa mecánica.",
+            "Sorción; se evalúa con grasas y aromas del alimento.",
+            "Permeabilidad; se evalúa con oxígeno y vapor de agua."
+          ],
+          "correctIndex": 0,
+          "explanation": "La migración es la transferencia de sustancias del envase al alimento, como monómeros, solventes o aditivos, y se evalúa con simulantes (agua destilada, ácido acético 3% y n-heptano) bajo normas Mercosur GMC."
+        }
+      ]
+    },
+    "lt-10-6": {
+      "open": [
+        {
+          "id": "lt-p-10-6-o1",
+          "question": "Compare los materiales flexibles, rígidos, metálicos, papel y cartón, vidrio, plásticos y madera o textiles, e indique qué accesorios se usan para amortiguar y fijar.",
+          "reference": "Flexibles: celofán, polietileno, polipropileno (BOPP) y papel. Rígidos: PVC, polietileno denso y metales. Metales: hojalata y aluminio, con resistencia mecánica, opacidad y hermeticidad, pero ocupan volumen y peso en vacío. Papel y cartón: bajo costo, reciclable, buena impresión y se almacena plegado. Vidrio: inerte, aséptico, transparente, hermético y reciclable, pero frágil y pesado. Plásticos: PET, PE, PP, PVC, poliestireno y policarbonato, versátiles y livianos. Madera y textiles: cajas, pallets y sacos, con tratamiento fitosanitario. Para amortiguar: poliestireno expandido, espuma de polietileno o poliuretano, viruta o papel. Para fijar y compactar: zunchos, cantoneras y film retráctil o stretch."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-10-6-m1",
+          "question": "¿Cuál de los siguientes es un material flexible para envases?",
+          "options": [
+            "El PVC rígido.",
+            "El polipropileno BOPP.",
+            "El vidrio.",
+            "La hojalata."
+          ],
+          "correctIndex": 1,
+          "explanation": "El BOPP es un material flexible, junto con el celofán, el polietileno y el papel. El PVC rígido, la hojalata y el vidrio son rígidos."
+        }
+      ]
+    },
+    "lt-10-7": {
+      "open": [
+        {
+          "id": "lt-p-10-7-o1",
+          "question": "Distinga packaging activo de packaging inteligente y dé dos ejemplos de cada uno.",
+          "reference": "El packaging activo interactúa con el producto: absorbedores de oxígeno (hierro) y de humedad, liberadores de antioxidantes o antimicrobianos, autocalentables o autoenfriantes. El packaging inteligente monitorea y comunica el estado: indicadores de tiempo-temperatura, frescura o hermeticidad; de integridad (Shockwatch, sensores de volcado); y comunicadores (etiquetas Thinfilm, NFC, códigos interactivos)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-10-7-m1",
+          "question": "¿Cuál de los siguientes es un ejemplo de packaging inteligente?",
+          "options": [
+            "Un indicador de tiempo-temperatura.",
+            "Un absorbedor de oxígeno.",
+            "Un liberador de antimicrobianos.",
+            "Un envase autocalentable."
+          ],
+          "correctIndex": 0,
+          "explanation": "El indicador de tiempo-temperatura monitorea y comunica el estado, por lo que es packaging inteligente. Los absorbedores, liberadores y envases autocalentables interactúan con el producto y son packaging activo."
+        }
+      ]
+    },
+    "lt-10-8": {
+      "open": [
+        {
+          "id": "lt-p-10-8-o1",
+          "question": "Un pallet de madera llega a la UE sin sello IPPC y un envase no lleva Punto Verde. ¿Qué norma incumple cada caso?",
+          "reference": "El pallet incumple la NIMF 15, que exige tratamiento térmico (HT) o fumigación con bromuro de metilo (MB) y sello IPPC visible en dos lados opuestos. El envase incumple la Directiva 94/62/CE, que regula los residuos con la regla de las 4 R y el Punto Verde. Las normas FDA y HACCP, en cambio, prohíben importar alimentos con envase contaminado, adulterado o antihigiénico."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-10-8-m1",
+          "question": "¿Qué exige la NIMF 15 para embalajes y maderas de estiba?",
+          "options": [
+            "Tratamiento térmico o fumigación con bromuro de metilo y sello IPPC.",
+            "La regla de las 4 R y el Punto Verde.",
+            "Pictogramas negros de al menos 10 cm.",
+            "La certificación HACCP del alimento."
+          ],
+          "correctIndex": 0,
+          "explanation": "La NIMF 15 exige tratamiento térmico (HT) o fumigación con bromuro de metilo (MB) y sello IPPC visible en dos lados opuestos. Las 4 R y el Punto Verde son de la Directiva 94/62/CE; los pictogramas son del marcado ISO 780."
+        }
+      ]
+    },
+    "lt-10-9": {
+      "open": [
+        {
+          "id": "lt-p-10-9-o1",
+          "question": "Explique las cinco áreas de evaluación del envase y qué es la paletización.",
+          "reference": "1) Física o material: aislamiento y protección. 2) Económica: costos de material, almacenamiento, transporte y reutilización. 3) Mercadológica: formatos, rentabilidad y diferenciación. 4) Ergonómica: comodidad de uso, apertura y peso seguro. 5) Comunicacional: impacto visual e información legal. La paletización es una plataforma que forma cargas unitarias para manipular con autoelevadores; se fabrica en madera (por ejemplo, pino radiata), plástico, cartón o metal."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "lt-p-10-9-m1",
+          "question": "¿Qué área de evaluación del envase considera la comodidad de uso, la apertura y el peso seguro?",
+          "options": [
+            "La ergonómica.",
+            "La física o material.",
+            "La económica.",
+            "La comunicacional."
+          ],
+          "correctIndex": 0,
+          "explanation": "El área ergonómica evalúa comodidad de uso, apertura y peso seguro. La física evalúa aislamiento y protección; la económica, costos; y la comunicacional, impacto visual e información legal."
+        }
+      ]
+    }
+  }
+}

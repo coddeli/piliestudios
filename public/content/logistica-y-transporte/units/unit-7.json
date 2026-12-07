@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-7",
+  "sections": [
+    {
+      "id": "lt-7-1",
+      "number": "7.1",
+      "title": "Concepto, carga ideal y ventajas",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Transporte fluvial:",
+          "text": "se realiza sobre aguas interiores no marítimas (ríos, lagos, canales) con embarcaciones de al menos 50 TM. Requiere navegabilidad."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Carga ideal:",
+          "text": "graneles (mineral de hierro, carbón, arena, cereales, oleaginosas, fertilizantes, químicos): baja relación valor/peso, poco sensibles al tiempo y con fletes unitarios muy bajos."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Flete", "text": "con hidrovía = 1,00; ferrocarril 1,40 (+40%); camión 3,20 (+220%)." },
+            { "term": "Eficiencia", "text": "con 1 litro de gasoil, 1 t se mueve 251 km por barcaza, 101 km por tren y 29 km por camión." },
+            { "term": "Otras ventajas", "text": "sin congestión, baja siniestralidad (apto para cargas peligrosas) y sin riesgo de robo." },
+            { "term": "Barreras en países en desarrollo", "text": "poca inversión, normativas débiles y falta de coordinación institucional." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-7-2",
+      "number": "7.2",
+      "title": "Principales cuencas del mundo",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["", "EE.UU.", "Europa", "China"],
+          "rows": [
+            [
+              { "header": true, "text": "Vías" },
+              { "text": "41.000 km (19.300 de carga)" },
+              { "text": "37.000 km de red de carga" },
+              { "text": "127.000 km (110.000 con 5.600 vías)" }
+            ],
+            [
+              { "header": true, "text": "Ríos" },
+              { "text": "Misisipi, Ohio, Arkansas" },
+              { "text": "Rin, Danubio, Sena, Elba" },
+              { "text": "Yangtsé, Perla, Amarillo, Gran Canal" }
+            ],
+            [
+              { "header": true, "text": "Infraestructura" },
+              { "text": "Más de 200 esclusas y presas" },
+              { "text": "Esclusas, canales y puertos continentales" },
+              { "text": "Esclusas gigantescas (Tres Gargantas)" }
+            ],
+            [
+              { "header": true, "text": "Carga" },
+              { "text": "Granos, carbón, petróleo, químicos" },
+              { "text": "Materias primas, contenedores" },
+              { "text": "Minerales, carbón, acero, grano" }
+            ],
+            [
+              { "header": true, "text": "Volumen anual" },
+              { "text": "~600 M t" },
+              { "text": "~550 M t" },
+              { "text": "Más de 4.000 M t" }
+            ],
+            [
+              { "header": true, "text": "Distancia media" },
+              { "text": "750 km" },
+              { "text": "290 km" },
+              { "text": "630 km" }
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "text": "China: 80% de la carga fluvial va por el Yangtsé; 20 veces el rendimiento en TM-km de la UE." },
+            { "text": "EE.UU.: convoyes de hasta 40 barcazas (5×8) en el Bajo Misisipi; al norte de Saint Louis, límite de 15 (3×5). Mueve pocos contenedores porque sus ríos van de norte a sur y el flujo de contenedores, de este a oeste." },
+            { "text": "Europa: el Rin canaliza el 50% de la carga del puerto de Rotterdam. Volga: 3,6 m de calado para buques de 5.000 t." },
+            { "text": "Brasil: 60.000 km de vías (13.000 comerciales); podría cuadruplicar su volumen." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-7-3",
+      "number": "7.3",
+      "title": "Sudamérica y la Hidrovía Paraguay-Paraná",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sudamérica tiene 110.000 km de vías navegables y 3 de las 24 mayores cuencas del mundo (Orinoco, Amazonas y Plata). El eje Orinoco–Amazonas–Paraguay-Paraná es el sistema de agua dulce continuo más extenso del mundo. El programa CAF (\"Los ríos nos unen\", 1998) estudia interconectar Orinoco–Amazonas (canal Casiquiare) y Amazonas–Plata (ríos Guaporé/Mamoré con el Paraguay)."
+        },
+        {
+          "type": "definition",
+          "term": "Hidrovía Paraguay-Paraná:",
+          "text": "tratado de 5 países (Argentina, Bolivia, Brasil, Paraguay y Uruguay). Tiene 3.442 km, de Puerto Cáceres (Brasil) a Nueva Palmira (Uruguay)."
+        }
+      ]
+    },
+    {
+      "id": "lt-7-4",
+      "number": "7.4",
+      "title": "Normativa y organismos",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Norma / organismo", "Detalle"],
+          "rows": [
+            [{ "header": true, "text": "Tratado de la Cuenca del Plata" }, { "text": "1969" }],
+            [{ "header": true, "text": "CIH (Comité Intergubernamental)" }, { "text": "1989; órgano político de coordinación." }],
+            [{ "header": true, "text": "Programa Alto Paraná" }, { "text": "1989" }],
+            [{ "header": true, "text": "Acuerdo de Santa Cruz de la Sierra" }, { "text": "1992" }],
+            [{ "header": true, "text": "Acuerdo de Transporte Fluvial" }, { "text": "1995; prórroga indefinida firmada en 2018." }],
+            [{ "header": true, "text": "CPTC" }, { "text": "1989; representa al sector armatorial privado." }]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-7-5",
+      "number": "7.5",
+      "title": "Calados y convoyes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Tramo", "Calado"],
+          "rows": [
+            [{ "header": true, "text": "Puerto Cáceres – Asunción (barcacero)" }, { "text": "7 a 8 pies" }],
+            [{ "header": true, "text": "Asunción – Confluencia – Santa Fe; Iguazú – Confluencia" }, { "text": "10 pies" }],
+            [{ "header": true, "text": "Santa Fe – Puerto San Martín (fluviomarítimo)" }, { "text": "25 pies" }],
+            [{ "header": true, "text": "Puerto San Martín – Océano" }, { "text": "34 pies" }]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Barcaza Mississippi", "text": "10,66 m de manga, 60 m de eslora, 1.500 t." },
+            { "term": "Barcaza Jumbo ensanchada", "text": "16,67 m de manga, 60 m de eslora, 2.500 t." },
+            { "term": "Convoyes", "text": "Cáceres–Corumbá y Corumbá–Asunción 4×4 (16); Asunción–Confluencia 5×4 (20); Alto Paraná–Confluencia de 16 a 42 barcazas (hasta 6×7)." },
+            { "term": "Pasos críticos", "text": "puente General Belgrano (máximo 4×4) y esclusa de Yacyretá (220 × 25 m: obliga a fraccionar en 3×2)." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-7-6",
+      "number": "7.6",
+      "title": "Flota y cargas (Confluencia – Santa Fe)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Flota: 140 remolcadores; 2.215 barcazas (1.900 de granel sólido, 290 de líquido y 25 portacontenedores); 35 buques de ultramar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Banderas: barcazas Paraguay 74,2%, Bolivia 12,6%, Argentina 9,1%. Remolcadores: Paraguay 71%, Bolivia 13%, Argentina 11%."
+        },
+        {
+          "type": "paragraph",
+          "text": "Carga anual al norte de Santa Fe (22 Mt): granos 11, líquidos 4,5, minerales 4, contenedores 2, varias 0,5. Predomina el sentido aguas abajo."
+        }
+      ]
+    }
+  ]
+}

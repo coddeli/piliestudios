@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-2",
+  "cards": [
+    {
+      "id": "lt-2-1-01",
+      "sectionId": "lt-2-1",
+      "question": "¿Qué es el cubicaje y a quiénes beneficia?",
+      "answer": "Es acomodar y organizar mercancías en pallets o medios de transporte aprovechando al máximo la capacidad del equipo sin dañar la carga. Impacta en la competitividad y rentabilidad del transportista, del exportador y del importador, por lo que es una relación “ganar-ganar”."
+    },
+    {
+      "id": "lt-2-1-02",
+      "sectionId": "lt-2-1",
+      "question": "¿Qué objetivos persigue un buen cubicaje y cuáles son las causas típicas de un mal cubicaje?",
+      "answer": "Objetivos: minimizar costos operativos, maximizar el uso de la capacidad y reducir los tiempos de entrega. Causas de un mal cubicaje: embalajes inadecuados o de tamaño variable, desconocimiento de las medidas del contenedor y llenado empírico sin software."
+    },
+    {
+      "id": "lt-2-2-01",
+      "sectionId": "lt-2-2",
+      "question": "¿Cuál es la diferencia entre peso neto, peso bruto y volumen?",
+      "answer": "El peso neto es la mercadería sin embalaje. El peso bruto es la mercadería con todos sus embalajes. El volumen es el espacio que ocupa la carga, medido en m³."
+    },
+    {
+      "id": "lt-2-2-02",
+      "sectionId": "lt-2-2",
+      "question": "¿Cuál es la secuencia de unitarización de la carga y qué decisión la cierra?",
+      "answer": "1) La caja: embalaje terciario, modular respecto al pallet. 2) La unidad de carga: cajas + pallet + film esquinero, que se mueve con autoelevador. 3) El contenedor: equipo ISO que actúa como “envase” consolidado. 4) La decisión: elegir el pallet y el contenedor óptimos para el pedido."
+    },
+    {
+      "id": "lt-2-3-01",
+      "sectionId": "lt-2-3",
+      "question": "¿Cuáles son las tres restricciones del cubicaje y qué mide cada una?",
+      "answer": "Volumen: medidas internas reales del contenedor, nunca las externas. Peso: carga útil (payload) del contenedor y carga dinámica del pallet. Altura y apilamiento: capas que resiste el embalaje, altura de la unidad y altura de la puerta."
+    },
+    {
+      "id": "lt-2-3-02",
+      "sectionId": "lt-2-3",
+      "question": "¿Qué restricción manda cuando se carga un contenedor y cómo se manifiesta en una carga liviana y en una densa?",
+      "answer": "Manda la restricción que se agota primero. Una carga liviana y voluminosa llena por volumen; una carga densa llena por peso."
+    },
+    {
+      "id": "lt-2-4-01",
+      "sectionId": "lt-2-4",
+      "question": "Compare las dimensiones, superficie y tara del pallet europeo (EUR/EPAL) y del americano.",
+      "answer": "El europeo mide 1200 × 800 mm, tiene 0,96 m² de superficie, 144 mm de altura y unos 25 kg de tara. El americano mide 1200 × 1000 mm, tiene 1,20 m², unos 150 mm de altura y unos 30 kg de tara. Ambos soportan hasta 1.500 kg de carga dinámica."
+    },
+    {
+      "id": "lt-2-4-02",
+      "sectionId": "lt-2-4",
+      "question": "¿Cuántos pallets europeos y americanos entran en contenedores de 20' y de 40', y qué conclusión se extrae?",
+      "answer": "En 20': 11 europeos (10,6 m², 76% del piso) frente a 9 americanos (10,8 m², 78%). En 40': 25 teóricos y 24 en la práctica para el europeo (24,0 m², 85%), frente a 22 americanos (26,4 m², 93%). La conclusión es que “más pallets no siempre es más carga”: el europeo entra en mayor cantidad, pero el americano cubre más superficie de piso, por lo que hay que decidir según cuántas cajas entran por mosaico."
+    },
+    {
+      "id": "lt-2-5-01",
+      "sectionId": "lt-2-5",
+      "question": "¿Qué pallets especiales existen y para qué se usan?",
+      "answer": "Los pallets de cartón se usan en transporte aéreo y tienen tara menor a 7 kg. Los pallets metálicos se usan para líquidos o cargas muy pesadas."
+    },
+    {
+      "id": "lt-2-5-02",
+      "sectionId": "lt-2-5",
+      "question": "¿Qué aporta el software de optimización de carga y cuáles son los programas mencionados?",
+      "answer": "EasyCargo y Cube-IQ simulan la carga en 3D, optimizan el espacio y el peso por eje y reducen los tiempos de carga."
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-4",
+  "sections": [
+    {
+      "id": "lt-4-1",
+      "number": "4.1",
+      "title": "Ecosistema de transporte",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Todo desplazamiento busca satisfacer una necesidad de producción social y reproducción social."
+        },
+        {
+          "type": "paragraph",
+          "text": "La fuente titula \"Ecosistema de transporte: 4 componentes\", pero enumera seis elementos: nodos, redes, infraestructura, flujos, patrón de hinterland y patrón jerárquico. Se conserva la inconsistencia."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Nodos", "text": "tecnologías de transporte." },
+            { "term": "Redes", "text": "sistema de ubicaciones enlazadas (nodos)." },
+            { "term": "Infraestructura", "text": "rutas, canales, terminales y puertos." },
+            { "term": "Flujos", "text": "movimiento dinámico de personas, cargas e información." },
+            { "term": "Patrón de hinterland", "text": "define el área de influencia del puerto." },
+            { "term": "Patrón jerárquico", "text": "estructura de la cadena de suministro." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-4-2",
+      "number": "4.2",
+      "title": "Logística y logística internacional",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Logística internacional:",
+          "text": "aplicación práctica del arte de arbitrar flujos y modos a través de infraestructuras globales para superar fricciones territoriales, con un patrón jerárquico que exige optimizar tiempo y costos frente a las presiones ambientales."
+        },
+        {
+          "type": "definition",
+          "term": "Logística:",
+          "text": "parte del proceso de la cadena de suministro que planea, lleva a cabo y controla el flujo y almacenamiento eficiente y efectivo de bienes, servicios e información, desde el punto de origen hasta el de consumo, para satisfacer a los clientes."
+        }
+      ]
+    },
+    {
+      "id": "lt-4-3",
+      "number": "4.3",
+      "title": "SCM, cadena de abastecimiento y cadena de suministro",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "SCM:",
+          "text": "planifica, controla e implementa el flujo y almacenamiento de bienes, servicios e información desde el origen hasta el consumo."
+        },
+        {
+          "type": "definition",
+          "term": "Cadena de abastecimiento:",
+          "text": "coordinación sistemática desde el proveedor del proveedor hasta el cliente del cliente."
+        },
+        {
+          "type": "definition",
+          "term": "Cadena de suministro:",
+          "text": "conjunto de empresas integradas que buscan colocar los productos correctos, en las cantidades exactas, en lugar, tiempo y forma. Es dinámica: implica flujo constante de información, producción y fondos entre las etapas, para satisfacer al cliente y generar ganancia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Objetivo del SCM: comprimir el tiempo total para eliminar los retrasos que suman costo sin aportar valor al cliente."
+        }
+      ]
+    },
+    {
+      "id": "lt-4-4",
+      "number": "4.4",
+      "title": "SIL y los 3 macroprocesos de la gestión",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sistema de información logístico (SIL): I) proceso de pedidos, II) sistema de análisis, III) soporte de decisiones, IV) informes y salidas."
+        },
+        {
+          "type": "table",
+          "columns": ["Macroproceso", "Qué es", "Detalle"],
+          "rows": [
+            [
+              { "header": true, "text": "SRM Supply Relationship Management" },
+              { "text": "Gestión integral de los proveedores; colaboración con el proveedor." },
+              { "text": "Negociación integral (condiciones financieras, incoterms, medios de pago); entorno colaborativo (comunicación continua, inventarios compartidos); mitigación de riesgos (plataformas analíticas y métricas para evaluar proveedores)." }
+            ],
+            [
+              { "header": true, "text": "ISCM Internal Supply Chain Management" },
+              { "text": "Gestión interna de la cadena; orquestación de procesos internos." },
+              { "text": "Planificación estratégica (integración de capacidades logísticas); estrategia de operaciones (acciones a largo plazo); planificación de demanda (estimar ventas para ubicar inventarios); monitoreo y control (auditoría y métricas de desempeño)." }
+            ],
+            [
+              { "header": true, "text": "CRM Customer Relationship Management" },
+              { "text": "Vinculación y satisfacción del cliente final; conexión y valor con el cliente." },
+              { "text": "Valor individual (identificar el beneficio para desarrollar estrategias); sistemas de información (procesar hábitos de consumo); control de pedidos (monitoreo constante de cada cliente)." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-4-5",
+      "number": "4.5",
+      "title": "Multimodal vs. intermodal",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Multimodal:",
+          "text": "varios modos coordinados por un único operador logístico en busca de eficiencia."
+        },
+        {
+          "type": "definition",
+          "term": "Intermodal:",
+          "text": "uso de más de un modo, donde uno es el principal y el resto son accesorios."
+        }
+      ]
+    },
+    {
+      "id": "lt-4-6",
+      "number": "4.6",
+      "title": "Integración vertical y horizontal",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Integración vertical:",
+          "text": "una empresa toma el control de diferentes etapas consecutivas de la misma cadena de suministro."
+        },
+        {
+          "type": "definition",
+          "term": "Integración horizontal:",
+          "text": "una empresa se expande adquiriendo, fusionándose o aliándose con competidores que operan en su mismo nivel o eslabón de la cadena."
+        }
+      ]
+    },
+    {
+      "id": "lt-4-7",
+      "number": "4.7",
+      "title": "Incoterms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Incoterm", "Tipo", "Qué implica"],
+          "rows": [
+            [
+              { "header": true, "text": "FCA Free Carrier" },
+              { "text": "Multimodal" },
+              { "text": "El vendedor entrega al transportista designado por el comprador." }
+            ],
+            [
+              { "header": true, "text": "CPT Carriage Paid To" },
+              { "text": "Multimodal" },
+              { "text": "El vendedor paga el transporte hasta el destino, pero el riesgo se transfiere en origen." }
+            ],
+            [
+              { "header": true, "text": "CIP Carriage and Insurance Paid" },
+              { "text": "Multimodal" },
+              { "text": "Igual que CPT, pero el vendedor además paga el seguro." }
+            ],
+            [
+              { "header": true, "text": "DAP Delivered At Place" },
+              { "text": "Multimodal" },
+              { "text": "El vendedor asume transporte y riesgo hasta el lugar de destino, sin descargar." }
+            ],
+            [
+              { "header": true, "text": "DPU Delivered at Place Unloaded" },
+              { "text": "Multimodal" },
+              { "text": "El vendedor entrega y descarga en destino. Máximo control logístico." }
+            ],
+            [
+              { "header": true, "text": "DDP Delivered Duty Paid" },
+              { "text": "Multimodal" },
+              { "text": "El vendedor entrega con aduanas de importación pagadas. Máxima obligación para el vendedor." }
+            ],
+            [
+              { "header": true, "text": "CFR Cost and Freight" },
+              { "text": "Marítimo" },
+              { "text": "El vendedor entrega la mercadería a bordo del buque en origen y paga el flete hasta destino. El riesgo pasa al comprador apenas la carga toca el barco en el puerto." }
+            ],
+            [
+              { "header": true, "text": "CIF Cost, Insurance and Freight" },
+              { "text": "Marítimo" },
+              { "text": "Idéntico a CFR, pero el vendedor además contrata y paga el seguro marítimo." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La tabla enumera ocho incoterms y no aclara si la lista es exhaustiva; no se agregaron otros."
+        }
+      ]
+    },
+    {
+      "id": "lt-4-8",
+      "number": "4.8",
+      "title": "Tipos de carga y actores privados",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Carga general", "text": "productos en cantidades pequeñas o artículos individuales: convencional (paquetes, sacos, tambores) y unitarizada (pallets y contenedores)." },
+            { "term": "Carga a granel", "text": "sin embalaje, grandes volúmenes: graneles sólidos (cereales, minerales) y graneles líquidos (petróleo, químicos, gases)." }
+          ]
+        },
+        {
+          "type": "subtitle",
+          "text": "Actores privados"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Armadores y navieras", "text": "propietarios de los buques; operan directamente o alquilan; controlan los depósitos de contenedores vacíos." },
+            { "term": "Agentes de carga (freight forwarders)", "text": "intermediarios que resuelven problemas logísticos, emiten documentos y coordinan trámites." },
+            { "term": "Puertos y terminales", "text": "proveen amarres, muelles y servicios de estiba." }
+          ]
+        }
+      ]
+    }
+  ]
+}

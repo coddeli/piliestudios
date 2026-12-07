@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "fundamentos-de-marketing",
+  "title": "Fundamentos de Marketing",
+  "description": "Introducción al marketing, mercado y demanda, consumidor, segmentación, investigación, producto, precio, distribución, comunicación y servicios.",
+  "source": "Resumen Maestro Fundamentos de Marketing.pdf",
+  "units": [
+    {
+      "id": "unit-1",
+      "number": "Unidad 1",
+      "title": "Introducción y conceptos básicos",
+      "description": "Definiciones, conceptos, críticas, evolución, enfoques y alcance del marketing.",
+      "content": "units/unit-1.json",
+      "flashcards": "flashcards/unit-1.json",
+      "practice": "practice/unit-1.json"
+    },
+    {
+      "id": "unit-2",
+      "number": "Unidad 2",
+      "title": "Mercado, entorno y demanda",
+      "description": "Concepto y límites del mercado, competencia, micro y macroentorno, demanda y elasticidad.",
+      "content": "units/unit-2.json",
+      "flashcards": "flashcards/unit-2.json",
+      "practice": "practice/unit-2.json"
+    },
+    {
+      "id": "unit-3",
+      "number": "Unidad 3",
+      "title": "Comportamiento del consumidor",
+      "description": "Enfoques, dimensiones, proceso de decisión, determinantes internos, condicionantes externos y compra organizacional.",
+      "content": "units/unit-3.json",
+      "flashcards": "flashcards/unit-3.json",
+      "practice": "practice/unit-3.json"
+    },
+    {
+      "id": "unit-4",
+      "number": "Unidad 4",
+      "title": "Segmentación del mercado",
+      "description": "Concepto, requisitos, criterios, métodos y relación con diferenciación y posicionamiento.",
+      "content": "units/unit-4.json",
+      "flashcards": "flashcards/unit-4.json",
+      "practice": "practice/unit-4.json"
+    },
+    {
+      "id": "unit-5",
+      "number": "Unidad 5",
+      "title": "Información e investigación comercial",
+      "description": "SIM, investigación comercial, fases, tipos de estudio, datos y diagnóstico.",
+      "content": "units/unit-5.json",
+      "flashcards": "flashcards/unit-5.json",
+      "practice": "practice/unit-5.json"
+    },
+    {
+      "id": "unit-6",
+      "number": "Unidad 6",
+      "title": "Producto",
+      "description": "Niveles, cartera, clasificación, diferenciación, marca, nuevos productos, adopción y ciclo de vida.",
+      "content": "units/unit-6.json",
+      "flashcards": "flashcards/unit-6.json",
+      "practice": "practice/unit-6.json"
+    },
+    {
+      "id": "unit-7",
+      "number": "Unidad 7",
+      "title": "Precio",
+      "description": "Concepto, condicionantes, métodos, límites, elasticidad y formulario de precio.",
+      "content": "units/unit-7.json",
+      "flashcards": "flashcards/unit-7.json",
+      "practice": "practice/unit-7.json"
+    },
+    {
+      "id": "unit-8",
+      "number": "Unidad 8",
+      "title": "Distribución",
+      "description": "Canal, intermediarios, cobertura, factores, relaciones, integración y comercio electrónico.",
+      "content": "units/unit-8.json",
+      "flashcards": "flashcards/unit-8.json",
+      "practice": "practice/unit-8.json"
+    },
+    {
+      "id": "unit-9",
+      "number": "Unidad 9",
+      "title": "Comunicación",
+      "description": "Promoción, instrumentos y comunicaciones eficaces.",
+      "content": "units/unit-9.json",
+      "flashcards": "flashcards/unit-9.json",
+      "practice": "practice/unit-9.json"
+    },
+    {
+      "id": "unit-10",
+      "number": "Unidad 10",
+      "title": "Servicios: las 7P",
+      "description": "Concepto, evolución, características y las 7P de servicios.",
+      "content": "units/unit-10.json",
+      "flashcards": "flashcards/unit-10.json",
+      "practice": "practice/unit-10.json"
+    },
+    {
+      "id": "unit-11",
+      "number": "Complemento",
+      "title": "Conceptos que se confunden",
+      "description": "Tabla transversal del resumen para distinguir pares de conceptos.",
+      "content": "units/unit-11.json",
+      "flashcards": "flashcards/unit-11.json",
+      "practice": "practice/unit-11.json"
+    }
+  ]
+}

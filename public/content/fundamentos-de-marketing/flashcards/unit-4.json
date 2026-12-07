@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-4",
+  "cards": [
+    {
+      "id": "fm-4-1-01",
+      "sectionId": "fm-4-1",
+      "question": "¿Qué es la segmentación y cuáles son sus tres dimensiones?",
+      "answer": "Es dividir el mercado en subgrupos homogéneos entre sí y heterogéneos respecto de otros, para ofrecer propuestas diferenciadas. Dimensión de concepto: el mercado no es homogéneo. Dimensión de técnica: es un proceso de división. Dimensión estratégica: es la más relevante."
+    },
+    {
+      "id": "fm-4-1-02",
+      "sectionId": "fm-4-1",
+      "question": "¿Qué es la contrasegmentación y en qué contexto se aplica?",
+      "answer": "Es agrupar, simplificar y abaratar, especialmente en una crisis."
+    },
+    {
+      "id": "fm-4-2-01",
+      "sectionId": "fm-4-2",
+      "question": "¿Qué ventajas aporta la segmentación?",
+      "answer": "Detecta oportunidades, fija prioridades, facilita analizar la competencia y ajusta la oferta."
+    },
+    {
+      "id": "fm-4-2-02",
+      "sectionId": "fm-4-2",
+      "question": "¿Qué requisitos debe cumplir un segmento de mercado?",
+      "answer": "Debe ser identificable y medible, accesible y defendible, sustancial, diferenciado y servible."
+    },
+    {
+      "id": "fm-4-3-01",
+      "sectionId": "fm-4-3",
+      "question": "¿Cómo se clasifican los criterios de segmentación en generales y específicos, y en objetivos y subjetivos?",
+      "answer": "Generales (cualquier población): demográficos, socioeconómicos y geográficos son objetivos; personalidad y estilos de vida son subjetivos. Específicos (producto o compra): uso, consumo, fidelidad, tipo, situación y lugar de compra son objetivos; beneficio buscado, actitudes, percepciones y preferencias son subjetivos."
+    },
+    {
+      "id": "fm-4-3-02",
+      "sectionId": "fm-4-3",
+      "question": "¿Qué ventajas y límites presentan los criterios demográficos, geográficos, psicográficos y de uso?",
+      "answer": "Los demográficos son fáciles de aplicar, pero no siempre discriminan. Los geográficos combinados con bases de datos dan lugar al geomarketing. Los psicográficos marcan diferencias, pero cuesta medirlos y acceder a ellos. Por uso se distingue entre grandes, medianos y ocasionales."
+    },
+    {
+      "id": "fm-4-4-01",
+      "sectionId": "fm-4-4",
+      "question": "¿Qué criterios y variables predominan en la segmentación de mercados industriales?",
+      "answer": "Predominan los criterios objetivos y los de beneficio o uso. Las variables son la organización compradora, el centro de compra, el producto y la organización vendedora."
+    },
+    {
+      "id": "fm-4-4-02",
+      "sectionId": "fm-4-4",
+      "question": "Distinga segmentación a priori, segmentación óptima y tipología.",
+      "answer": "La segmentación a priori fija los criterios de antemano y describe diferencias entre grupos dados. La segmentación óptima busca los grupos que mejor explican un comportamiento y usa estadística multivariable. La segmentación propiamente dicha está vinculada a comportamientos; la tipología agrupa por similitud interna sin vincular a un comportamiento."
+    },
+    {
+      "id": "fm-4-5-01",
+      "sectionId": "fm-4-5",
+      "question": "¿Qué hace y qué pregunta responde la segmentación, la diferenciación y el posicionamiento?",
+      "answer": "La segmentación divide el mercado y elige a quién servir: ¿a quién? La diferenciación hace la oferta distinta y valiosa, real o intangible: ¿en qué soy distinto? El posicionamiento fija el lugar en la mente frente a los competidores: ¿cómo quiero que me perciban?"
+    },
+    {
+      "id": "fm-4-5-02",
+      "sectionId": "fm-4-5",
+      "question": "¿Cuál es la secuencia entre segmentar, diferenciar y posicionar y qué confusiones deben evitarse?",
+      "answer": "La secuencia es segmentar, diferenciar y posicionar. Diferenciar no es segmentar; la diferenciación no es solo física; y segmentar no elimina la necesidad de posicionar."
+    }
+  ]
+}

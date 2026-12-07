@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-10",
+  "sections": [
+    {
+      "id": "lt-10-1",
+      "number": "10.1",
+      "title": "Niveles de envase",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Nivel", "Qué es"],
+          "rows": [
+            [
+              { "header": true, "text": "Envase primario" },
+              { "text": "Contiene el producto y está en contacto directo; lo conserva y protege; es la primera presentación ante el consumidor." }
+            ],
+            [
+              { "header": true, "text": "Envase secundario" },
+              { "text": "Agrupa uno o varios primarios para presentación o manejo." }
+            ],
+            [
+              { "header": true, "text": "Embalaje (terciario)" },
+              { "text": "Protege los bienes en la Distribución Física Internacional (DFI): manejo, carga, transporte, descarga, almacenamiento y estiba." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-10-2",
+      "number": "10.2",
+      "title": "Funciones del packaging",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Técnicas", "text": "contención y protección (física, mecánica, química y biológica); unitarización y logística: protege de impactos, compresión, vibraciones, humedad, temperatura, polvo, plagas y hurtos." },
+            { "term": "Mercadológicas (\\\"vendedor silencioso\\\")", "text": "identificación, localización en góndola, información (etiquetado, datos legales) y seducción y servicio." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-10-3",
+      "number": "10.3",
+      "title": "Enfoque siglo XXI en alimentos",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Food Safety", "text": "protege de contaminaciones accidentales." },
+            { "term": "Food Defense", "text": "protege de adulteraciones intencionadas." },
+            { "term": "Food Fraud", "text": "previene el adulterado con fines económicos." },
+            { "term": "Food Quality", "text": "maximiza la vida útil sin defectos." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-10-4",
+      "number": "10.4",
+      "title": "Packaging óptimo",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Packaging óptimo (trade-off / curva de Soras):",
+          "text": "la cantidad justa de material. De menos provoca pérdidas de alimento; de más genera sobre-packaging y residuos."
+        }
+      ]
+    },
+    {
+      "id": "lt-10-5",
+      "number": "10.5",
+      "title": "Interacciones envase-contenido",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Proceso", "Qué es"],
+          "rows": [
+            [
+              { "header": true, "text": "Permeabilidad (barrera)" },
+              { "text": "Paso de gases (oxígeno, nitrógeno), vapor de agua, radiaciones o aromas a través del material." }
+            ],
+            [
+              { "header": true, "text": "Migración" },
+              { "text": "Transferencia de sustancias del envase al alimento (monómeros, solventes, aditivos). Se evalúa con simulantes (agua destilada, ácido acético 3%, n-heptano) bajo normas Mercosur GMC." }
+            ],
+            [
+              { "header": true, "text": "Sorción" },
+              { "text": "El material absorbe componentes del alimento (grasas, aromas, vitaminas)." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-10-6",
+      "number": "10.6",
+      "title": "Materiales y accesorios",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Material", "Características"],
+          "rows": [
+            [{ "header": true, "text": "Flexibles" }, { "text": "Celofán, polietileno, polipropileno (BOPP) y papel." }],
+            [{ "header": true, "text": "Rígidos" }, { "text": "PVC, polietileno denso y metales." }],
+            [{ "header": true, "text": "Metales" }, { "text": "Hojalata y aluminio: resistencia mecánica, opacidad, hermeticidad; ocupan volumen y peso en vacío." }],
+            [{ "header": true, "text": "Papel y cartón" }, { "text": "Bajo costo, reciclable, buena impresión, se almacena plegado." }],
+            [{ "header": true, "text": "Vidrio" }, { "text": "Inerte, aséptico, transparente, hermético, reciclable; frágil y pesado." }],
+            [{ "header": true, "text": "Plásticos" }, { "text": "PET, PE, PP, PVC, poliestireno, policarbonato: versátiles y livianos." }],
+            [{ "header": true, "text": "Madera y textiles" }, { "text": "Cajas, pallets y sacos; requieren tratamiento fitosanitario." }]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Amortiguamiento", "text": "poliestireno expandido, espuma de polietileno o poliuretano, viruta o papel." },
+            { "term": "Fijación y compactación", "text": "zunchos, cantoneras y film (retráctil o stretch)." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-10-7",
+      "number": "10.7",
+      "title": "Innovaciones",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Packaging activo", "text": "interactúa con el producto: absorbedores de oxígeno (hierro) y de humedad, liberadores de antioxidantes o antimicrobianos, autocalentables o autoenfriantes." },
+            { "term": "Packaging inteligente", "text": "monitorea y comunica el estado: indicadores de tiempo-temperatura, frescura o hermeticidad; de integridad (Shockwatch, sensores de volcado); comunicadores (etiquetas Thinfilm, NFC, códigos interactivos)." },
+            { "term": "Bioplásticos y e-commerce", "text": "materiales biodegradables y envases primarios aptos para delivery." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-10-8",
+      "number": "10.8",
+      "title": "Marcado, rotulado y normas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Marcado", "Contenido"],
+          "rows": [
+            [{ "header": true, "text": "De expedición" }, { "text": "Iniciales del comprador, referencia, destino y número de caja; letras de al menos 2 cm." }],
+            [{ "header": true, "text": "De información" }, { "text": "Datos del producto; separado del de expedición y discreto para evitar hurtos." }],
+            [{ "header": true, "text": "De manipulación (ISO 780)" }, { "text": "Pictogramas en negro, en la esquina superior izquierda, de al menos 10 cm (\\\"este lado arriba\\\", \\\"frágil\\\")." }]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "NIMF 15", "text": "obligatoria para embalajes y maderas de estiba: tratamiento térmico (HT) o fumigación con bromuro de metilo (MB) y sello IPPC visible en dos lados opuestos." },
+            { "term": "Directiva 94/62/CE (UE)", "text": "residuos con la regla de las 4 R (reducir, reciclar, revalorizar, reutilizar) y marcado de Punto Verde." },
+            { "term": "FDA y HACCP (EE.UU.)", "text": "prohíben importar alimentos con envase contaminado, adulterado o antihigiénico." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-10-9",
+      "number": "10.9",
+      "title": "5 áreas de evaluación y paletización",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "term": "Física o material", "text": "aislamiento y protección." },
+            { "term": "Económica", "text": "costos de material, almacenamiento, transporte y reutilización." },
+            { "term": "Mercadológica", "text": "formatos, rentabilidad y diferenciación." },
+            { "term": "Ergonómica", "text": "comodidad de uso, apertura y peso seguro." },
+            { "term": "Comunicacional", "text": "impacto visual e información legal." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Paletización: plataforma que forma cargas unitarias para manipular con autoelevadores. Se fabrica en madera (por ejemplo, pino radiata), plástico, cartón o metal."
+        }
+      ]
+    }
+  ]
+}

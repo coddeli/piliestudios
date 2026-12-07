@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "logistica-y-transporte",
+  "title": "Logística y Transporte",
+  "description": "Sujeción de cargas, cubicaje, cadena granaria, logística internacional, transporte marítimo, fluvial, aéreo y carretero, y envases.",
+  "source": "Resumen_Logistica_y_Transporte.pdf",
+  "units": [
+    {
+      "id": "unit-1",
+      "number": "Unidad 1",
+      "title": "Código CTU y Sujeción de la Carga",
+      "description": "Fuerzas, vuelco, bloqueo, trincaje y debida diligencia en la estiba de cargas.",
+      "note": "La fuente no numera unidades ni apartados. La numeración de esta materia es de referencia del proyecto y no proviene del PDF.",
+      "content": "units/unit-1.json",
+      "flashcards": "flashcards/unit-1.json",
+      "practice": "practice/unit-1.json"
+    },
+    {
+      "id": "unit-2",
+      "number": "Unidad 2",
+      "title": "Cubicaje",
+      "description": "Aprovechamiento de la capacidad, pesos, unitarización y elección de pallets y contenedores.",
+      "note": "La fuente no numera unidades ni apartados. La numeración de esta materia es de referencia del proyecto y no proviene del PDF.",
+      "content": "units/unit-2.json",
+      "flashcards": "flashcards/unit-2.json",
+      "practice": "practice/unit-2.json"
+    },
+    {
+      "id": "unit-3",
+      "number": "Unidad 3",
+      "title": "Cadena de Valor Granaria: la Soja",
+      "description": "Posición argentina, producción, transporte, terminales, almacenamiento y subproductos de la soja.",
+      "note": "La fuente no numera unidades ni apartados. La numeración de esta materia es de referencia del proyecto y no proviene del PDF.",
+      "content": "units/unit-3.json",
+      "flashcards": "flashcards/unit-3.json",
+      "practice": "practice/unit-3.json"
+    },
+    {
+      "id": "unit-4",
+      "number": "Unidad 4",
+      "title": "Logística Internacional y Cadena de Suministro",
+      "description": "Ecosistema, SCM, macroprocesos, multimodalidad, integración e incoterms.",
+      "note": "La fuente no numera unidades ni apartados. La numeración de esta materia es de referencia del proyecto y no proviene del PDF.",
+      "content": "units/unit-4.json",
+      "flashcards": "flashcards/unit-4.json",
+      "practice": "practice/unit-4.json"
+    },
+    {
+      "id": "unit-5",
+      "number": "Unidad 5",
+      "title": "Transporte Marítimo y Puertos",
+      "description": "Buques, puertos, infraestructura, superestructura, terminales y términos operativos.",
+      "note": "La fuente no numera unidades ni apartados. La numeración de esta materia es de referencia del proyecto y no proviene del PDF.",
+      "content": "units/unit-5.json",
+      "flashcards": "flashcards/unit-5.json",
+      "practice": "practice/unit-5.json"
+    },
+    {
+      "id": "unit-6",
+      "number": "Unidad 6",
+      "title": "Contenedores, Documentos y Seguridad Marítima",
+      "description": "FCL y LCL, placas, tipos de contenedor, documentos, clasificación y BASC.",
+      "note": "La fuente no numera unidades ni apartados. La numeración de esta materia es de referencia del proyecto y no proviene del PDF.",
+      "content": "units/unit-6.json",
+      "flashcards": "flashcards/unit-6.json",
+      "practice": "practice/unit-6.json"
+    },
+    {
+      "id": "unit-7",
+      "number": "Unidad 7",
+      "title": "Transporte Fluvial",
+      "description": "Cuencas, Hidrovía Paraguay-Paraná, calados, convoyes y flota.",
+      "note": "La fuente no numera unidades ni apartados. La numeración de esta materia es de referencia del proyecto y no proviene del PDF.",
+      "content": "units/unit-7.json",
+      "flashcards": "flashcards/unit-7.json",
+      "practice": "practice/unit-7.json"
+    },
+    {
+      "id": "unit-8",
+      "number": "Unidad 8",
+      "title": "Transporte Aéreo",
+      "description": "Ventajas, organismos, comercialización, peso tasable, AWB, aeronaves, ULD y libertades del aire.",
+      "note": "La fuente no numera unidades ni apartados. La numeración de esta materia es de referencia del proyecto y no proviene del PDF.",
+      "content": "units/unit-8.json",
+      "flashcards": "flashcards/unit-8.json",
+      "practice": "practice/unit-8.json"
+    },
+    {
+      "id": "unit-9",
+      "number": "Unidad 9",
+      "title": "Transporte Carretero",
+      "description": "Pesos y dimensiones, Anexo R, bitrenes, equipos, sujeción y documentación terrestre.",
+      "note": "La fuente no numera unidades ni apartados. La numeración de esta materia es de referencia del proyecto y no proviene del PDF.",
+      "content": "units/unit-9.json",
+      "flashcards": "flashcards/unit-9.json",
+      "practice": "practice/unit-9.json"
+    },
+    {
+      "id": "unit-10",
+      "number": "Unidad 10",
+      "title": "Envases y Embalajes",
+      "description": "Niveles, funciones, interacciones, materiales, innovaciones, marcado y paletización.",
+      "note": "La fuente no numera unidades ni apartados. La numeración de esta materia es de referencia del proyecto y no proviene del PDF.",
+      "content": "units/unit-10.json",
+      "flashcards": "flashcards/unit-10.json",
+      "practice": "practice/unit-10.json"
+    }
+  ]
+}

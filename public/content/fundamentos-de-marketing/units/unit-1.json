@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-1",
+  "sections": [
+    {
+      "id": "fm-1-1",
+      "number": "1.1",
+      "title": "Qué es el marketing: definición y dimensiones",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Marketing (definición de cátedra):",
+          "text": "modo de concebir e implementar la relación de intercambio, para que sea satisfactoria a las partes y a la sociedad, mediante el desarrollo, valoración, distribución y promoción, por una de las partes, de los bienes, servicios o ideas que la otra necesita."
+        },
+        {
+          "type": "table",
+          "columns": ["Como...", "Es"],
+          "rows": [
+            [
+              { "header": true, "text": "Filosofía" },
+              { "text": "Actitud: concebir el intercambio partiendo de las necesidades y deseos del consumidor." }
+            ],
+            [
+              { "header": true, "text": "Técnica" },
+              { "text": "Modo de ejecutar el intercambio: identificar, crear, desarrollar y servir a la demanda." }
+            ],
+            [
+              { "header": true, "text": "Actividad" },
+              { "text": "Gestión: análisis de situación, estrategias, ejecución y control." }
+            ],
+            [
+              { "header": true, "text": "Disciplina" },
+              { "text": "Joven; académica y profesional; se aplica también a entidades sin fines de lucro." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-1-2",
+      "number": "1.2",
+      "title": "Conceptos básicos",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Producto", "text": "bien, servicio o idea con valor, capaz de satisfacer una necesidad. El bien es tangible. El servicio son esfuerzos humanos o mecánicos sobre personas, animales u objetos; es intangible y perecedero. La idea es un concepto, opinión, imagen o cuestión; también es intangible." },
+            { "term": "Necesidad", "text": "sensación de carencia, común a todos." },
+            { "term": "Deseo", "text": "forma de expresar cómo satisfacer la necesidad, según rasgos personales, culturales, sociales, ambientales y estímulos de marketing." },
+            { "term": "Demanda", "text": "deseo expreso condicionado por recursos (poder de compra) y marketing." },
+            { "term": "Valor", "text": "beneficios (funcionales y emocionales) divididos por costos (dinero, tiempo, energía y costos psíquicos)." },
+            { "term": "Satisfacción", "text": "percepciones menos expectativas." },
+            { "term": "Intercambio", "text": "obtener algo valioso ofreciendo algo a cambio; crea valor. Condiciones: al menos dos partes; cada una tiene algo de valor; cada una puede comunicar y entregar; cada una es libre de aceptar o rechazar; cada una considera apropiado tratar con la otra." },
+            { "term": "Transacción", "text": "acuerdo del intercambio: monetaria (dos partes), no monetaria (dos partes) o entre múltiples partes." },
+            { "term": "Marketing de relaciones", "text": "vínculos estables que buscan lealtad y rentabilidad; se apoya en el CRM." },
+            { "term": "Mercado", "text": "personas con necesidad o deseo, capacidad y disposición de compra; incluye compradores reales y potenciales." },
+            { "term": "Posicionamiento", "text": "lugar distintivo en la mente del mercado meta." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Maslow:",
+          "text": "necesidades fisiológicas, de seguridad, sociales, de estima y de autorrealización."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Utilidades:",
+          "text": "de forma (diseño), de lugar (distribución), de tiempo (disponibilidad), de posesión (venta y entrega) y de información (comunicación)."
+        }
+      ]
+    },
+    {
+      "id": "fm-1-3",
+      "number": "1.3",
+      "title": "Críticas al marketing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Se dice que el marketing crea necesidades y manipula; a menudo se lo confunde con vender. La publicidad es lo más criticado, y suelen molestarse más quienes no son usuarios potenciales."
+        }
+      ]
+    },
+    {
+      "id": "fm-1-4",
+      "number": "1.4",
+      "title": "Evolución según el grado de competencia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Principio: “Cuanto mayor es el grado de competencia, mayor es la posibilidad de aplicación del marketing”."
+        },
+        {
+          "type": "table",
+          "columns": ["Competencia", "Orientación", "Énfasis"],
+          "rows": [
+            [
+              { "header": true, "text": "Nula o mínima (D > O)" },
+              { "text": "Producción" },
+              { "text": "Producir y distribuir; todo lo que se produce se vende." }
+            ],
+            [
+              { "header": true, "text": "Creciente (D y O más equilibradas)" },
+              { "text": "Producto" },
+              { "text": "Calidad; si es bueno se demanda sin promoción." }
+            ],
+            [
+              { "header": true, "text": "Fuerte (O > D)" },
+              { "text": "Ventas" },
+              { "text": "Promoción: vender lo producido, aunque no satisfaga una necesidad." }
+            ],
+            [
+              { "header": true, "text": "Fuerte (O > D)" },
+              { "text": "Marketing" },
+              { "text": "Identificar y satisfacer necesidades obteniendo beneficio." }
+            ],
+            [
+              { "header": true, "text": "Cuota de cliente (O > D)" },
+              { "text": "Relación" },
+              { "text": "Relación personalizada con cada cliente." }
+            ]
+          ]
+        },
+        {
+          "type": "definition",
+          "term": "Miopía del marketing (Levitt):",
+          "text": "centrarse en el producto y no en la necesidad que satisface."
+        }
+      ]
+    },
+    {
+      "id": "fm-1-5",
+      "number": "1.5",
+      "title": "Enfoques, alcance y naturaleza",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Grupo", "Enfoques"],
+          "rows": [
+            [
+              { "header": true, "text": "Económicos no interactivos" },
+              { "text": "Del producto; funcional (actividades); regional (dónde se compra)." }
+            ],
+            [
+              { "header": true, "text": "Económicos interactivos" },
+              { "text": "Institucionalista (instituciones comerciales); funcionalista (intercambio, heterogeneidad); decisionista o gerencial (decisiones, modelos normativos)." }
+            ],
+            [
+              { "header": true, "text": "No económicos no interactivos" },
+              { "text": "Del comportamiento del consumidor; activista (crítico, a favor del consumidor)." }
+            ],
+            [
+              { "header": true, "text": "No económicos interactivos" },
+              { "text": "Macromarketing (impacto marketing-sociedad); dinámica organizativa; sistemas (el todo supera la suma); intercambio social." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Desde los años 60 el marketing se amplía a organizaciones no empresariales y a la dimensión social (marketing social y sostenible). Criterios de clasificación: micro/macro, positivo (describe)/normativo, con/sin fines de lucro."
+        }
+      ]
+    },
+    {
+      "id": "fm-1-6",
+      "number": "1.6",
+      "title": "Función comercial y sistema comercial",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Función comercial:",
+          "text": "realiza el intercambio empresa-mercado; identifica necesidades, informa para adaptar la producción y comunica la oferta."
+        },
+        {
+          "type": "paragraph",
+          "text": "El éxito competitivo exige crear y mantener clientes, dar lo que el mercado desea, lograr ingresos mayores que los costos, definir objetivos y estrategias, y contar con un sistema de control."
+        },
+        {
+          "type": "definition",
+          "term": "Sistema comercial:",
+          "text": "conjunto de elementos y variables interrelacionados en el que se desarrolla la función comercial."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Controlables", "text": "marketing mix." },
+            { "term": "No controlables", "text": "entorno, competencia, proveedores y mercado." },
+            { "term": "Elementos de análisis", "text": "mercado y entorno (potencial, límites, mercado objetivo); competencia, intermediarios, proveedores e instituciones; demanda; segmentación; consumidor; sistema de información." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-1-7",
+      "number": "1.7",
+      "title": "Instrumentos, proceso, estratégico y táctico",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lead": "Marketing mix (4P, controlables):",
+          "text": "Producto, Precio, Plaza y Promoción."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Proceso de marketing:",
+          "text": "analizar oportunidades, investigar y elegir mercados meta, diseñar estrategias, planear programas y organizar, implementar y controlar."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Entrega de valor:",
+          "text": "la visión tradicional consistía en fabricar y luego vender; la visión actual es una secuencia de entrega de valor."
+        },
+        {
+          "type": "table",
+          "columns": ["Criterio", "Estratégico", "Táctico (operativo)"],
+          "rows": [
+            [
+              { "header": true, "text": "Pregunta" },
+              { "text": "¿Qué hacer?" },
+              { "text": "¿Cómo hacerlo?" }
+            ],
+            [
+              { "header": true, "text": "Contenido" },
+              { "text": "Segmentación, diferenciación, posicionamiento." },
+              { "text": "4P: acciones y operaciones." }
+            ],
+            [
+              { "header": true, "text": "Ejemplo" },
+              { "text": "Apuntar a jóvenes deportistas con imagen “rendimiento”." },
+              { "text": "Zapatilla, precio, tiendas y campaña." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: la fila “Plazo” de esta tabla está marcada como contenido EXT en el PDF y no se incorporó."
+        }
+      ]
+    },
+    {
+      "id": "fm-1-8",
+      "number": "1.8",
+      "title": "Industrial, internacional, no empresarial y sociedad",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Marketing industrial (B2B):",
+          "text": "intercambios de bienes y servicios para organizaciones; se distingue por el mercado y el producto (el mismo bien es industrial o de consumo según quién lo compra y para qué)."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Marketing internacional:",
+          "text": "impulsado por la globalización, los tratados y las comunicaciones. Enfoques: internacional (extensión del nacional), multinacional (adaptación por país) y global (integración). Razones: dificultades locales, oportunidades, economías de escala, exportar tecnología, alargar el ciclo de vida, imagen, ventajas fiscales y bloques. Obstáculos: aranceles y diferencias culturales, políticas y económicas."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Marketing no empresarial:",
+          "text": "de instituciones no lucrativas; incluye el marketing público, social y político."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Marketing social (Kotler):",
+          "text": "programas para promover ideas o conductas beneficiosas. Objetivos: informar, estimular acciones, cambiar conductas nocivas y modificar valores. Se combina con cambio legal, económico, tecnológico e informativo. No es lo mismo que responsabilidad social (ética de cualquier organización) ni que marketing con causa (una empresa lucrativa apoya una causa para mejorar imagen y ventas; exige coherencia)."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Marketing político:",
+          "text": "es continuo; el electoral es puntual y de corto plazo. Producto: ideologías, programas y líderes. Se intercambian votos. Pasos: analizar electorado y rivales, fijar objetivos, definir estrategias y tácticas, hacer la campaña y controlar."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Macromarketing y micromarketing:",
+          "text": "el macromarketing es el marketing en sentido amplio y su impacto social; el micromarketing son las acciones de una empresa para beneficio propio."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-3",
+  "sections": [
+    {
+      "id": "fm-3-1",
+      "number": "3.1",
+      "title": "Definición, aspectos, finalidad y dificultades",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Comportamiento del consumidor:",
+          "text": "actividades que realiza una persona u organización desde que tiene una necesidad hasta que compra y usa el producto."
+        },
+        {
+          "type": "definition",
+          "term": "Schiffman y Kanuk:",
+          "text": "conducta que el consumidor manifiesta al buscar, comprar, utilizar, evaluar y desechar los productos que satisfarán sus necesidades."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Aspectos", "text": "compra o adquisición (incluye el pago); uso o consumo final (propio o de terceros); factores internos y externos. El consumidor puede ser final u organizacional." },
+            { "term": "Finalidad", "text": "identificar necesidades actuales y futuras; mejorar la comunicación; obtener confianza y fidelidad; planificar mejor la acción comercial. Al consumidor le facilita la compra; a la empresa le sube demanda, participación y rentabilidad." },
+            { "term": "Dificultades", "text": "es complejo por la cantidad de factores; cambia con el ciclo de vida del producto; varía según el tipo de producto (interés y riesgo)." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-3-2",
+      "number": "3.2",
+      "title": "Enfoques",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Económico", "text": "elección racional; el consumidor conoce sus deseos y su única motivación es maximizar la utilidad; no contempla el proceso de decisión." },
+            { "term": "Psicológico", "text": "suma variables económicas, psicológicas (internas) y sociales (externas)." },
+            { "term": "Motivacional", "text": "explica el comportamiento por las causas; el ser humano actúa por necesidades." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-3-3",
+      "number": "3.3",
+      "title": "Dimensiones: las 7 preguntas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Pregunta", "Qué analiza"],
+          "rows": [
+            [
+              { "header": true, "text": "Qué" },
+              { "text": "Distribución de la demanda; productos con demanda creciente o decreciente; jerarquía entre productos deseados." }
+            ],
+            [
+              { "header": true, "text": "Quién" },
+              { "text": "Consumidor (usa), cliente (compra), influenciador (informa o induce) y decisor (elige producto o marca)." }
+            ],
+            [
+              { "header": true, "text": "Por qué" },
+              { "text": "Beneficios buscados. Desear es necesario pero no suficiente (puede quedar latente o inhibirse). Preferencias intrínsecas (subjetivas) y extrínsecas (criterios objetivos)." }
+            ],
+            [
+              { "header": true, "text": "Cómo" },
+              { "text": "Razonada o emocional, rutinaria, canal para pedir, solo o acompañado." }
+            ],
+            [
+              { "header": true, "text": "Cuándo" },
+              { "text": "Ocasiones, estacionalidad, frecuencia de visita y momento; internet y los móviles influyen." }
+            ],
+            [
+              { "header": true, "text": "Dónde" },
+              { "text": "Puntos de venta y motivos de elección o abandono; servicio (subjetivo, multidimensional: rapidez, eficacia, amabilidad) e imagen." }
+            ],
+            [
+              { "header": true, "text": "Cuánto" },
+              { "text": "Compras repetitivas; define tamaños de envase y presentación." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fm-3-4",
+      "number": "3.4",
+      "title": "Proceso de decisión e implicación",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Complejidad baja", "Complejidad alta"],
+          "rows": [
+            [
+              { "text": "Repetición, frecuente, impulso, baja implicación, precio bajo." },
+              { "text": "Primera compra, esporádica, razonada, alta implicación, precio alto." }
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "term": "Reconocimiento del problema", "text": "influyen la motivación y el entorno; el marketing orienta la necesidad hacia sus productos." },
+            { "term": "Búsqueda de información", "text": "interna (memoria) y externa (amigos, familia, anuncios)." },
+            { "term": "Evaluación de alternativas", "text": "el posicionamiento ayuda." },
+            { "term": "Decisión de compra o no compra", "text": "definitiva o temporal." },
+            { "term": "Sensaciones posteriores", "text": "satisfacción o insatisfacción." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Poscompra:",
+          "text": "la satisfacción lleva a recompra y lealtad; la insatisfacción, al cambio de marca. La disonancia son dudas sobre si la compra fue acertada; puede ser cognitiva (compra por impulso, arrepentimiento) o emocional (no vale lo pensado, pérdida de dinero)."
+        },
+        {
+          "type": "paragraph",
+          "text": "En el hábito o la inercia se simplifican las etapas; en la compra por impulso puede invertirse el orden."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota de fuente: el PDF marca como EXT el esquema de implicación por diferenciación de Assael; no se incorporó."
+        }
+      ]
+    },
+    {
+      "id": "fm-3-5",
+      "number": "3.5",
+      "title": "Determinantes internos",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Motivación:",
+          "text": "predisposición que dirige la conducta a obtener lo que se desea. Secuencia: necesidad (carencia), deseo (satisfactor concreto) y motivación (impulso)."
+        },
+        {
+          "type": "table",
+          "columns": ["Motivos", "Significado"],
+          "rows": [
+            [{ "header": true, "text": "Fisiológicos / psicológicos" }, { "text": "Necesidades corporales / anímicas." }],
+            [{ "header": true, "text": "Primarios / selectivos" }, { "text": "Producto genérico / marca, modelo o establecimiento." }],
+            [{ "header": true, "text": "Racionales / emocionales" }, { "text": "Atributos objetivos (tamaño, precio) / sensaciones (placer, prestigio)." }],
+            [{ "header": true, "text": "Conscientes / inconscientes" }, { "text": "El comprador los reconoce / no se da cuenta." }],
+            [{ "header": true, "text": "Positivos / negativos" }, { "text": "Logran el objetivo / apartan de consecuencias no deseadas." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Percepción:",
+          "text": "interpretación de estímulos; secuencia exposición, atención, comprensión y retención. Es selectiva: se atiende a lo conforme con las creencias y se evita lo contrario."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Experiencia y aprendizaje:",
+          "text": "el aprendizaje es el proceso (cambio de conducta); la experiencia es el resultado. Generan hábito y lealtad, y se refuerzan con programas de fidelización."
+        },
+        {
+          "type": "table",
+          "columns": ["Teoría", "Autor / idea", "Clave"],
+          "rows": [
+            [{ "header": true, "text": "Condicionamiento clásico" }, { "text": "Pavlov: asocia estímulos." }, { "text": "Repetición." }],
+            [{ "header": true, "text": "Condicionamiento instrumental" }, { "text": "Skinner: recompensas." }, { "text": "Refuerzo." }],
+            [{ "header": true, "text": "Cognoscitiva" }, { "text": "Solución de problemas, reflexión." }, { "text": "Implicación." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Variables demográficas y socioeconómicas:",
+          "text": "demográficas (edad, sexo, estado civil, posición y tamaño familiar, residencia) y socioeconómicas (ocupación, ingresos, patrimonio, estudios). Son objetivas. Las psicográficas son subjetivas."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Personalidad y estilo de vida:",
+          "text": "personalidad por rasgos (Edwards), psicoanalítica (Freud: id, ego y superego), social y autoconcepto (yo real e ideal). El estilo de vida se describe por actividades, intereses y opiniones."
+        },
+        {
+          "type": "definition",
+          "term": "Actitudes (Allport):",
+          "text": "predisposición aprendida a responder de modo favorable o desfavorable. Componentes: cognoscitivo (creencias), afectivo (valoración) y activo (tendencia a actuar)."
+        }
+      ]
+    },
+    {
+      "id": "fm-3-6",
+      "number": "3.6",
+      "title": "Condicionantes externos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "lead": "Cultura y clase social:",
+          "text": "la cultura son normas aprendidas, relativamente permanentes, y existen subculturas. La clase social se define por ingresos, ocupación, educación, vivienda, barrio, propiedad o alquiler, bienes y servicio doméstico; simplifica dimensiones. Niveles socioeconómicos (NSE) en Argentina: AB, C1, C2, C3, D1, D2 y E."
+        },
+        {
+          "type": "table",
+          "columns": ["Grupos a los que se pertenece", "Informales", "Formales"],
+          "rows": [
+            [
+              { "header": true, "text": "Primarios" },
+              { "text": "Familia, amigos." },
+              { "text": "Trabajo, alumnos de un curso." }
+            ],
+            [
+              { "header": true, "text": "Secundarios" },
+              { "text": "Deportivos, antiguos alumnos." },
+              { "text": "Partidos, sindicatos, colegios profesionales." }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Grupos de aspiración:",
+          "text": "con contacto directo (directivos de una organización) o sin contacto (famosos, artistas, deportistas). La influencia puede ser informativa, comparativa o normativa."
+        },
+        {
+          "type": "table",
+          "columns": ["Rol en la familia", "Incidencia en el proceso"],
+          "rows": [
+            [{ "header": true, "text": "Iniciador" }, { "text": "Reconocimiento del problema." }],
+            [{ "header": true, "text": "Obtiene información" }, { "text": "Búsqueda." }],
+            [{ "header": true, "text": "Influyente" }, { "text": "Evaluación de la marca." }],
+            [{ "header": true, "text": "Decisor" }, { "text": "Intención de compra." }],
+            [{ "header": true, "text": "Agente de compras" }, { "text": "Compra." }],
+            [{ "header": true, "text": "Consumidor" }, { "text": "Evaluación posterior." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La compra conjunta es más probable si la decisión es importante o el riesgo es alto, si hay tiempo, si la familia es joven y si no hay hijos (con hijos tiende a delegarse)."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Influencias personales y situaciones:",
+          "text": "son más creíbles que los medios; intervienen líderes de opinión, prescriptores y expertos. Hay situaciones de compra (regalo, oferta) y de consumo (quién y en qué contexto); pesan menos cuando hay lealtad o interés."
+        }
+      ]
+    },
+    {
+      "id": "fm-3-7",
+      "number": "3.7",
+      "title": "Modelos de comportamiento",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Ventajas", "text": "visión global, identifican información, cuantifican, segmentan y apoyan estrategias." },
+            { "term": "Límites", "text": "solo recogen elementos comunes; no todos pesan igual; no sirven igual para compras complejas o por hábito." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "lead": "Modelo de Kotler:",
+          "text": "estímulos de marketing (4P) y otros (económicos, tecnológicos, políticos, culturales) entran al proceso del comprador (reconocimiento, búsqueda, evaluación, decisión y conducta poscompra) y producen decisiones (producto, marca, distribuidor, tiempo y monto)."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Otros modelos:",
+          "text": "Howard-Sheth, Engel-Kollat-Blackwell y Markov (cambio de marca)."
+        }
+      ]
+    },
+    {
+      "id": "fm-3-8",
+      "number": "3.8",
+      "title": "Compra de las organizaciones",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "Organización:",
+          "text": "empresa o institución que compra bienes y servicios para producir, consumir en sus operaciones o revender. Su compra no es final, sino intermedia. También se habla de compra industrial y de compradores industriales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Similitudes con el consumidor: el resultado es una compra y la decisión es un proceso."
+        },
+        {
+          "type": "table",
+          "columns": ["Diferencia", "Compra industrial"],
+          "rows": [
+            [{ "header": true, "text": "Demanda derivada" }, { "text": "Depende de la demanda final de otros productos." }],
+            [{ "header": true, "text": "Mayor fluctuación" }, { "text": "Una pequeña baja de la demanda final causa grandes caídas." }],
+            [{ "header": true, "text": "Demanda inelástica" }, { "text": "El precio afecta poco el volumen." }],
+            [{ "header": true, "text": "Concentración" }, { "text": "Pocos compradores concentran gran parte de la demanda." }],
+            [{ "header": true, "text": "Volumen mayor" }, { "text": "Compras más grandes en cantidad y valor." }],
+            [{ "header": true, "text": "Decisión colectiva" }, { "text": "Decide un grupo, no una persona." }],
+            [{ "header": true, "text": "Proceso complejo" }, { "text": "Más etapas y análisis técnico." }],
+            [{ "header": true, "text": "Criterios distintos" }, { "text": "Asistencia técnica, costos, calidad, plazos y financiación." }],
+            [{ "header": true, "text": "Análisis del valor" }, { "text": "Reducir costos rediseñando o estandarizando componentes." }]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Los productos son de naturaleza técnica y se compran por especificaciones; la publicidad es más técnica."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            { "term": "Compradores agrícolas, ganaderos y pesqueros", "text": "volumen menor." },
+            { "term": "Industrias", "text": "materias primas y maquinaria." },
+            { "term": "Revendedores", "text": "mayoristas y minoristas; por ejemplo, Walmart." },
+            { "term": "Administraciones públicas", "text": "el Estado es un gran comprador." },
+            { "term": "Empresas de servicios", "text": "hospitales, escuelas, bancos y hoteles." }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["Situación de compra", "Rasgo"],
+          "rows": [
+            [{ "header": true, "text": "Primera compra" }, { "text": "Decisión nueva, mucha información y muchas alternativas." }],
+            [{ "header": true, "text": "Recompra" }, { "text": "Rutinaria, poca información y pocas alternativas." }],
+            [{ "header": true, "text": "Modificación de recompra" }, { "text": "Novedad intermedia, información moderada." }]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "text": "Reconocimiento del problema." },
+            { "text": "Especificaciones y solicitud de compra; los gatekeepers filtran información." },
+            { "text": "Identificación de alternativas." },
+            { "text": "Evaluación." },
+            { "text": "Selección de producto y proveedor (pedido)." },
+            { "text": "Evaluación del desempeño." }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "El proceso es más largo en la primera compra."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Modelos parciales:",
+          "text": "Lehmann y O’Shaughnessy (selección de proveedores: 17 atributos ponderados) y Wind (lealtad: proporción de compras al proveedor)."
+        },
+        {
+          "type": "paragraph",
+          "lead": "Modelos globales:",
+          "text": "Sheth (expectativas de agentes de compra, técnicos y usuarios; decisión conjunta y conflicto); Webster y Wind (centro de compras; cuatro variables: entorno, organización, centro de compras e individuales); Cardozo (siete etapas; probabilidad conjunta de cada una)."
+        }
+      ]
+    }
+  ]
+}

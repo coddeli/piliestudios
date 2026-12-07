@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-6",
+  "cards": [
+    {
+      "id": "lt-6-1-01",
+      "sectionId": "lt-6-1",
+      "question": "¿Cuál es la diferencia operativa entre FCL y LCL?",
+      "answer": "En FCL (Full Container Load) una carga ocupa la capacidad total del contenedor, en volumen o peso; se carga y precinta en el depósito del exportador y viaja cerrado e intacto hasta el destino final, para uno o varios consignatarios. En LCL (Less than Container Load) la mercadería de un solo cliente no llena el contenedor: cargas de varios exportadores se agrupan en una estación de transferencia o CFS y se desconsolidan al llegar al puerto de destino."
+    },
+    {
+      "id": "lt-6-2-01",
+      "sectionId": "lt-6-2",
+      "question": "¿Qué acredita la placa CSC y qué acredita la placa CCC?",
+      "answer": "La placa CSC acredita que el contenedor cumple los estándares internacionales de resistencia estructural y seguridad física; incluye país y número de aprobación, fecha de fabricación, número de serie del fabricante, peso bruto máximo, carga de apilamiento y fechas de revisión periódica (ACEP). La placa CCC acredita que cumple las exigencias aduaneras para transportar mercancías bajo precinto aduanero, con una estructura que impide extraer o introducir mercancías de manera ilícita."
+    },
+    {
+      "id": "lt-6-3-01",
+      "sectionId": "lt-6-3",
+      "question": "¿Qué requisitos debe cumplir un contenedor ISO?",
+      "answer": "Debe cumplir estrictamente las normas de la ISO y de instituciones como la OMI, con medidas estandarizadas (20', 40' y 45'), matrícula grabada según ISO 6346 y las placas CCC y CSC."
+    },
+    {
+      "id": "lt-6-3-02",
+      "sectionId": "lt-6-3",
+      "question": "¿Qué es un contenedor no ISO y por qué no puede operar como uno estándar?",
+      "answer": "Es una unidad diseñada para necesidades de una región, industria o modo de transporte particular que no se ajusta a las medidas ISO para la navegación marítima global. Ejemplo: las unidades de 53 pies. Al tener largo o ancho fuera de norma, no encajan en las celdas estándar de los buques portacontenedores comerciales y requieren espacios mayores o transporte Ro-Ro."
+    },
+    {
+      "id": "lt-6-4-01",
+      "sectionId": "lt-6-4",
+      "question": "¿Para qué se usan el Dry Van/High Cube, el Flat Rack y el ISO Tank?",
+      "answer": "El Dry Van es una caja metálica cerrada para carga seca general embalada; el High Cube ofrece más altura. El Flat Rack es una estructura sin paredes laterales ni techo, con plataforma base y testeros que pueden ser abatibles, ideal para maquinaria pesada. El ISO Tank es una cisterna cilíndrica dentro de un armazón metálico ISO, para líquidos a granel o gases licuados."
+    },
+    {
+      "id": "lt-6-4-02",
+      "sectionId": "lt-6-4",
+      "question": "¿Qué características tienen el contenedor Open Top y el Reefer?",
+      "answer": "El Open Top no tiene techo rígido. El Reefer es un contenedor refrigerado."
+    },
+    {
+      "id": "lt-6-5-01",
+      "sectionId": "lt-6-5",
+      "question": "¿Qué es la Booking Confirmation y en qué se diferencia del Bill of Lading?",
+      "answer": "La Booking Confirmation es el documento de reserva de espacio emitido por la naviera antes del embarque; es un acuerdo operativo previo, sin valor de contrato legal formal. El Bill of Lading (B/L o conocimiento de embarque) es el documento definitivo emitido tras el embarque efectivo de la carga."
+    },
+    {
+      "id": "lt-6-5-02",
+      "sectionId": "lt-6-5",
+      "question": "¿Cuáles son las tres funciones jurídicas del Bill of Lading?",
+      "answer": "Es contrato de transporte entre cargador y naviera; recibo de la mercancía; y título de propiedad negociable, que otorga el dominio de la carga y se transfiere por endoso."
+    },
+    {
+      "id": "lt-6-6-01",
+      "sectionId": "lt-6-6",
+      "question": "¿Qué son las sociedades de clasificación y qué es la IACS?",
+      "answer": "Son entidades técnicas independientes y privadas que actúan como árbitros técnicos del sector: establecen reglas de construcción, verifican su cumplimiento durante la vida útil del buque y certifican su estado técnico. La IACS es la Asociación Internacional de Sociedades de Clasificación, fundada en 1968; reúne a las más prestigiosas y sus miembros clasifican aproximadamente el 90% del tonelaje mercante mundial."
+    },
+    {
+      "id": "lt-6-6-02",
+      "sectionId": "lt-6-6",
+      "question": "¿Qué tipos de inspección realiza una sociedad de clasificación y en qué consiste cada una?",
+      "answer": "La inspección inicial o de emisión evalúa los planos de diseño (as built) y supervisa presencialmente en el astillero durante la construcción. Las periódicas son revisiones programadas para mantener la clase: anuales, intermedias (2 a 3 años) y especiales cada 5 años, que incluyen inspección en dique seco. Las especiales u ocasionales se realizan ante averías, daños o modificaciones estructurales."
+    },
+    {
+      "id": "lt-6-6-03",
+      "sectionId": "lt-6-6",
+      "question": "Distinga certificación de clase y certificación estatutaria: qué garantiza cada una y quién la emite.",
+      "answer": "La certificación de clase garantiza la integridad estructural del casco, la maquinaria de propulsión, los sistemas eléctricos y del gobierno, y la emite la sociedad de clasificación. La certificación estatutaria garantiza el cumplimiento de normas internacionales —SOLAS (seguridad de la vida humana en el mar), MARPOL (prevención de la contaminación), ISM Code (gestión de seguridad), ISPS Code (protección de buques y puertos) y líneas de carga— y es delegada por las Administraciones de Bandera a las sociedades de clasificación, que actúan como Recognized Organizations (RO) por convenios de la OMI."
+    },
+    {
+      "id": "lt-6-7-01",
+      "sectionId": "lt-6-7",
+      "question": "¿Qué es el marco BASC y qué es un contenedor en comodato?",
+      "answer": "BASC (Business Alliance for Secure Commerce) es una alianza empresarial internacional que fija estándares de seguridad para prevenir narcotráfico, contrabando y terrorismo en la cadena de suministro. El contenedor en comodato es el que la naviera entrega bajo contrato de arrendamiento o comodato, y el usuario asume la obligación legal de restituirlo en condiciones aptas."
+    },
+    {
+      "id": "lt-6-7-02",
+      "sectionId": "lt-6-7",
+      "question": "¿Cuáles son los puntos críticos de inspección física de un contenedor según BASC?",
+      "answer": "I) Puertas y mecanismos de cierre. II) Piso, interior y exterior. III) Techo y costados. IV) Contenedores refrigerados (reefer)."
+    }
+  ]
+}

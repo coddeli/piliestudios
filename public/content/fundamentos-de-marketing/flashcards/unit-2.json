@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-2",
+  "cards": [
+    {
+      "id": "fm-2-1-01",
+      "sectionId": "fm-2-1",
+      "question": "¿Cómo define el apunte el mercado y qué distingue al mercado actual del potencial?",
+      "answer": "El mercado son las personas u organizaciones que necesitan un producto, desean o pueden comprarlo y tienen capacidad económica y legal; su comportamiento se mide por la demanda. El mercado actual es la demanda de hoy; el potencial es el máximo de compradores disponibles para el sector en un período, que con estímulos pueden demandar."
+    },
+    {
+      "id": "fm-2-1-02",
+      "sectionId": "fm-2-1",
+      "question": "¿Cuáles son los límites del mercado y cuáles son los más modificables?",
+      "answer": "Los límites no son inamovibles y pueden ser físicos (geográficos); por características del consumidor (demográficas, socioeconómicas, étnicas y culturales); o por uso del producto. Los más modificables son los de uso, porque nuevas aplicaciones amplían el mercado."
+    },
+    {
+      "id": "fm-2-2-01",
+      "sectionId": "fm-2-2",
+      "question": "¿Cómo se clasifica el mercado según el tipo de comprador?",
+      "answer": "Particulares: compran para consumo propio. Empresas: tienen demanda derivada y se clasifican por tamaño, actividad y propiedad. Organismos públicos: demanda derivada y sin fin económico, se clasifican por territorio y centralización. Otras instituciones: organizaciones no incluidas en las anteriores."
+    },
+    {
+      "id": "fm-2-2-02",
+      "sectionId": "fm-2-2",
+      "question": "¿Cómo se clasifica el mercado según el producto?",
+      "answer": "Agropecuarios y del mar, materias primas, manufacturados, servicios, activos financieros e ideas."
+    },
+    {
+      "id": "fm-2-3-01",
+      "sectionId": "fm-2-3",
+      "question": "Compare monopolio, oligopolio, competencia monopolística y competencia perfecta según oferentes, demandantes y producto.",
+      "answer": "Monopolio: un oferente y muchos demandantes, con muchas barreras de entrada. Oligopolio: pocos oferentes y muchos demandantes; el apunte de cátedra no lo desarrolla. Competencia monopolística: muchos oferentes y muchos demandantes, con producto diferenciado; es la más frecuente. Competencia perfecta: muchos oferentes y muchos demandantes, con producto homogéneo (por ejemplo, cereales)."
+    },
+    {
+      "id": "fm-2-3-02",
+      "sectionId": "fm-2-3",
+      "question": "¿Qué principios rigen la competencia y qué preguntas guían su análisis?",
+      "answer": "La competencia es una restricción para la estrategia. Principios: quien sobrevive tiene una ventaja única; a mayor similitud, más competencia; si coexisten competidores distintos, cada uno tiene una ventaja distinta; y coexisten en equilibrio. Las preguntas de análisis son quiénes son, cuál es la intensidad, qué efecto tienen en la estructura, qué efecto tienen en las decisiones y cómo se logra ventaja."
+    },
+    {
+      "id": "fm-2-3-03",
+      "sectionId": "fm-2-3",
+      "question": "¿Qué datos se usan para analizar la competencia y qué es el benchmarking?",
+      "answer": "Se usan datos generales, de innovación, de fabricación, de marketing, financieros y de dirección. El benchmarking compara eficiencia y prácticas con referentes para corregir brechas, mejorar e innovar."
+    },
+    {
+      "id": "fm-2-4-01",
+      "sectionId": "fm-2-4",
+      "question": "¿Qué dimensiones componen la estructura del consumo?",
+      "answer": "Cuántos son, sus ingresos, su nivel de vida, cómo gastan, dónde está el potencial y su capacidad de compra."
+    },
+    {
+      "id": "fm-2-4-02",
+      "sectionId": "fm-2-4",
+      "question": "¿Qué diferencia hay entre instituciones directas e indirectas?",
+      "answer": "Las instituciones directas son proveedores e intermediarios y generan transacciones. Las indirectas facilitan, promueven, informan, protegen al consumidor y controlan normas."
+    },
+    {
+      "id": "fm-2-5-01",
+      "sectionId": "fm-2-5",
+      "question": "¿Qué diferencia al microentorno del macroentorno en cercanía, factores y control?",
+      "answer": "El microentorno es próximo y de efecto inmediato; incluye proveedores, intermediarios, competencia, mercado e instituciones. El macroentorno es general, de efecto menos inmediato y afecta a toda la sociedad; incluye factores demográfico, económico, sociocultural, legal, político, tecnológico y medioambiental. Ambos son no controlables, aunque sobre el microentorno la empresa tiene influencia limitada."
+    },
+    {
+      "id": "fm-2-5-02",
+      "sectionId": "fm-2-5",
+      "question": "¿Qué variables comprende cada factor del macroentorno?",
+      "answer": "Demográfico: natalidad, edad, familias y movimientos. Económico: PBI, inflación, desempleo, tasas, políticas y tipo de cambio. Sociocultural: valores, estilos de vida y educación. Legal: leyes, jurisprudencia y tratados. Político: sistema, libertades y grupos de poder. Tecnológico: innovación, patentes e I+D."
+    },
+    {
+      "id": "fm-2-6-01",
+      "sectionId": "fm-2-6",
+      "question": "¿Cómo afectan la devaluación, la inflación y la ley de etiquetado frontal al microentorno y qué respuestas admiten en el mix?",
+      "answer": "La devaluación encarece los insumos importados del proveedor; se responde sustituyendo insumos en producto, ajustando el precio, negociando stock en plaza y comunicando valor en promoción. La inflación hace que los supermercados pidan plazos y favorece a las marcas blancas; se responde con envases chicos, cuotas y descuentos. La ley de etiquetado frontal obliga a competidores y proveedores a reformular; se responde cambiando fórmula, envase y mensaje."
+    },
+    {
+      "id": "fm-2-7-01",
+      "sectionId": "fm-2-7",
+      "question": "¿Qué dimensiones definen una demanda y qué tres tareas se realizan con ella?",
+      "answer": "Se define por mercado total, segmento o individuo; clase de producto o marca; territorio; período; y por ser primaria (consumo final) o derivada (procesos productivos). Las tres tareas son medir —potencial como interesados alcanzables con marketing, en unidades físicas, valores monetarios (Q × P) y participación de mercado—, explicar —variables controlables y no controlables, su influencia, interacción y cuantificación— y pronosticar —prever a partir del pasado y del presente—."
+    },
+    {
+      "id": "fm-2-7-02",
+      "sectionId": "fm-2-7",
+      "question": "¿Cómo se calcula la elasticidad cruzada y qué significa que sea negativa, positiva o cero?",
+      "answer": "Es el cambio porcentual de la cantidad de A dividido por el cambio porcentual del precio de B. Negativa: bienes complementarios (si baja el precio de B, sube la demanda de A). Positiva: sustitutos (si sube el precio de B, sube la demanda de A). Cero: bienes independientes."
+    }
+  ]
+}

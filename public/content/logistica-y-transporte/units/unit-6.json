@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-6",
+  "sections": [
+    {
+      "id": "lt-6-1",
+      "number": "6.1",
+      "title": "FCL y LCL",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["", "FCL (Full Container Load)", "LCL (Less than Container Load)"],
+          "rows": [
+            [
+              { "header": true, "text": "Qué es" },
+              { "text": "Carga completa: una carga ocupa la capacidad total (volumen o peso) del contenedor." },
+              { "text": "Carga consolidada: la mercadería de un solo cliente no alcanza a llenar el contenedor." }
+            ],
+            [
+              { "header": true, "text": "Cómo funciona" },
+              { "text": "Se carga y precinta en el depósito del exportador y viaja cerrado e intacto hasta el destino final. Para uno o varios consignatarios." },
+              { "text": "Cargas de varios exportadores se agrupan en una estación de transferencia o CFS y se desconsolidan al llegar al puerto de destino." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-6-2",
+      "number": "6.2",
+      "title": "Placas de seguridad",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Placa", "Qué acredita"],
+          "rows": [
+            [
+              { "header": true, "text": "CSC" },
+              { "text": "Que el contenedor cumple los estándares internacionales de resistencia estructural y seguridad física. Datos: país y número de aprobación, fecha de fabricación, número de serie del fabricante, peso bruto máximo, carga de apilamiento y fechas de revisión periódica (ACEP)." }
+            ],
+            [
+              { "header": true, "text": "CCC" },
+              { "text": "Que cumple las exigencias aduaneras para transportar mercancías bajo precinto aduanero: la estructura impide extraer o introducir mercancías de manera ilícita." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-6-3",
+      "number": "6.3",
+      "title": "Contenedores ISO y no ISO",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "ISO:",
+          "text": "cumplen estrictamente las normas de la ISO (International Organization for Standardization) y de instituciones como la OMI. Medidas estandarizadas (20', 40', 45') y matrícula grabada según ISO 6346, más las placas CCC y CSC."
+        },
+        {
+          "type": "definition",
+          "term": "No ISO (fuera de estándar):",
+          "text": "unidades diseñadas para necesidades de una región, industria o modo de transporte particular, que no se ajustan a las medidas ISO para la navegación marítima global. Ejemplo: unidades de 53 pies. Al tener largo o ancho fuera de norma, no encajan en las celdas estándar de los buques portacontenedores comerciales y requieren espacios mayores o transporte Ro-Ro."
+        }
+      ]
+    },
+    {
+      "id": "lt-6-4",
+      "number": "6.4",
+      "title": "Tipos de contenedores",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": ["Tipo", "Descripción"],
+          "rows": [
+            [
+              { "header": true, "text": "Dry Van / High Cube" },
+              { "text": "Caja metálica cerrada para carga seca general embalada. El High Cube ofrece más altura que uno general." }
+            ],
+            [
+              { "header": true, "text": "Flat Rack" },
+              { "text": "Estructura sin paredes laterales ni techo: plataforma base y testeros (extremos) que pueden ser abatibles. Ideal para maquinaria pesada." }
+            ],
+            [
+              { "header": true, "text": "ISO Tank" },
+              { "text": "Cisterna cilíndrica dentro de un armazón metálico ISO, para líquidos a granel o gases licuados." }
+            ],
+            [
+              { "header": true, "text": "Open Top" },
+              { "text": "Sin techo rígido. El apunte no incluye descripción; no se completó con información externa." }
+            ],
+            [
+              { "header": true, "text": "Reefer" },
+              { "text": "Refrigerado." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-6-5",
+      "number": "6.5",
+      "title": "Documentación del transporte marítimo",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            { "term": "Booking Confirmation", "text": "documento de reserva de espacio emitido por la naviera antes del embarque. Es un acuerdo operativo previo, sin valor de contrato legal formal." },
+            { "term": "Bill of Lading (B/L, conocimiento de embarque)", "text": "documento definitivo emitido tras el embarque efectivo de la carga. Cumple tres funciones jurídicas: contrato de transporte entre cargador y naviera; recibo de la mercancía; y título de propiedad negociable, que otorga el dominio de la carga y se transfiere por endoso." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-6-6",
+      "number": "6.6",
+      "title": "Sociedades de clasificación y seguridad marítima",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Son entidades técnicas independientes (privadas) que actúan como árbitros técnicos del sector. Establecen reglas técnicas de construcción, verifican su cumplimiento durante la vida útil del buque y certifican su estado técnico."
+        },
+        {
+          "type": "paragraph",
+          "text": "IACS: Asociación Internacional de Sociedades de Clasificación, fundada en 1968; reúne a las más prestigiosas. Sus miembros clasifican aproximadamente el 90% del tonelaje mercante mundial."
+        },
+        {
+          "type": "table",
+          "columns": ["Inspección", "Qué es"],
+          "rows": [
+            [
+              { "header": true, "text": "Inicial (o de emisión)" },
+              { "text": "Evaluación de planos de diseño (as built) y supervisión presencial en astillero durante la construcción." }
+            ],
+            [
+              { "header": true, "text": "Periódicas" },
+              { "text": "Revisiones programadas para mantener la clase: anuales, intermedias (2 a 3 años) y especiales cada 5 años (incluyen inspección en dique seco)." }
+            ],
+            [
+              { "header": true, "text": "Especiales / ocasionales" },
+              { "text": "Ante averías, daños o modificaciones estructurales." }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": ["", "Certificación de clase", "Certificación estatutaria"],
+          "rows": [
+            [
+              { "header": true, "text": "Qué garantiza" },
+              { "text": "Integridad estructural del casco, maquinaria de propulsión, sistemas eléctricos y del gobierno." },
+              { "text": "Cumplimiento de normas internacionales: SOLAS (seguridad de la vida humana en el mar), MARPOL (prevención de la contaminación), ISM Code (gestión de seguridad), ISPS Code (protección de buques y puertos) y líneas de carga." }
+            ],
+            [
+              { "header": true, "text": "Quién" },
+              { "text": "Sociedad de clasificación." },
+              { "text": "Delegada por las Administraciones de Bandera, actuando como Recognized Organizations (RO), por convenios OMI." }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lt-6-7",
+      "number": "6.7",
+      "title": "Marco BASC",
+      "blocks": [
+        {
+          "type": "definition",
+          "term": "BASC:",
+          "text": "Business Alliance for Secure Commerce: alianza empresarial internacional que fija estándares de seguridad para prevenir narcotráfico, contrabando y terrorismo en la cadena de suministro."
+        },
+        {
+          "type": "definition",
+          "term": "Contenedor en comodato:",
+          "text": "la naviera lo entrega bajo contrato de arrendamiento o comodato; el usuario asume la obligación legal de restituirlo en condiciones aptas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Puntos críticos de inspección física (lista de chequeo): I) puertas y mecanismos de cierre, II) piso (interior y exterior), III) techo y costados, IV) contenedores refrigerados (reefer)."
+        }
+      ]
+    }
+  ]
+}

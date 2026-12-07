@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-1",
+  "cards": [
+    {
+      "id": "fm-1-1-01",
+      "sectionId": "fm-1-1",
+      "question": "¿Cuál es la definición de marketing de la cátedra?",
+      "answer": "Es el modo de concebir e implementar la relación de intercambio, para que sea satisfactoria a las partes y a la sociedad, mediante el desarrollo, valoración, distribución y promoción, por una de las partes, de los bienes, servicios o ideas que la otra necesita."
+    },
+    {
+      "id": "fm-1-1-02",
+      "sectionId": "fm-1-1",
+      "question": "¿Qué significa el marketing como filosofía, como técnica, como actividad y como disciplina?",
+      "answer": "Como filosofía es una actitud: concebir el intercambio partiendo de las necesidades y deseos del consumidor. Como técnica es el modo de ejecutar el intercambio: identificar, crear, desarrollar y servir a la demanda. Como actividad es gestión: análisis de situación, estrategias, ejecución y control. Como disciplina es joven, académica y profesional, y se aplica también a entidades sin fines de lucro."
+    },
+    {
+      "id": "fm-1-2-01",
+      "sectionId": "fm-1-2",
+      "question": "¿Qué es un producto y qué diferencia hay entre bien, servicio e idea?",
+      "answer": "Producto es todo bien, servicio o idea con valor capaz de satisfacer una necesidad. El bien es tangible. El servicio son esfuerzos humanos o mecánicos sobre personas, animales u objetos; es intangible y perecedero. La idea es un concepto, opinión, imagen o cuestión, también intangible."
+    },
+    {
+      "id": "fm-1-2-02",
+      "sectionId": "fm-1-2",
+      "question": "Distinga necesidad, deseo y demanda.",
+      "answer": "La necesidad es una sensación de carencia común a todos. El deseo es la forma de expresar cómo satisfacerla, según rasgos personales, culturales, sociales, ambientales y estímulos de marketing. La demanda es el deseo expreso condicionado por los recursos (poder de compra) y por el marketing."
+    },
+    {
+      "id": "fm-1-2-03",
+      "sectionId": "fm-1-2",
+      "question": "¿Cómo se calculan el valor y la satisfacción?",
+      "answer": "El valor es el cociente entre los beneficios (funcionales y emocionales) y los costos (dinero, tiempo, energía y costos psíquicos). La satisfacción es la diferencia entre las percepciones y las expectativas."
+    },
+    {
+      "id": "fm-1-2-04",
+      "sectionId": "fm-1-2",
+      "question": "¿Qué es el intercambio y qué cinco condiciones debe cumplir?",
+      "answer": "Es obtener algo valioso ofreciendo algo a cambio; crea valor. Debe haber al menos dos partes; cada una debe tener algo de valor; cada una debe poder comunicar y entregar; cada una debe ser libre de aceptar o rechazar; y cada una debe considerar apropiado tratar con la otra."
+    },
+    {
+      "id": "fm-1-2-05",
+      "sectionId": "fm-1-2",
+      "question": "¿Qué tipos de transacción existen y qué es el marketing de relaciones?",
+      "answer": "La transacción es el acuerdo del intercambio: monetaria entre dos partes, no monetaria entre dos partes o entre múltiples partes. El marketing de relaciones busca vínculos estables para lograr lealtad y rentabilidad, y se apoya en el CRM."
+    },
+    {
+      "id": "fm-1-2-06",
+      "sectionId": "fm-1-2",
+      "question": "¿Cuáles son los cinco niveles de Maslow y las cinco utilidades del marketing?",
+      "answer": "Maslow: necesidades fisiológicas, de seguridad, sociales, de estima y de autorrealización. Utilidades: de forma (diseño), de lugar (distribución), de tiempo (disponibilidad), de posesión (venta y entrega) y de información (comunicación)."
+    },
+    {
+      "id": "fm-1-3-01",
+      "sectionId": "fm-1-3",
+      "question": "¿Cuáles son las principales críticas al marketing y qué confusión suele estar detrás?",
+      "answer": "Se dice que el marketing crea necesidades y manipula, y a menudo se lo confunde con vender. La publicidad es lo más criticado, y suelen molestarse más quienes no son usuarios potenciales."
+    },
+    {
+      "id": "fm-1-4-01",
+      "sectionId": "fm-1-4",
+      "question": "¿Qué relación establece el apunte entre competencia y aplicación del marketing, y qué orientación corresponde a cada grado?",
+      "answer": "Cuanto mayor es el grado de competencia, mayor es la posibilidad de aplicación del marketing. Con competencia nula o mínima (D > O) predomina la orientación a la producción: producir y distribuir, porque todo lo producido se vende. Con competencia creciente (D y O más equilibradas), la orientación al producto: calidad, porque si es bueno se demanda sin promoción. Con competencia fuerte (O > D) aparecen la orientación a las ventas —promoción para vender lo producido— y la orientación al marketing —identificar y satisfacer necesidades obteniendo beneficio—. Con foco en la cuota de cliente (O > D), la orientación a la relación personalizada."
+    },
+    {
+      "id": "fm-1-4-02",
+      "sectionId": "fm-1-4",
+      "question": "¿Qué es la miopía del marketing según Levitt?",
+      "answer": "Es centrarse en el producto y no en la necesidad que satisface."
+    },
+    {
+      "id": "fm-1-5-01",
+      "sectionId": "fm-1-5",
+      "question": "¿Cómo se agrupan los enfoques del marketing según sean económicos o no económicos y interactivos o no interactivos?",
+      "answer": "Económicos no interactivos: del producto, funcional (actividades) y regional (dónde se compra). Económicos interactivos: institucionalista (instituciones comerciales), funcionalista (intercambio y heterogeneidad) y decisionista o gerencial (decisiones y modelos normativos). No económicos no interactivos: del comportamiento del consumidor y activista (crítico, a favor del consumidor). No económicos interactivos: macromarketing (impacto marketing-sociedad), dinámica organizativa, sistemas (el todo supera la suma) e intercambio social."
+    },
+    {
+      "id": "fm-1-5-02",
+      "sectionId": "fm-1-5",
+      "question": "¿Cómo se amplió el alcance del marketing desde los años 60 y qué criterios lo clasifican?",
+      "answer": "Desde los años 60 se amplió a organizaciones no empresariales y a la dimensión social (marketing social y sostenible). Los criterios de clasificación son micro/macro, positivo (describe)/normativo y con/sin fines de lucro."
+    },
+    {
+      "id": "fm-1-6-01",
+      "sectionId": "fm-1-6",
+      "question": "¿Qué es la función comercial y qué exige el éxito competitivo?",
+      "answer": "La función comercial realiza el intercambio empresa-mercado: identifica necesidades, informa para adaptar la producción y comunica la oferta. El éxito competitivo exige crear y mantener clientes, dar lo que el mercado desea, lograr ingresos mayores que los costos, definir objetivos y estrategias y contar con un sistema de control."
+    },
+    {
+      "id": "fm-1-6-02",
+      "sectionId": "fm-1-6",
+      "question": "¿Qué es el sistema comercial y qué variables son controlables y no controlables?",
+      "answer": "El sistema comercial es el conjunto de elementos y variables interrelacionados en el que se desarrolla la función comercial. Son controlables las variables del marketing mix; no controlables, el entorno, la competencia, los proveedores y el mercado. Los elementos de análisis son mercado y entorno (potencial, límites y mercado objetivo); competencia, intermediarios, proveedores e instituciones; demanda; segmentación; consumidor; y sistema de información."
+    },
+    {
+      "id": "fm-1-7-01",
+      "sectionId": "fm-1-7",
+      "question": "¿Cuáles son las 4P del marketing mix y cuál es el proceso de marketing?",
+      "answer": "Las 4P son Producto, Precio, Plaza y Promoción. El proceso de marketing consiste en analizar oportunidades, investigar y elegir mercados meta, diseñar estrategias, planear programas y organizar, implementar y controlar."
+    },
+    {
+      "id": "fm-1-7-02",
+      "sectionId": "fm-1-7",
+      "question": "¿Qué distingue lo estratégico de lo táctico en marketing?",
+      "answer": "Lo estratégico responde “qué hacer” y comprende segmentación, diferenciación y posicionamiento; por ejemplo, apuntar a jóvenes deportistas con imagen de “rendimiento”. Lo táctico u operativo responde “cómo hacerlo” y comprende las 4P, es decir, acciones y operaciones; por ejemplo, zapatilla, precio, tiendas y campaña."
+    },
+    {
+      "id": "fm-1-8-01",
+      "sectionId": "fm-1-8",
+      "question": "¿Qué es el marketing industrial y qué determina que un mismo bien sea industrial o de consumo?",
+      "answer": "El marketing industrial (B2B) comprende intercambios de bienes y servicios para organizaciones; se distingue por el mercado y el producto. Un mismo bien es industrial o de consumo según quién lo compra y para qué."
+    },
+    {
+      "id": "fm-1-8-02",
+      "sectionId": "fm-1-8",
+      "question": "¿Qué enfoques, razones y obstáculos presenta el marketing internacional?",
+      "answer": "Está impulsado por la globalización, los tratados y las comunicaciones. Sus enfoques son internacional (extensión del nacional), multinacional (adaptación por país) y global (integración). Razones: dificultades locales, oportunidades, economías de escala, exportar tecnología, alargar el ciclo de vida, imagen, ventajas fiscales y bloques. Obstáculos: aranceles y diferencias culturales, políticas y económicas."
+    },
+    {
+      "id": "fm-1-8-03",
+      "sectionId": "fm-1-8",
+      "question": "Distinga marketing social, responsabilidad social y marketing con causa.",
+      "answer": "El marketing social (Kotler) son programas para promover ideas o conductas beneficiosas; busca informar, estimular acciones, cambiar conductas nocivas y modificar valores, y se combina con cambio legal, económico, tecnológico e informativo. No es lo mismo que responsabilidad social, que es la ética de cualquier organización, ni que marketing con causa, donde una empresa lucrativa apoya una causa para mejorar imagen y ventas y exige coherencia."
+    },
+    {
+      "id": "fm-1-8-04",
+      "sectionId": "fm-1-8",
+      "question": "¿Qué caracteriza al marketing político y en qué se diferencia del electoral?",
+      "answer": "El marketing político es continuo; el electoral es puntual y de corto plazo. Su producto son las ideologías, programas y líderes, y se intercambian votos. Sus pasos son analizar electorado y rivales, fijar objetivos, definir estrategias y tácticas, hacer la campaña y controlar."
+    },
+    {
+      "id": "fm-1-8-05",
+      "sectionId": "fm-1-8",
+      "question": "¿Qué diferencia hay entre macromarketing y micromarketing?",
+      "answer": "El macromarketing es el marketing en sentido amplio y su impacto social; el micromarketing son las acciones de una empresa para beneficio propio."
+    }
+  ]
+}

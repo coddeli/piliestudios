@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-4",
+  "cards": [
+    {
+      "id": "lt-4-1-01",
+      "sectionId": "lt-4-1",
+      "question": "¿Qué seis elementos componen el ecosistema de transporte y qué define cada uno?",
+      "answer": "Nodos: tecnologías de transporte. Redes: sistema de ubicaciones enlazadas (nodos). Infraestructura: rutas, canales, terminales y puertos. Flujos: movimiento dinámico de personas, cargas e información. Patrón de hinterland: define el área de influencia del puerto. Patrón jerárquico: estructura de la cadena de suministro."
+    },
+    {
+      "id": "lt-4-2-01",
+      "sectionId": "lt-4-2",
+      "question": "¿Cómo define el apunte la logística y cómo define la logística internacional?",
+      "answer": "La logística es la parte del proceso de la cadena de suministro que planea, lleva a cabo y controla el flujo y almacenamiento eficiente y efectivo de bienes, servicios e información, desde el punto de origen hasta el de consumo, para satisfacer a los clientes. La logística internacional es la aplicación práctica del arte de arbitrar flujos y modos a través de infraestructuras globales para superar fricciones territoriales, con un patrón jerárquico que exige optimizar tiempo y costos frente a las presiones ambientales."
+    },
+    {
+      "id": "lt-4-3-01",
+      "sectionId": "lt-4-3",
+      "question": "Distinga SCM, cadena de abastecimiento y cadena de suministro.",
+      "answer": "El SCM planifica, controla e implementa el flujo y almacenamiento de bienes, servicios e información desde el origen hasta el consumo. La cadena de abastecimiento es la coordinación sistemática desde el proveedor del proveedor hasta el cliente del cliente. La cadena de suministro es el conjunto de empresas integradas que buscan colocar los productos correctos, en las cantidades exactas, en el lugar, tiempo y forma; es dinámica porque implica flujo constante de información, producción y fondos entre etapas para satisfacer al cliente y generar ganancia."
+    },
+    {
+      "id": "lt-4-3-02",
+      "sectionId": "lt-4-3",
+      "question": "¿Cuál es el objetivo del SCM en términos de tiempo?",
+      "answer": "Comprimir el tiempo total para eliminar los retrasos que suman costo sin aportar valor al cliente."
+    },
+    {
+      "id": "lt-4-4-01",
+      "sectionId": "lt-4-4",
+      "question": "¿Qué es el Sistema de Información Logístico (SIL) y cuáles son sus cuatro componentes?",
+      "answer": "Es el sistema de información de la logística. Sus cuatro componentes son: I) proceso de pedidos, II) sistema de análisis, III) soporte de decisiones y IV) informes y salidas."
+    },
+    {
+      "id": "lt-4-4-02",
+      "sectionId": "lt-4-4",
+      "question": "¿Qué gestiona cada uno de los tres macroprocesos SRM, ISCM y CRM?",
+      "answer": "SRM (Supply Relationship Management) gestiona integralmente a los proveedores y la colaboración con ellos: negociación integral, entorno colaborativo y mitigación de riesgos. ISCM (Internal Supply Chain Management) gestiona la cadena interna y orquesta los procesos: planificación estratégica, estrategia de operaciones, planificación de demanda y monitoreo y control. CRM (Customer Relationship Management) gestiona la vinculación y satisfacción del cliente final: valor individual, sistemas de información y control de pedidos."
+    },
+    {
+      "id": "lt-4-5-01",
+      "sectionId": "lt-4-5",
+      "question": "¿Cuál es la diferencia entre transporte multimodal e intermodal?",
+      "answer": "En el multimodal hay varios modos coordinados por un único operador logístico en busca de eficiencia. En el intermodal se usan más de un modo, pero uno es el principal y el resto son accesorios."
+    },
+    {
+      "id": "lt-4-6-01",
+      "sectionId": "lt-4-6",
+      "question": "Distinga integración vertical e integración horizontal.",
+      "answer": "La integración vertical ocurre cuando una empresa toma el control de diferentes etapas consecutivas de la misma cadena de suministro. La horizontal ocurre cuando una empresa se expande adquiriendo, fusionándose o aliándose con competidores que operan en su mismo nivel o eslabón de la cadena."
+    },
+    {
+      "id": "lt-4-7-01",
+      "sectionId": "lt-4-7",
+      "question": "¿Qué incoterms multimodales menciona el apunte y qué obligación principal asume el vendedor en cada uno?",
+      "answer": "FCA: entrega al transportista designado por el comprador. CPT: paga el transporte hasta destino, pero el riesgo se transfiere en origen. CIP: igual que CPT, pero además paga el seguro. DAP: asume transporte y riesgo hasta el lugar de destino, sin descargar. DPU: entrega y descarga en destino, con máximo control logístico. DDP: entrega con aduanas de importación pagadas, con máxima obligación para el vendedor."
+    },
+    {
+      "id": "lt-4-7-02",
+      "sectionId": "lt-4-7",
+      "question": "¿Qué diferencia hay entre CFR y CIF, y en qué momento se transfiere el riesgo?",
+      "answer": "En CFR el vendedor entrega la mercadería a bordo del buque en origen y paga el flete hasta destino; el riesgo pasa al comprador apenas la carga toca el barco en el puerto de origen. CIF es idéntico a CFR, pero el vendedor además contrata y paga el seguro marítimo."
+    },
+    {
+      "id": "lt-4-7-03",
+      "sectionId": "lt-4-7",
+      "question": "¿Qué distingue a DAP, DPU y DDP en cuanto a descarga y aduana?",
+      "answer": "DAP: el vendedor asume transporte y riesgo hasta el lugar de destino, sin descargar. DPU: el vendedor entrega y descarga en destino, con máximo control logístico. DDP: el vendedor entrega con las aduanas de importación pagadas, lo que representa la máxima obligación para el vendedor."
+    },
+    {
+      "id": "lt-4-8-01",
+      "sectionId": "lt-4-8",
+      "question": "¿Cómo se clasifican la carga general y la carga a granel?",
+      "answer": "La carga general son productos en cantidades pequeñas o artículos individuales; puede ser convencional (paquetes, sacos, tambores) o unitarizada (pallets y contenedores). La carga a granel va sin embalaje y en grandes volúmenes; puede ser granel sólido (cereales, minerales) o granel líquido (petróleo, químicos, gases)."
+    },
+    {
+      "id": "lt-4-8-02",
+      "sectionId": "lt-4-8",
+      "question": "¿Qué hacen los armadores y navieras, los agentes de carga y los puertos y terminales?",
+      "answer": "Los armadores y navieras son propietarios de los buques; operan directamente o alquilan y controlan los depósitos de contenedores vacíos. Los agentes de carga (freight forwarders) son intermediarios que resuelven problemas logísticos, emiten documentos y coordinan trámites. Los puertos y terminales proveen amarres, muelles y servicios de estiba."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "unitId": "unit-8",
+  "sections": {
+    "fm-8-1": {
+      "open": [
+        {
+          "id": "fm-p-8-1-o1",
+          "question": "Explique qué utilidades crea la distribución y enumere sus cuatro grandes actividades.",
+          "reference": "La distribución conecta producción y consumo y crea utilidad de tiempo, lugar y posesión; además implica información, promoción y presentación en el punto de venta. Sus actividades son: diseño y selección del canal; localización y dimensión de los puntos de venta; logística o distribución física (transporte, almacenamiento, pedidos, existencias, embalaje y entrega); y dirección de las relaciones internas del canal (cooperación, armonía y conflictos)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-8-1-m1",
+          "question": "¿Cuál de las siguientes es una actividad de la logística o distribución física?",
+          "options": [
+            "La selección del segmento de mercado.",
+            "La fijación del precio de venta.",
+            "El almacenamiento y el transporte.",
+            "El diseño de la campaña publicitaria."
+          ],
+          "correctIndex": 2,
+          "explanation": "La logística o distribución física comprende transporte, almacenamiento, pedidos, existencias, embalaje y entrega. Precio, publicidad y segmentación pertenecen a otras áreas del marketing."
+        }
+      ]
+    },
+    "fm-8-2": {
+      "open": [
+        {
+          "id": "fm-p-8-2-o1",
+          "question": "Distinga intermediarios comerciales de agentes y explique cómo los intermediarios reducen el número de transacciones y qué otras funciones cumplen.",
+          "reference": "Los intermediarios comerciales (mayoristas y minoristas) compran, adquieren la propiedad y revenden. Los agentes buscan clientes y negocian en nombre del productor sin asumir la propiedad. Los intermediarios reducen transacciones porque concentran la oferta y la demanda en menos contactos. Además adecuan oferta y demanda, crean surtido, mueven el producto, realizan actividades de marketing o merchandising, transmiten la propiedad, financian, prestan servicios adicionales y asumen riesgos."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-8-2-m1",
+          "question": "¿Qué diferencia principal existe entre un agente y un intermediario comercial?",
+          "options": [
+            "El intermediario comercial no busca clientes.",
+            "El intermediario comercial nunca revende.",
+            "El agente siempre vende al consumidor final.",
+            "El agente no asume la propiedad de la mercancía."
+          ],
+          "correctIndex": 3,
+          "explanation": "El agente negocia en nombre del productor sin asumir la propiedad; el intermediario comercial compra, adquiere la propiedad y revende."
+        }
+      ]
+    },
+    "fm-8-3": {
+      "open": [
+        {
+          "id": "fm-p-8-3-o1",
+          "question": "Elija la cobertura adecuada para un producto de conveniencia y para uno de prestigio, y justifique. Luego distinga canal directo, corto y largo.",
+          "reference": "Para un producto de conveniencia conviene la cobertura intensiva: la mayor cantidad de puntos posible, por su frecuencia y baja implicación. Para uno de prestigio conviene la exclusiva: un solo punto por territorio, con el minorista sin vender competencia, exclusividad del fabricante y mucho control; es adecuada para imagen de marca y mucho esfuerzo de venta y servicio técnico. La selectiva usa pocos puntos elegidos por volumen, imagen o servicios y es adecuada para compra esporádica. El canal directo no tiene intermediarios; el corto tiene uno; el largo tiene como mínimo fabricante, mayorista, minorista y consumidor."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-8-3-m1",
+          "question": "¿Qué cobertura se caracteriza por un solo punto por territorio y por la exclusividad del minorista?",
+          "options": [
+            "La cobertura exclusiva.",
+            "La cobertura selectiva.",
+            "La cobertura intensiva.",
+            "La venta directa."
+          ],
+          "correctIndex": 0,
+          "explanation": "La cobertura exclusiva usa un solo punto por territorio; el minorista no vende competencia y el fabricante garantiza exclusividad. La selectiva usa pocos puntos y la intensiva la mayor cantidad posible."
+        }
+      ]
+    },
+    "fm-8-4": {
+      "open": [
+        {
+          "id": "fm-p-8-4-o1",
+          "question": "Distinga las estrategias push y pull. Luego explique qué factores del mercado y del producto condicionan la elección del canal y cómo difieren los costos de la venta directa frente a los intermediarios.",
+          "reference": "Push incentiva al canal para que promueva el producto y requiere distribuidores capacitados. Pull promueve directamente al consumidor, exige menos al canal y más promoción del fabricante. En el mercado condicionan la cantidad, la dispersión y la frecuencia de compra. En el producto condicionan el precio (caro, directa o exclusiva), la estacionalidad, la rotación, la configuración y complejidad, la moda y novedad, los servicios posventa y prestigio, y la gama. La venta directa tiene costos fijos altos; los intermediarios generan más costos variables."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-8-4-m1",
+          "question": "¿Qué estrategia promueve directamente al consumidor y exige más promoción del fabricante?",
+          "options": [
+            "La estrategia push.",
+            "La integración vertical.",
+            "La cobertura exclusiva.",
+            "La estrategia pull."
+          ],
+          "correctIndex": 3,
+          "explanation": "Pull atrae al consumidor con promoción del fabricante. Push incentiva al canal para que promueva el producto."
+        }
+      ]
+    },
+    "fm-8-5": {
+      "open": [
+        {
+          "id": "fm-p-8-5-o1",
+          "question": "Distinga conflicto vertical de horizontal y enumere las causas del conflicto. Luego defina poder en el canal y sus bases.",
+          "reference": "El conflicto vertical es entre miembros de distintos niveles; el horizontal, entre miembros del mismo nivel. Sus causas son objetivos contrapuestos, perjuicios, falta de colaboración y estímulos. El poder es la capacidad de controlar las variables de decisión de marketing de otro miembro de otro nivel. Sus bases son coercitivo (amenaza de perjuicio económico); no coercitivo de recompensa (beneficio o compensación económica); experto (experiencia y conocimiento); de referencia (liderazgo y prestigio); legítimo (autoridad otorgada por contrato o acuerdo); y de persuasión (convencer a otros de una idea)."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-8-5-m1",
+          "question": "¿Qué base de poder consiste en la amenaza de un perjuicio económico?",
+          "options": [
+            "El poder experto.",
+            "El poder coercitivo.",
+            "El poder legítimo.",
+            "El poder de referencia."
+          ],
+          "correctIndex": 1,
+          "explanation": "El poder coercitivo se basa en la amenaza de perjuicio económico. El experto se basa en conocimiento, el de referencia en prestigio y el legítimo en autoridad otorgada."
+        }
+      ]
+    },
+    "fm-8-6": {
+      "open": [
+        {
+          "id": "fm-p-8-6-o1",
+          "question": "Distinga integración vertical de horizontal y mayorista de minorista. ¿Qué utilidades crea el mayorista?",
+          "reference": "La integración vertical reúne a dos o más miembros de distinto nivel, dirigidos por uno de ellos, y se da entre empresas no competidoras. La horizontal se da entre empresas competidoras del mismo nivel. El mayorista vende a minoristas, a otros mayoristas o a fabricantes, no al consumidor final; actúa como agente de venta del proveedor y de compra del cliente, y crea utilidad de tiempo, lugar y posesión. El minorista vende al consumidor final, es el último eslabón y el contacto con el mercado, y puede potenciar o alterar las acciones del fabricante."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-8-6-m1",
+          "question": "¿A quién vende el mayorista?",
+          "options": [
+            "A minoristas, otros mayoristas o fabricantes, no al consumidor final.",
+            "Solamente al consumidor final.",
+            "Solamente a organismos públicos.",
+            "Solamente a otros minoristas, nunca a fabricantes."
+          ],
+          "correctIndex": 0,
+          "explanation": "El mayorista vende a minoristas, a otros mayoristas o a fabricantes, no al consumidor final. El minorista es quien vende al consumidor final."
+        }
+      ]
+    },
+    "fm-8-7": {
+      "open": [
+        {
+          "id": "fm-p-8-7-o1",
+          "question": "Explique qué es una franquicia y qué obligaciones asume el franquiciado. Luego indique para qué tipo de productos es útil el comercio electrónico y cuándo se desarrolla menos.",
+          "reference": "La franquicia es un contrato de servicios, bienes y cesión de marca; el franquiciado paga una cuota inicial y un porcentaje de los ingresos y cumple las condiciones. El comercio electrónico es útil para productos digitalizables, estandarizados e intangibles: reduce la dependencia de distribuidores, baja costos y amplía alcance y comodidad. Se desarrolla menos cuando el producto requiere prueba o inspección visual."
+        }
+      ],
+      "multipleChoice": [
+        {
+          "id": "fm-p-8-7-m1",
+          "question": "¿En qué caso se desarrolla menos el comercio electrónico?",
+          "options": [
+            "Cuando el producto requiere prueba o inspección visual.",
+            "Cuando el producto es digitalizable.",
+            "Cuando el producto es estandarizado.",
+            "Cuando el producto es intangible."
+          ],
+          "correctIndex": 0,
+          "explanation": "El comercio electrónico se desarrolla menos cuando el producto requiere prueba o inspección visual. Es más útil para productos digitalizables, estandarizados e intangibles."
+        }
+      ]
+    }
+  }
+}
