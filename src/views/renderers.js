@@ -185,33 +185,6 @@ function renderExam() {
   return renderExamConfiguration();
 }
 
-function updateExamQuestionLimit(form) {
-  const formData = new FormData(form);
-  const available = getEligibleExamQuestions(examBank, formData.getAll("unitIds"), formData.getAll("types")).length;
-  const countInput = form.querySelector('[name="questionCount"]');
-  const submitButton = form.querySelector('[type="submit"]');
-  const availability = form.querySelector("[data-exam-availability]");
-  countInput.max = String(available);
-  if (available && Number(countInput.value) > available) countInput.value = String(available);
-  if (!available) countInput.value = "1";
-  submitButton.disabled = available === 0;
-  availability.textContent = `${available} preguntas verificadas disponibles con esta selección.`;
-}
-
-function completeActiveExam() {
-  const currentProgress = subjectState();
-  if (!currentProgress.activeExam) return;
-  const answered = countExamAnswers(currentProgress.activeExam, examBank);
-  const unanswered = currentProgress.activeExam.questionIds.length - answered;
-  if (unanswered && !window.confirm(`Quedan ${unanswered} preguntas sin responder. Se contarán como incorrectas o pendientes de autoevaluar. ¿Finalizar igualmente?`)) return;
-  const result = finishExam(currentProgress.activeExam, examBank);
-  currentProgress.examHistory = [result, ...currentProgress.examHistory];
-  currentProgress.activeExam = null;
-  selectedExamResultId = result.id;
-  persist();
-  renderPage();
-}
-
 function renderFavoriteToggle(cardId) {
   const favorite = subjectState().favoriteCards.includes(cardId);
   const label = favorite ? "Quitar de favoritas" : "Agregar a favoritas";
