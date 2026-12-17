@@ -283,6 +283,19 @@ test("una versión de esquema no admitida produce un error de validación", asyn
   });
 });
 
+test("rechaza identificadores de materia que no son seguros para templates", async () => {
+  const files = realContentFiles();
+  const catalog = JSON.parse(files.get("content/catalog.json"));
+  catalog.subjects[0].id = 'administracion" onmouseover="alert(1)';
+  files.set("content/catalog.json", catalog);
+  const { promise } = load(files);
+  await assert.rejects(promise, (error) => {
+    assert.ok(error instanceof ContentValidationError);
+    assert.match(error.message, /identificador local válido/);
+    return true;
+  });
+});
+
 test("la versión de esquema se valida también dentro de una unidad", async () => {
   const files = realContentFiles();
   const unit = JSON.parse(files.get("content/administracion/units/unit-3.json"));

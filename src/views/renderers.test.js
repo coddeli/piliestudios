@@ -214,3 +214,39 @@ test("la fuente mostrada cambia con la materia y usa un texto genérico si falta
   assert.match(withoutSource, /Material fuente: resúmenes de Otra materia\./);
   assert.doesNotMatch(withoutSource, /Resumen_Administracion/);
 });
+
+test("escapa identificadores y numeración de contenido al construir templates", () => {
+  const { context, units } = buildContext();
+  const unit = units[0];
+  const section = unit.sections[0];
+  unit.id = 'unit-1" onmouseover="alert(1)';
+  unit.number = '<img src=x onerror=alert(1)>';
+  unit.title = '<img src=x onerror=alert(1)>';
+  section.id = 'section-1" onmouseover="alert(1)';
+  section.number = '<svg onload=alert(1)>';
+  section.title = '<svg onload=alert(1)>';
+  context.selectedSection = section.id;
+
+  const content = createViewRenderers(context).renderContent();
+
+  assert.doesNotMatch(content, /<img|<svg|data-toggle-section="[^"]*" onmouseover=/);
+  assert.match(content, /data-toggle-section="section-1&quot; onmouseover=&quot;alert\(1\)"/);
+  assert.match(content, /&lt;img src=x onerror=alert\(1\)&gt;/);
+  assert.match(content, /&lt;svg onload=alert\(1\)&gt;/);
+});
+
+test("escapa texto y atributos de flashcards en la vista de repaso", () => {
+  const { context, allCards } = buildContext();
+  const card = allCards[0];
+  card.id = 'card-1" onmouseover="alert(1)';
+  card.question = '<img src=x onerror=alert(1)>';
+  card.answer = '<svg onload=alert(1)>';
+  context.currentCardId = card.id;
+
+  const flashcards = createViewRenderers(context).renderFlashcards();
+
+  assert.doesNotMatch(flashcards, /<img|<svg|data-toggle-favorite="[^"]*" onmouseover=/);
+  assert.match(flashcards, /data-toggle-favorite="card-1&quot; onmouseover=&quot;alert\(1\)"/);
+  assert.match(flashcards, /&lt;img src=x onerror=alert\(1\)&gt;/);
+  assert.match(flashcards, /&lt;svg onload=alert\(1\)&gt;/);
+});

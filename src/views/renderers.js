@@ -92,10 +92,10 @@ function renderDashboard() {
         const status = progress.units[index];
         const firstIncomplete = unit.sections.find((section) => !currentProgress.completedSections.includes(section.id));
         const nextSection = firstIncomplete || unit.sections[0];
-        return `<article class="unit-card"><div class="unit-card-top"><span class="unit-number">${unit.number}</span><span class="status-pill">${status.status}</span></div><h3>${escapeHTML(unit.title)}</h3><p>${escapeHTML(unit.description)}</p><div class="progress-track" aria-label="${status.completed} de ${status.total} apartados"><div class="progress-value" style="width:${Math.round(status.completed / status.total * 100)}%"></div></div><div class="unit-card-footer"><span>${status.completed}/${status.total} apartados</span><button class="text-button" data-open-section="${nextSection.id}">Estudiar →</button></div></article>`;
+        return `<article class="unit-card"><div class="unit-card-top"><span class="unit-number">${escapeHTML(unit.number)}</span><span class="status-pill">${status.status}</span></div><h3>${escapeHTML(unit.title)}</h3><p>${escapeHTML(unit.description)}</p><div class="progress-track" aria-label="${status.completed} de ${status.total} apartados"><div class="progress-value" style="width:${Math.round(status.completed / status.total * 100)}%"></div></div><div class="unit-card-footer"><span>${status.completed}/${status.total} apartados</span><button class="text-button" data-open-section="${escapeHTML(nextSection.id)}">Estudiar →</button></div></article>`;
       }).join("")}</div>
     </section>
-    <section class="panel" style="margin-top:22px"><div class="panel-heading"><div><p class="eyebrow">Continuar</p><h2 class="panel-title">${escapeHTML(current.section.number)} · ${escapeHTML(current.section.title)}</h2><p class="panel-subtitle">${escapeHTML(current.unit.number)} · Último apartado visitado</p></div><button class="button" data-open-section="${current.section.id}">Continuar leyendo →</button></div></section>
+    <section class="panel" style="margin-top:22px"><div class="panel-heading"><div><p class="eyebrow">Continuar</p><h2 class="panel-title">${escapeHTML(current.section.number)} · ${escapeHTML(current.section.title)}</h2><p class="panel-subtitle">${escapeHTML(current.unit.number)} · Último apartado visitado</p></div><button class="button" data-open-section="${escapeHTML(current.section.id)}">Continuar leyendo →</button></div></section>
     <section class="grid grid-2" style="margin-top:18px"><button class="panel" data-view="pomodoro" style="text-align:left"><span class="eyebrow">Concentración</span><h2 class="panel-title" style="margin-top:8px">Iniciar Pomodoro</h2><p class="panel-subtitle">Ciclos configurables de concentración y descanso.</p></button><button class="panel" data-view="settings" style="text-align:left"><span class="eyebrow">Preferencias</span><h2 class="panel-title" style="margin-top:8px">Configurar tu espacio</h2><p class="panel-subtitle">Duración de sesiones, tamaño de lectura y datos locales.</p></button></section>
   </div>`;
 }
@@ -109,7 +109,7 @@ function renderExamConfiguration() {
     <p class="eyebrow">Evaluación personal</p><h1 class="page-heading">Simulacro de examen</h1>
     <p class="page-intro">Elegí unidades, cantidad y tipos de pregunta. Las respuestas y explicaciones se muestran al finalizar; las preguntas abiertas se comparan y autoevalúan, sin corrección automática.</p>
     <form id="exam-config" class="panel exam-config" style="margin-top:24px">
-      <fieldset class="exam-fieldset"><legend>Unidades</legend><div class="exam-check-grid">${units.map((unit) => `<label class="exam-check"><input type="checkbox" name="unitIds" value="${unit.id}" checked><span><strong>${escapeHTML(unit.number)}</strong>${escapeHTML(unit.title)}</span></label>`).join("")}</div></fieldset>
+      <fieldset class="exam-fieldset"><legend>Unidades</legend><div class="exam-check-grid">${units.map((unit) => `<label class="exam-check"><input type="checkbox" name="unitIds" value="${escapeHTML(unit.id)}" checked><span><strong>${escapeHTML(unit.number)}</strong>${escapeHTML(unit.title)}</span></label>`).join("")}</div></fieldset>
       <fieldset class="exam-fieldset"><legend>Tipos de pregunta</legend><div class="exam-check-grid exam-type-grid">
         <label class="exam-check"><input type="checkbox" name="types" value="multipleChoice" checked><span><strong>Multiple choice</strong>Corrección objetiva con explicación.</span></label>
         <label class="exam-check"><input type="checkbox" name="types" value="open" checked><span><strong>Desarrollo</strong>Compará tu respuesta con la referencia.</span></label>
@@ -137,8 +137,8 @@ function renderActiveExam(exam) {
   const index = exam.currentIndex;
   const answered = countExamAnswers(exam, examBank);
   const prompt = question.type === "multipleChoice"
-    ? `<div class="exam-options" role="group" aria-label="Opciones de respuesta">${question.options.map((option, optionIndex) => `<button class="exam-option ${answer?.selectedIndex === optionIndex ? "is-selected" : ""}" type="button" data-exam-choice="${question.id}" data-option="${optionIndex}" aria-pressed="${answer?.selectedIndex === optionIndex}">${escapeHTML(option)}</button>`).join("")}</div>`
-    : `<label class="field exam-answer-field"><span>Tu respuesta</span><textarea class="practice-textarea" data-exam-open-answer="${question.id}" rows="6" placeholder="Escribí tu respuesta con tus palabras…">${escapeHTML(answer?.text || "")}</textarea></label>`;
+    ? `<div class="exam-options" role="group" aria-label="Opciones de respuesta">${question.options.map((option, optionIndex) => `<button class="exam-option ${answer?.selectedIndex === optionIndex ? "is-selected" : ""}" type="button" data-exam-choice="${escapeHTML(question.id)}" data-option="${optionIndex}" aria-pressed="${answer?.selectedIndex === optionIndex}">${escapeHTML(option)}</button>`).join("")}</div>`
+    : `<label class="field exam-answer-field"><span>Tu respuesta</span><textarea class="practice-textarea" data-exam-open-answer="${escapeHTML(question.id)}" rows="6" placeholder="Escribí tu respuesta con tus palabras…">${escapeHTML(answer?.text || "")}</textarea></label>`;
   return `<div class="content-wrap">
     <p class="eyebrow">Simulacro en curso · ${answered} de ${exam.questionIds.length} respondidas</p><h1 class="page-heading">Pregunta ${index + 1} de ${exam.questionIds.length}</h1>
     <div class="progress-track exam-progress" role="progressbar" aria-label="Avance del simulacro" aria-valuenow="${index + 1}" aria-valuemin="1" aria-valuemax="${exam.questionIds.length}"><div class="progress-value" style="width:${((index + 1) / exam.questionIds.length) * 100}%"></div></div>
@@ -160,7 +160,7 @@ function renderExamResult(exam) {
       <div class="panel stat-panel"><span class="stat-label">Duración</span><strong class="stat-number">${Math.floor(exam.elapsedMs / 60_000)}<span style="font:400 16px 'DM Sans',sans-serif;color:var(--text-secondary)"> min</span></strong><span class="stat-label">Tiempo transcurrido en este intento</span></div>
     </section>
     <section class="panel" style="margin-top:18px"><h2 class="panel-title">Resultado por unidad</h2><div class="unit-results">${units.filter((unit) => exam.byUnit[unit.id]).map((unit) => { const result = exam.byUnit[unit.id]; return `<div class="unit-result"><div><strong>${escapeHTML(unit.number)}</strong><span>${escapeHTML(unit.title)}</span></div><p>${result.total ? `${result.correct}/${result.total} multiple choice correctas (${Math.round(result.correct / result.total * 100)}%)` : "Sin preguntas multiple choice"}<br>${result.openAnswered}/${result.openTotal} respuestas de desarrollo escritas</p></div>`; }).join("")}</div></section>
-    ${recommendations.length ? `<section class="panel" style="margin-top:18px"><h2 class="panel-title">Contenidos para repasar</h2><p class="panel-subtitle">Incluye respuestas objetivas incorrectas o sin contestar y desarrollos que todavía no se autoevaluaron como conocidos.</p><div class="exam-review-list">${recommendations.map((question) => `<div class="exam-review-item"><span>${escapeHTML(question.unitNumber)} · ${escapeHTML(question.sectionNumber)} · ${escapeHTML(question.sectionTitle)}</span><button class="text-button" type="button" data-open-section="${question.sectionId}">Ir a los apuntes →</button></div>`).join("")}</section>` : `<p class="article-note" style="margin-top:18px">${exam.open.total ? "No quedaron respuestas objetivas incorrectas y todos los desarrollos fueron autoevaluados como conocidos." : "No quedaron respuestas objetivas incorrectas ni desarrollos pendientes de autoevaluación."}</p>`}
+    ${recommendations.length ? `<section class="panel" style="margin-top:18px"><h2 class="panel-title">Contenidos para repasar</h2><p class="panel-subtitle">Incluye respuestas objetivas incorrectas o sin contestar y desarrollos que todavía no se autoevaluaron como conocidos.</p><div class="exam-review-list">${recommendations.map((question) => `<div class="exam-review-item"><span>${escapeHTML(question.unitNumber)} · ${escapeHTML(question.sectionNumber)} · ${escapeHTML(question.sectionTitle)}</span><button class="text-button" type="button" data-open-section="${escapeHTML(question.sectionId)}">Ir a los apuntes →</button></div>`).join("")}</section>` : `<p class="article-note" style="margin-top:18px">${exam.open.total ? "No quedaron respuestas objetivas incorrectas y todos los desarrollos fueron autoevaluados como conocidos." : "No quedaron respuestas objetivas incorrectas ni desarrollos pendientes de autoevaluación."}</p>`}
     <section class="exam-answer-list" aria-label="Respuestas y explicaciones"><h2 class="panel-title">Respuestas y explicaciones</h2>${questions.map((question) => {
       const answer = exam.answers?.[question.id];
       if (question.type === "multipleChoice") {
@@ -169,7 +169,7 @@ function renderExamResult(exam) {
         return `<article class="panel exam-answer-card"><div class="exam-question-meta"><span>${escapeHTML(question.unitNumber)} · ${escapeHTML(question.sectionNumber)}</span><span>${correct ? "Correcta" : "Para repasar"}</span></div><h3>${escapeHTML(question.prompt)}</h3><p><strong>Tu respuesta:</strong> ${selected ? escapeHTML(selected) : "Sin responder"}</p><p><strong>Respuesta correcta:</strong> ${escapeHTML(question.options[question.correctIndex])}</p><div class="practice-feedback ${correct ? "is-correct" : "is-wrong"}"><strong>Explicación</strong><p>${escapeHTML(question.explanation)}</p></div></article>`;
       }
       const rating = answer?.selfRating;
-      return `<article class="panel exam-answer-card"><div class="exam-question-meta"><span>${escapeHTML(question.unitNumber)} · ${escapeHTML(question.sectionNumber)}</span><span>Desarrollo · ${rating ? OPEN_RATINGS[rating] : "Sin autoevaluar"}</span></div><h3>${escapeHTML(question.prompt)}</h3><div class="exam-written-answer"><strong>Tu respuesta</strong><p>${answer?.text?.trim() ? escapeHTML(answer.text) : "Sin respuesta escrita."}</p></div><div class="practice-reference"><span class="practice-tag">Respuesta de referencia</span><p>${escapeHTML(question.reference)}</p><div class="practice-self-check"><span>Después de comparar, ¿cómo evaluarías tu respuesta?</span><div class="practice-rating">${Object.entries(OPEN_RATINGS).map(([value, label]) => `<button class="button ${rating === value ? "" : "secondary"}" type="button" data-exam-open-rating="${question.id}" data-rating="${value}" aria-pressed="${rating === value}">${label}</button>`).join("")}</div></div></div></article>`;
+      return `<article class="panel exam-answer-card"><div class="exam-question-meta"><span>${escapeHTML(question.unitNumber)} · ${escapeHTML(question.sectionNumber)}</span><span>Desarrollo · ${escapeHTML(rating ? OPEN_RATINGS[rating] : "Sin autoevaluar")}</span></div><h3>${escapeHTML(question.prompt)}</h3><div class="exam-written-answer"><strong>Tu respuesta</strong><p>${answer?.text?.trim() ? escapeHTML(answer.text) : "Sin respuesta escrita."}</p></div><div class="practice-reference"><span class="practice-tag">Respuesta de referencia</span><p>${escapeHTML(question.reference)}</p><div class="practice-self-check"><span>Después de comparar, ¿cómo evaluarías tu respuesta?</span><div class="practice-rating">${Object.entries(OPEN_RATINGS).map(([value, label]) => `<button class="button ${rating === value ? "" : "secondary"}" type="button" data-exam-open-rating="${escapeHTML(question.id)}" data-rating="${escapeHTML(value)}" aria-pressed="${rating === value}">${escapeHTML(label)}</button>`).join("")}</div></div></div></article>`;
     }).join("")}</section>
     <div class="button-row" style="margin-top:18px"><button class="button secondary" type="button" data-exam-back>Volver a simulacros</button><button class="button" type="button" data-new-exam>Nuevo simulacro</button></div>
   </div>`;
@@ -221,11 +221,11 @@ function renderFavoriteToggle(cardId) {
 function renderSectionIndex() {
   const completedSections = subjectState().completedSections;
   return `<aside class="section-nav" aria-label="Índice de contenidos"><h2>Índice</h2>
-    <label class="mobile-index-select">Ir a un apartado<select class="select" id="section-picker">${units.map((unit) => `<optgroup label="${escapeHTML(unit.number)} · ${escapeHTML(unit.title)}${unit.note ? " · numeración incompleta en la fuente" : ""}">${unit.sections.map((section) => `<option value="${section.id}" ${selectedSection === section.id ? "selected" : ""}>${section.number} ${escapeHTML(section.title)}</option>`).join("")}</optgroup>`).join("")}</select></label>
+    <label class="mobile-index-select">Ir a un apartado<select class="select" id="section-picker">${units.map((unit) => `<optgroup label="${escapeHTML(unit.number)} · ${escapeHTML(unit.title)}${unit.note ? " · numeración incompleta en la fuente" : ""}">${unit.sections.map((section) => `<option value="${escapeHTML(section.id)}" ${selectedSection === section.id ? "selected" : ""}>${escapeHTML(section.number)} ${escapeHTML(section.title)}</option>`).join("")}</optgroup>`).join("")}</select></label>
     <div class="section-nav-links">${units.map((unit) => `
       <div class="section-nav-unit">${escapeHTML(unit.number)} · ${escapeHTML(unit.title)}</div>
       ${unit.note ? `<div class="section-nav-note">${escapeHTML(unit.note)}</div>` : ""}
-      ${unit.sections.map((section) => `<a href="#${section.id}" data-open-section="${section.id}" ${selectedSection === section.id ? 'aria-current="true"' : ""}>${section.number} ${escapeHTML(section.title)} ${completedSections.includes(section.id) ? "✓" : ""}</a>`).join("")}
+      ${unit.sections.map((section) => `<a href="#${escapeHTML(section.id)}" data-open-section="${escapeHTML(section.id)}" ${selectedSection === section.id ? 'aria-current="true"' : ""}>${escapeHTML(section.number)} ${escapeHTML(section.title)} ${completedSections.includes(section.id) ? "✓" : ""}</a>`).join("")}
     `).join("")}</div></aside>`;
 }
 
@@ -250,9 +250,9 @@ function renderSectionPractice(section) {
     .filter(Boolean)
     .join(" · ");
 
-  return `<section class="section-practice" aria-labelledby="practice-${section.id}">
+  return `<section class="section-practice" aria-labelledby="practice-${escapeHTML(section.id)}">
     <div class="practice-header">
-      <div><p class="eyebrow">Práctica del apartado</p><h3 id="practice-${section.id}" class="practice-title">Poné a prueba lo leído</h3><p class="practice-subtitle">Actividades vinculadas a ${section.number} · ${done} de ${total} con resultado registrado en este dispositivo.</p></div>
+      <div><p class="eyebrow">Práctica del apartado</p><h3 id="practice-${escapeHTML(section.id)}" class="practice-title">Poné a prueba lo leído</h3><p class="practice-subtitle">Actividades vinculadas a ${escapeHTML(section.number)} · ${done} de ${total} con resultado registrado en este dispositivo.</p></div>
       <span class="status-pill">${done}/${total}</span>
     </div>
     <div class="practice-block">
@@ -266,7 +266,7 @@ function renderSectionPractice(section) {
         <div class="practice-card-meta"><span class="practice-tag">Tarjeta ${cardIndex + 1} de ${cards.length}</span><span>${history ? `${history.reviews} repaso${history.reviews === 1 ? "" : "s"} · ${ratingLabel(history.rating)} · ${reviewDueLabel(history)}` : "Sin repasar"}</span>${renderFavoriteToggle(card.id)}</div>
         <p class="practice-question">${escapeHTML(card.question)}</p>
         ${practiceCardFlipped ? `<div class="practice-answer"><span class="practice-tag">Respuesta</span><p>${escapeHTML(card.answer)}</p></div>
-          <div class="practice-rating">${Object.entries(CARD_RATINGS).map(([value, label]) => `<button class="button ${value === "bad" ? "danger" : value === "partial" ? "secondary" : "subtle"}" type="button" data-practice-rate="${card.id}" data-rating="${value}">${label}</button>`).join("")}</div>`
+          <div class="practice-rating">${Object.entries(CARD_RATINGS).map(([value, label]) => `<button class="button ${value === "bad" ? "danger" : value === "partial" ? "secondary" : "subtle"}" type="button" data-practice-rate="${escapeHTML(card.id)}" data-rating="${escapeHTML(value)}">${escapeHTML(label)}</button>`).join("")}</div>`
           : `<div class="practice-card-actions"><button class="button secondary" type="button" data-practice-flip>Mostrar respuesta</button></div>`}
         <div class="practice-nav"><button class="button secondary" type="button" data-practice-step="-1" ${cardIndex <= 0 ? "disabled" : ""}>← Anterior</button><span class="muted">${cardIndex + 1} / ${cards.length}</span><button class="button secondary" type="button" data-practice-step="1" ${cardIndex >= cards.length - 1 ? "disabled" : ""}>Siguiente →</button></div>
       </div>` : `<div class="practice-empty">No hay flashcards verificadas para este apartado.</div>`}
@@ -279,11 +279,11 @@ function renderSectionPractice(section) {
         const rated = attempt?.rating ? attempt : null;
         const revealed = revealedOpen.has(question.id) || Boolean(rated);
         return `<article class="practice-card">
-          <div class="practice-card-meta"><span class="practice-tag">Abierta ${index + 1}</span><span>${rated ? `${OPEN_RATINGS[rated.rating]} · ${rated.reviews} autoevaluación${rated.reviews === 1 ? "" : "es"}` : "Sin autoevaluar"}</span></div>
+          <div class="practice-card-meta"><span class="practice-tag">Abierta ${index + 1}</span><span>${rated ? `${escapeHTML(OPEN_RATINGS[rated.rating])} · ${rated.reviews} autoevaluación${rated.reviews === 1 ? "" : "es"}` : "Sin autoevaluar"}</span></div>
           <p class="practice-question">${escapeHTML(question.question)}</p>
-          <label class="practice-draft"><span class="sr-only">Tu respuesta</span><textarea class="practice-textarea" data-open-draft="${question.id}" rows="3" placeholder="Escribí tu respuesta con tus palabras…">${escapeHTML(savedDraft)}</textarea></label>
-          <div class="practice-card-actions"><button class="button secondary" type="button" data-reveal-open="${question.id}" aria-expanded="${revealed}" aria-controls="reference-${question.id}">${revealed ? "Ocultar referencia" : "Ver referencia"}</button></div>
-          ${revealed ? `<div class="practice-reference" id="reference-${question.id}"><span class="practice-tag">Respuesta de referencia</span><p>${escapeHTML(question.reference)}</p><div class="practice-self-check"><span>¿Qué tan cerca estuvo tu respuesta?</span><div class="practice-rating">${Object.entries(OPEN_RATINGS).map(([value, label]) => `<button class="button ${rated?.rating === value ? "" : "secondary"}" type="button" data-open-rate="${question.id}" data-rating="${value}" aria-pressed="${rated?.rating === value}">${label}</button>`).join("")}</div></div></div>` : ""}
+          <label class="practice-draft"><span class="sr-only">Tu respuesta</span><textarea class="practice-textarea" data-open-draft="${escapeHTML(question.id)}" rows="3" placeholder="Escribí tu respuesta con tus palabras…">${escapeHTML(savedDraft)}</textarea></label>
+          <div class="practice-card-actions"><button class="button secondary" type="button" data-reveal-open="${escapeHTML(question.id)}" aria-expanded="${revealed}" aria-controls="reference-${escapeHTML(question.id)}">${revealed ? "Ocultar referencia" : "Ver referencia"}</button></div>
+          ${revealed ? `<div class="practice-reference" id="reference-${escapeHTML(question.id)}"><span class="practice-tag">Respuesta de referencia</span><p>${escapeHTML(question.reference)}</p><div class="practice-self-check"><span>¿Qué tan cerca estuvo tu respuesta?</span><div class="practice-rating">${Object.entries(OPEN_RATINGS).map(([value, label]) => `<button class="button ${rated?.rating === value ? "" : "secondary"}" type="button" data-open-rate="${escapeHTML(question.id)}" data-rating="${escapeHTML(value)}" aria-pressed="${rated?.rating === value}">${escapeHTML(label)}</button>`).join("")}</div></div></div>` : ""}
         </article>`;
       }).join("") : `<div class="practice-empty">No hay preguntas abiertas verificadas para este apartado en los resúmenes. No se inventan preguntas.</div>`}
     </div>
@@ -300,9 +300,9 @@ function renderSectionPractice(section) {
             const isCorrect = optionIndex === question.correctIndex;
             const stateClass = attempt ? (isCorrect ? " is-correct" : (isSelected ? " is-wrong" : "")) : "";
             const marks = [attempt && isCorrect ? "Respuesta correcta" : "", attempt && isSelected ? "Tu elección" : ""].filter(Boolean);
-            return `<button class="practice-option${stateClass}" type="button" data-choice="${question.id}" data-option="${optionIndex}" ${attempt ? "disabled" : ""}><span>${escapeHTML(option)}</span>${marks.length ? `<span class="practice-option-mark">${marks.join(" · ")}</span>` : ""}</button>`;
+            return `<button class="practice-option${stateClass}" type="button" data-choice="${escapeHTML(question.id)}" data-option="${optionIndex}" ${attempt ? "disabled" : ""}><span>${escapeHTML(option)}</span>${marks.length ? `<span class="practice-option-mark">${marks.map(escapeHTML).join(" · ")}</span>` : ""}</button>`;
           }).join("")}</div>
-          ${attempt ? `<div class="practice-feedback ${attempt.correct ? "is-correct" : "is-wrong"}" role="status"><strong>${attempt.correct ? "Correcto." : "Incorrecto."}</strong><p>${escapeHTML(question.explanation)}</p><button class="text-button" type="button" data-retry-choice="${question.id}">Intentar de nuevo</button></div>` : ""}
+          ${attempt ? `<div class="practice-feedback ${attempt.correct ? "is-correct" : "is-wrong"}" role="status"><strong>${attempt.correct ? "Correcto." : "Incorrecto."}</strong><p>${escapeHTML(question.explanation)}</p><button class="text-button" type="button" data-retry-choice="${escapeHTML(question.id)}">Intentar de nuevo</button></div>` : ""}
         </article>`;
       }).join("") : `<div class="practice-empty">No hay preguntas multiple choice verificadas para este apartado en los resúmenes. No se inventan preguntas.</div>`}
     </div>
@@ -321,20 +321,20 @@ function renderContent() {
     <p class="page-intro reading-intro">Contenido organizado respetando títulos y numeración de los documentos fuente. El índice muestra explícitamente los apartados ausentes.</p>
     <div class="content-tools reading-tools">
       <label class="search-field"><span class="sr-only">Buscar en todas las unidades</span><input id="content-search" type="search" value="${escapeHTML(contentSearch)}" placeholder="Buscar conceptos, autores o temas…" autocomplete="off"></label>
-      <label class="sr-only" for="unit-picker">Elegir unidad</label><select class="select" id="unit-picker">${units.map((item) => `<option value="${item.id}" ${item.id === unit.id ? "selected" : ""}>${escapeHTML(item.number)} · ${escapeHTML(item.title)}</option>`).join("")}</select>
+      <label class="sr-only" for="unit-picker">Elegir unidad</label><select class="select" id="unit-picker">${units.map((item) => `<option value="${escapeHTML(item.id)}" ${item.id === unit.id ? "selected" : ""}>${escapeHTML(item.number)} · ${escapeHTML(item.title)}</option>`).join("")}</select>
     </div>
-    ${contentSearch ? `<div class="search-results" aria-live="polite">${results.length ? `<span class="muted" style="font-size:11px">${results.length} apartados encontrados</span>${results.map(({ unit: resultUnit, section: resultSection }) => `<button class="search-result" data-open-section="${resultSection.id}"><span>${escapeHTML(resultUnit.number)} · ${resultSection.number}</span>${escapeHTML(resultSection.title)}</button>`).join("")}` : `<div class="empty-state">No se encontraron coincidencias para «${escapeHTML(contentSearch)}».</div>`}</div>` : ""}
+    ${contentSearch ? `<div class="search-results" aria-live="polite">${results.length ? `<span class="muted" style="font-size:11px">${results.length} apartados encontrados</span>${results.map(({ unit: resultUnit, section: resultSection }) => `<button class="search-result" data-open-section="${escapeHTML(resultSection.id)}"><span>${escapeHTML(resultUnit.number)} · ${escapeHTML(resultSection.number)}</span>${escapeHTML(resultSection.title)}</button>`).join("")}` : `<div class="empty-state">No se encontraron coincidencias para «${escapeHTML(contentSearch)}».</div>`}</div>` : ""}
     ${unit.note ? `<div class="article-note" role="note">${escapeHTML(unit.note)}</div>` : ""}
     <div class="split-layout">${renderSectionIndex()}
       <article class="content-article">
-        <div class="article-kicker">${escapeHTML(unit.number)} · Apartado ${section.number}</div>
+        <div class="article-kicker">${escapeHTML(unit.number)} · Apartado ${escapeHTML(section.number)}</div>
         <h2 class="article-title">${escapeHTML(section.title)}</h2>
         <div class="article-body"></div>
         ${renderSectionPractice(section)}
         <footer class="article-footer"><span class="muted" style="font-size:11px">${done ? "Apartado marcado como estudiado" : "Marcá el apartado cuando termines de estudiarlo."}</span><div class="button-row">
-          ${previous ? `<button class="button secondary" data-open-section="${previous.id}">← Anterior</button>` : ""}
-          <button class="button ${done ? "secondary" : ""}" data-toggle-section="${section.id}" aria-pressed="${done}">${done ? "✓ Estudiado" : "Marcar estudiado"}</button>
-          ${next ? `<button class="button secondary" data-open-section="${next.id}">Siguiente →</button>` : ""}
+          ${previous ? `<button class="button secondary" data-open-section="${escapeHTML(previous.id)}">← Anterior</button>` : ""}
+          <button class="button ${done ? "secondary" : ""}" data-toggle-section="${escapeHTML(section.id)}" aria-pressed="${done}">${done ? "✓ Estudiado" : "Marcar estudiado"}</button>
+          ${next ? `<button class="button secondary" data-open-section="${escapeHTML(next.id)}">Siguiente →</button>` : ""}
         </div></footer>
       </article>
     </div>
@@ -351,7 +351,7 @@ function renderFlashcards() {
   return `<div class="content-wrap">
     <p class="eyebrow">Repaso activo</p><h1 class="page-heading">Flashcards</h1><p class="page-intro">Intentá responder antes de revelar. Calificá el recuerdo para identificar qué conviene volver a estudiar.</p>
     <div class="content-tools" style="margin-top:23px">
-      <label class="field">Unidad<select class="select" id="flash-unit"><option value="all" ${flashUnit === "all" ? "selected" : ""}>Todas las unidades</option>${units.map((unit) => `<option value="${unit.id}" ${flashUnit === unit.id ? "selected" : ""}>${escapeHTML(unit.number)}</option>`).join("")}</select></label>
+      <label class="field">Unidad<select class="select" id="flash-unit"><option value="all" ${flashUnit === "all" ? "selected" : ""}>Todas las unidades</option>${units.map((unit) => `<option value="${escapeHTML(unit.id)}" ${flashUnit === unit.id ? "selected" : ""}>${escapeHTML(unit.number)}</option>`).join("")}</select></label>
       <label class="field">Repaso<select class="select" id="flash-filter"><option value="all" ${flashFilter === "all" ? "selected" : ""}>Repaso general</option><option value="pending" ${flashFilter === "pending" ? "selected" : ""}>Pendientes (sin responder)</option><option value="difficult" ${flashFilter === "difficult" ? "selected" : ""}>Problemáticas</option><option value="favorites" ${flashFilter === "favorites" ? "selected" : ""}>Favoritas</option><option value="due" ${flashFilter === "due" ? "selected" : ""}>Para repasar</option></select></label>
       <button class="button secondary" data-shuffle>Mezclar tarjetas</button>
     </div>
@@ -415,9 +415,9 @@ function renderPomodoro() {
     <section class="panel pomodoro-context" style="margin-top:18px">
       <div class="panel-heading"><div><p class="eyebrow">${activeFocusSession ? "Contexto de esta sesión" : "Contexto de la próxima sesión"}</p><h2 class="panel-title">${escapeHTML(selectedContext.activity || "Lectura")}${selectedContext.task ? ` · ${escapeHTML(selectedContext.task)}` : ""}</h2></div><button class="text-button" data-view="settings">Configurar ciclos →</button></div>
       <div class="field-row">
-        <label class="field">Unidad<select class="select" id="pomodoro-unit" ${activeFocusSession ? "disabled" : ""}>${units.map((unit) => `<option value="${unit.id}" ${selectedUnit.id === unit.id ? "selected" : ""}>${escapeHTML(unit.number)} · ${escapeHTML(unit.title)}</option>`).join("")}</select></label>
-        <label class="field">Apartado<select class="select" id="pomodoro-section" ${activeFocusSession ? "disabled" : ""}>${selectedUnit.sections.map((section) => `<option value="${section.id}" ${selectedContext.sectionId === section.id ? "selected" : ""}>${escapeHTML(section.number)} · ${escapeHTML(section.title)}</option>`).join("")}</select></label>
-        <label class="field">Actividad<select class="select" id="pomodoro-activity" ${activeFocusSession ? "disabled" : ""}>${["Lectura", "Flashcards", "Práctica", "Simulacro", "Otra"].map((item) => `<option ${selectedContext.activity === item ? "selected" : ""}>${item}</option>`).join("")}</select></label>
+        <label class="field">Unidad<select class="select" id="pomodoro-unit" ${activeFocusSession ? "disabled" : ""}>${units.map((unit) => `<option value="${escapeHTML(unit.id)}" ${selectedUnit.id === unit.id ? "selected" : ""}>${escapeHTML(unit.number)} · ${escapeHTML(unit.title)}</option>`).join("")}</select></label>
+        <label class="field">Apartado<select class="select" id="pomodoro-section" ${activeFocusSession ? "disabled" : ""}>${selectedUnit.sections.map((section) => `<option value="${escapeHTML(section.id)}" ${selectedContext.sectionId === section.id ? "selected" : ""}>${escapeHTML(section.number)} · ${escapeHTML(section.title)}</option>`).join("")}</select></label>
+        <label class="field">Actividad<select class="select" id="pomodoro-activity" ${activeFocusSession ? "disabled" : ""}>${["Lectura", "Flashcards", "Práctica", "Simulacro", "Otra"].map((item) => `<option ${selectedContext.activity === item ? "selected" : ""}>${escapeHTML(item)}</option>`).join("")}</select></label>
         <label class="field timer-task-field">Tarea<input class="input" id="pomodoro-task" maxlength="120" value="${escapeHTML(selectedContext.task || "")}" placeholder="Ej. repasar teorías clásicas" ${activeFocusSession ? "disabled" : ""}></label>
       </div>
     </section>

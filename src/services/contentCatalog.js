@@ -48,6 +48,13 @@ function assertNonEmptyString(value, label) {
   }
 }
 
+function assertSafeId(value, label) {
+  assertNonEmptyString(value, label);
+  if (!/^[A-Za-z0-9][A-Za-z0-9_-]{0,127}$/.test(value)) {
+    throw new ContentValidationError(`${label} debe ser un identificador local válido.`);
+  }
+}
+
 function assertUnique(values, label) {
   const seen = new Set();
   for (const value of values) {
@@ -102,7 +109,7 @@ export function validateCatalog(catalog, label = "El catálogo") {
   catalog.subjects.forEach((subject, index) => {
     const itemLabel = `${label}.subjects[${index}]`;
     assertObject(subject, itemLabel);
-    assertNonEmptyString(subject.id, `${itemLabel}.id`);
+    assertSafeId(subject.id, `${itemLabel}.id`);
     assertNonEmptyString(subject.title, `${itemLabel}.title`);
     assertNonEmptyString(subject.description, `${itemLabel}.description`);
     assertLocalPath(subject.metadata, `${itemLabel}.metadata`);
@@ -114,7 +121,7 @@ export function validateCatalog(catalog, label = "El catálogo") {
 
 export function validateSubject(subject, catalogEntry = null, label = "Los metadatos de la materia") {
   validateSchemaVersion(subject, label);
-  assertNonEmptyString(subject.id, `${label}.id`);
+  assertSafeId(subject.id, `${label}.id`);
   if (catalogEntry && subject.id !== catalogEntry.id) {
     throw new ContentValidationError(`${label}.id (${subject.id}) no coincide con el catálogo (${catalogEntry.id}).`);
   }
@@ -129,7 +136,7 @@ export function validateSubject(subject, catalogEntry = null, label = "Los metad
   subject.units.forEach((unit, index) => {
     const unitLabel = `${label}.units[${index}]`;
     assertObject(unit, unitLabel);
-    assertNonEmptyString(unit.id, `${unitLabel}.id`);
+    assertSafeId(unit.id, `${unitLabel}.id`);
     assertNonEmptyString(unit.number, `${unitLabel}.number`);
     assertNonEmptyString(unit.title, `${unitLabel}.title`);
     assertNonEmptyString(unit.description, `${unitLabel}.description`);
@@ -145,7 +152,7 @@ export function validateSubject(subject, catalogEntry = null, label = "Los metad
 
 export function validateUnitContent(content, unitMeta = null, label = "El contenido de la unidad") {
   validateSchemaVersion(content, label);
-  assertNonEmptyString(content.unitId, `${label}.unitId`);
+  assertSafeId(content.unitId, `${label}.unitId`);
   if (unitMeta && content.unitId !== unitMeta.id) {
     throw new ContentValidationError(`${label}.unitId (${content.unitId}) no coincide con la unidad (${unitMeta.id}).`);
   }
@@ -157,7 +164,7 @@ export function validateUnitContent(content, unitMeta = null, label = "El conten
   content.sections.forEach((section, index) => {
     const sectionLabel = `${label}.sections[${index}]`;
     assertObject(section, sectionLabel);
-    assertNonEmptyString(section.id, `${sectionLabel}.id`);
+    assertSafeId(section.id, `${sectionLabel}.id`);
     assertNonEmptyString(section.number, `${sectionLabel}.number`);
     assertNonEmptyString(section.title, `${sectionLabel}.title`);
     try {
@@ -173,7 +180,7 @@ export function validateUnitContent(content, unitMeta = null, label = "El conten
 
 export function validateFlashcards(data, unitMeta, unitContent, label = "Las flashcards") {
   validateSchemaVersion(data, label);
-  assertNonEmptyString(data.unitId, `${label}.unitId`);
+  assertSafeId(data.unitId, `${label}.unitId`);
   if (data.unitId !== unitMeta.id) {
     throw new ContentValidationError(`${label}.unitId (${data.unitId}) no coincide con la unidad (${unitMeta.id}).`);
   }
@@ -183,8 +190,8 @@ export function validateFlashcards(data, unitMeta, unitContent, label = "Las fla
   data.cards.forEach((card, index) => {
     const cardLabel = `${label}.cards[${index}]`;
     assertObject(card, cardLabel);
-    assertNonEmptyString(card.id, `${cardLabel}.id`);
-    assertNonEmptyString(card.sectionId, `${cardLabel}.sectionId`);
+    assertSafeId(card.id, `${cardLabel}.id`);
+    assertSafeId(card.sectionId, `${cardLabel}.sectionId`);
     assertNonEmptyString(card.question, `${cardLabel}.question`);
     assertNonEmptyString(card.answer, `${cardLabel}.answer`);
     if (!sectionIds.has(card.sectionId)) {
@@ -198,7 +205,7 @@ export function validateFlashcards(data, unitMeta, unitContent, label = "Las fla
 
 export function validatePractice(data, unitMeta, unitContent, label = "La práctica") {
   validateSchemaVersion(data, label);
-  assertNonEmptyString(data.unitId, `${label}.unitId`);
+  assertSafeId(data.unitId, `${label}.unitId`);
   if (data.unitId !== unitMeta.id) {
     throw new ContentValidationError(`${label}.unitId (${data.unitId}) no coincide con la unidad (${unitMeta.id}).`);
   }
@@ -225,7 +232,7 @@ export function validatePractice(data, unitMeta, unitContent, label = "La práct
     practice.open.forEach((question, index) => {
       const questionLabel = `${practiceLabel}.open[${index}]`;
       assertObject(question, questionLabel);
-      assertNonEmptyString(question.id, `${questionLabel}.id`);
+      assertSafeId(question.id, `${questionLabel}.id`);
       assertNonEmptyString(question.question, `${questionLabel}.question`);
       assertNonEmptyString(question.reference, `${questionLabel}.reference`);
       questionIds.push(question.id);
@@ -233,7 +240,7 @@ export function validatePractice(data, unitMeta, unitContent, label = "La práct
     practice.multipleChoice.forEach((question, index) => {
       const questionLabel = `${practiceLabel}.multipleChoice[${index}]`;
       assertObject(question, questionLabel);
-      assertNonEmptyString(question.id, `${questionLabel}.id`);
+      assertSafeId(question.id, `${questionLabel}.id`);
       assertNonEmptyString(question.question, `${questionLabel}.question`);
       assertNonEmptyString(question.explanation, `${questionLabel}.explanation`);
       assertArray(question.options, `${questionLabel}.options`);
@@ -269,7 +276,7 @@ export function validateSubjectContent({ units, flashcards, practiceBySection, s
 
   const cardIds = [];
   for (const card of flashcards) {
-    assertNonEmptyString(card.id, `${label}.flashcards.id`);
+    assertSafeId(card.id, `${label}.flashcards.id`);
     if (!sectionIdSet.has(card.sectionId)) {
       throw new ContentValidationError(`${label}: la flashcard ${card.id} refiere al apartado inexistente ${card.sectionId}.`);
     }
@@ -293,7 +300,7 @@ export function validateSubjectContent({ units, flashcards, practiceBySection, s
   const questionIds = [];
   for (const [sectionId, practice] of Object.entries(practiceBySection)) {
     for (const question of [...practice.open, ...practice.multipleChoice]) {
-      assertNonEmptyString(question.id, `${label}.practice.${sectionId}.id`);
+      assertSafeId(question.id, `${label}.practice.${sectionId}.id`);
       questionIds.push(question.id);
     }
   }
